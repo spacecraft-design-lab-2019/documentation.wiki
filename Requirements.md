@@ -6,3 +6,12 @@
 5. The spacecraft shall support over-the-air software updates.
 6. The spacecraft shall conform to the [1p PocketQube specification](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/PocketQube_Standard_v1.pdf).
 7. The spacecraft shall be compatible with the [AlbaPod deployer ICD](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/Alba_ICD_v0.1.pdf).
+
+## Mechanical/Structure/Batteries
+
+## Flight Computer/Sensors
+
+## Solar Panels/Torque Coils/Antennas
+
+## GNC/Flight Software
+
