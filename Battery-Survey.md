@@ -8,9 +8,14 @@
 |[SparkFun PRT-13854 (DataPower DTP603443)](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-13854/1568-1495-ND/6605201)|43.3x34x6mm|20g|3.7V|850mAh|1C (850mA)|
 |[Jauch Quartz LP102530JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP102530JU-PCM-WIRES-50MM/1908-1363-ND/9560985)|32x26x11mm|20g|3.7V|700mAh|2C (1400mA)|
 |[Jauch Quartz LP443441JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP443441JU-PCM-WIRES-50MM/1908-1362-ND/9560984)|43x35x4.8mm|14g|3.7V|650mAh|2C (1300mA)|
+|[Jauch Quartz LP503040JH](https://www.digikey.com/product-detail/en/jauch-quartz/LP503040JH-PCM-WIRES-50MM/1908-1361-ND/9560983)|42x30.5x5.4mm|13g|3.7V|650mAh|2C (1300mA)|
+|[Jauch Quartz LP463042JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP463042JU-PCM-WIRES-50MM/1908-1360-ND/9560982)|44x30.5x5.2mm|12g|3.7V|600mAh|2C (1200mA)|
 |[Renata ICP622540PMT](https://www.mouser.com/ProductDetail/Renata/ICP622540PMT?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OOot33oTqiiQ%3D)|42.5x25.7x6.5mm|11g|3.7V|600mAh|1C (600mA)|
+|[Jauch Quartz LP802036JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP802036-PCM-WIRES-50MM/1908-1359-ND/9560981)|38x20.5x8.5mm|8g|3.7V|500mAh|2C (1000mA)|
 |[TinyCircuits ASR00035](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00035?qs=sGAEpiMZZMuXcNZ31nzYhRfWkipPMnn048o78HUJZXY%3D)|31x20x9.5mm|9.3g|3.7V|500mAh|?|
 |[Renata ICP582930PR-01](https://www.mouser.com/ProductDetail/Renata/ICP582930PR-01?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OX6La6aRGPp4%3D)|32x29.5x6.2mm|9.1g|3.7V|450mAh|1C (450mA)|
+|[Jauch Quartz LP333437JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP333437JU-PCM-WIRES-50MM/1908-1390-ND/9562753)|39x34x4mm|10g|3.7V|430mAh|2C (860mA)|
+|[AdaFruit 3898](https://www.digikey.com/product-detail/en/adafruit-industries-llc/3898/1528-2731-ND/9685336)|37x17.5x8.2mm|8.2g|3.7V|400mAh|1.5C (600mA)|
 |[Renata ICP602823PA-01](https://www.mouser.com/ProductDetail/Renata/ICP602823PA-01?qs=sGAEpiMZZMuXcNZ31nzYhdBkZl3DtybHCZAnf%2FBP2JU%3D)|28.2x25.5x6.4mm|7.3g|3.7V|350mAh|1C (350mA)|
 |[TinyCircuits ASR00007](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00007?qs=sGAEpiMZZMuXcNZ31nzYhWU9pPI3i6ApO4tzyQsVfbI%3D)|24x24x5.75mm|5.9g|3.7V|270mAh|?|
 |[Renata ICP521630PM](https://www.mouser.com/ProductDetail/Renata/ICP521630PM?qs=sGAEpiMZZMuXcNZ31nzYhXht66AyoktbAomnvfkiFzU%3D)|31.5x17x5.7mm|5.4g|3.7V|250mAh|1C (250mA)|
@@ -27,10 +32,22 @@
 
 
 ### Links
-* https://hypercellbattery.com/lithtium-polymer-battery/ [mfg. catalog]
+* https://hypercellbattery.com/lithtium-polymer-battery/ [mfg. catalog, supplier for MikroE]
 * https://www.renata.com/industrial-products/lithium-ion-polymer/ [mfg. catalog]
 * https://www.jauch.com/en-US/products/battery_technology/getPrm/batteries/Lithium%20Polymer%20Batteries/ [mfg. catalog]
-* https://www.adafruit.com/category/916 [mfg. catalog]
+* https://www.adafruit.com/category/916
+  * http://www.pkcell.net/?p=1067#more [supplier for AdaFruit]
 * https://www.dtpbattery.com/80mah-1000mah-polymer-cells/ [mfg. catalog, supplier for SparkFun]
+* http://www.tenergy.com/Site/Standard-Discharge [mfg. catalog]
+  * https://www.all-battery.com/li-polymer_single_19to1000.aspx [Tenergy batteries sold here]
+* https://www.pdbattery.com/li-polymer-battery-cells-list.html [mfg. catalog]
 * https://mou.sr/2mNFUhw [search for batteries on Mouser]
 * https://www.digikey.com/short/p2bz1z [search for batteries on DigiKey]
+
+
+### Notes
+* Almost all options come with PCB and wires, may need to dig deeper to find direct cell supplier or remove extraneous parts manually if power control is integrated elsewhere
+* Jauch and Renata are Swiss watch / timing system battery suppliers, likely good QC but datasheets light on details
+* AdaFruit, SparkFun, MikroE brands source their batteries from seemingly reputable Chinese suppliers, have most detailed datasheets
+* TinyCircuits also source from Chinese suppliers, but provide little data on battery cells - questionable
+* Tenergy is based in Silicon Valley; limited options and not found on DigiKey/Mouser
