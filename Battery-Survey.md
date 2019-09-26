@@ -4,7 +4,14 @@
 | Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
 |------|------------|------|---------|----------|--------------------|
 |[TinyCircuits ASR00008](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00008?qs=sGAEpiMZZMuXcNZ31nzYhVDpnbDBeICuK6tHxmLGtUE%3D)|42x39x5.5mm|20g|3.7V|1100mAh|?|
+|[Jauch Quartz LP603443JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP603443JU-PCM-WIRES-70MM/1908-1365-ND/9560987)|45x34.5x6.5mm|20g|3.7V|900mAh|2C (1800mA)|
+|[SparkFun PRT-13854 (DataPower DTP603443)](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-13854/1568-1495-ND/6605201)|43.3x34x6mm|20g|3.7V|850mAh|1C (850mA)|
+|[Jauch Quartz LP102530JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP102530JU-PCM-WIRES-50MM/1908-1363-ND/9560985)|32x26x11mm|20g|3.7V|700mAh|2C (1400mA)|
+|[Jauch Quartz LP443441JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP443441JU-PCM-WIRES-50MM/1908-1362-ND/9560984)|43x35x4.8mm|14g|3.7V|650mAh|2C (1300mA)|
+|[Renata ICP622540PMT](https://www.mouser.com/ProductDetail/Renata/ICP622540PMT?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OOot33oTqiiQ%3D)|42.5x25.7x6.5mm|11g|3.7V|600mAh|1C (600mA)|
 |[TinyCircuits ASR00035](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00035?qs=sGAEpiMZZMuXcNZ31nzYhRfWkipPMnn048o78HUJZXY%3D)|31x20x9.5mm|9.3g|3.7V|500mAh|?|
+|[Renata ICP582930PR-01](https://www.mouser.com/ProductDetail/Renata/ICP582930PR-01?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OX6La6aRGPp4%3D)|32x29.5x6.2mm|9.1g|3.7V|450mAh|1C (450mA)|
+|[Renata ICP602823PA-01](https://www.mouser.com/ProductDetail/Renata/ICP602823PA-01?qs=sGAEpiMZZMuXcNZ31nzYhdBkZl3DtybHCZAnf%2FBP2JU%3D)|28.2x25.5x6.4mm|7.3g|3.7V|350mAh|1C (350mA)|
 |[TinyCircuits ASR00007](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00007?qs=sGAEpiMZZMuXcNZ31nzYhWU9pPI3i6ApO4tzyQsVfbI%3D)|24x24x5.75mm|5.9g|3.7V|270mAh|?|
 |[Renata ICP521630PM](https://www.mouser.com/ProductDetail/Renata/ICP521630PM?qs=sGAEpiMZZMuXcNZ31nzYhXht66AyoktbAomnvfkiFzU%3D)|31.5x17x5.7mm|5.4g|3.7V|250mAh|1C (250mA)|
 |[MikroE MIKROE-2759](https://www.mikroe.com/li-polymer-battery-37v-190mah)|24.5x23.5x4.2mm|4.5g|3.7V|190mAh|2C<sub>5</sub>A (76mA)|
@@ -23,5 +30,7 @@
 * https://hypercellbattery.com/lithtium-polymer-battery/ [mfg. catalog]
 * https://www.renata.com/industrial-products/lithium-ion-polymer/ [mfg. catalog]
 * https://www.jauch.com/en-US/products/battery_technology/getPrm/batteries/Lithium%20Polymer%20Batteries/ [mfg. catalog]
+* https://www.adafruit.com/category/916 [mfg. catalog]
+* https://www.dtpbattery.com/80mah-1000mah-polymer-cells/ [mfg. catalog, supplier for SparkFun]
 * https://mou.sr/2mNFUhw [search for batteries on Mouser]
 * https://www.digikey.com/short/p2bz1z [search for batteries on DigiKey]
