@@ -8,6 +8,10 @@
 7. The spacecraft shall be compatible with the [AlbaPod deployer ICD](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/Alba_ICD_v0.1.pdf).
 
 ## Mechanical/Structure/Batteries
+### Suggestions
+1. All spacecraft structures shall comply with structural design, test, and service life factors specified by [NASA-STD-5001](https://standards.nasa.gov/standard/nasa/nasa-std-5001) (OR [ECSS-E-ST-32-10](https://ecss.nl/standard/ecss-e-st-32-10c-rev-2-corr-1-structural-factors-of-safety-for-spaceflight-hardware-1-august-2019/))
+2. All spacecraft mechanisms shall comply with [NASA-STD-5017](https://standards.nasa.gov/standard/nasa/nasa-std-5017) (OR [ECSS-E-ST-33-01](https://ecss.nl/standard/ecss-e-st-33-01c-rev-2-1-march-2019-space-engineering-mechanisms/))
+3. The spacecraft shall be verified to be compatible with the mechanical and thermal environments expected of launch on the [SpaceX Falcon 9](https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf) vehicle (User's Guide Section 4), in compliance with the above listed standards.
 
 ## Flight Computer/Sensors
 
