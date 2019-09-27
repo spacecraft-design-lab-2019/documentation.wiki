@@ -1,7 +1,6 @@
 | Link | Type | Mass | Dimensions | Voltage | Accuracy | Power | Interface | Price|
 |------|------|------|------------|---------|----------|-------|-----------|------|
 |https://www.adcolemai.com/wp-content/uploads/2019/02/AMA-MAI-Sun-Sensor.pdf|Sun Sensor|3.5 g|28x17x2 mm|3.3 or 5 V|Not Listed (raw voltage output)|5 mW|0-5 V output voltage|Not listed|
-|https://www.cubesatshop.com/product/nano-ssoc-a60-analog-sun-sensor|Sun Sensor|3.7 g
-|27.4x14x5.9 mm|3.3 V|.5 deg ( 3 sigma )|< 2 mA (@ 3.3 V)|0-5 V output voltage|2200 Euro|
+|https://www.cubesatshop.com/product/nano-ssoc-a60-analog-sun-sensor|Sun Sensor|3.7 g|27.4x14x5.9 mm|3.3 V|.5 deg ( 3 sigma )|< 2 mA (@ 3.3 V)|0-5 V output voltage|2200 Euro|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-fss-(1).aspx|Sun Sensor|3 g|22x11x5.5 mm|3.3 V|.5 deg (3 sigma)|< 2 mA (@ 3.3 V)|Digital interface (I2C)|Not listed|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
