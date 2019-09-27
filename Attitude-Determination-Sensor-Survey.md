@@ -7,3 +7,7 @@
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
 |http://bradford-space.com/products-aocs-cosine-sun-sensors.php|Sun Sensor|24 g|30x20x14.5 mm|Passive|+/- 3 degrees of arc|Passive|Typically produces 5 mA|Not listed|
 |https://www.pololu.com/file/0J731/L3GD20H.pdf|Gyro|Not Listed|3x3x1 mm|2.2-3.6 V|16 bit spanning 245/500/2000 deg/sec|5 mA|I2C or SPI|$12.75|
+
+### Questions:
+- Could we use the attitude control magnetorquers for attitude determination?
+- Could we use the camera as a sun sensor?
