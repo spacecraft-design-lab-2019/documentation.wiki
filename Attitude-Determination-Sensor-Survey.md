@@ -5,3 +5,4 @@
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-fss-(1).aspx|Sun Sensor|3 g|22x11x5.5 mm|3.3 V|.5 deg (3 sigma)|< 2 mA (@ 3.3 V)|Digital interface (I2C)|Not listed|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|Magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
+|http://bradford-space.com/products-aocs-cosine-sun-sensors.php|Sun Sensor|24 g|30x20x14.5 mm|Typically produces 5 mA|+/- 3 degrees of arc|Passive|Not specified|Not listed|
