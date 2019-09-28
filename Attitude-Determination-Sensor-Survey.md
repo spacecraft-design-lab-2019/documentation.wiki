@@ -15,3 +15,4 @@
 - Could we use the attitude control magnetorquers for attitude determination?
 - Could we use the camera as a sun sensor?
 - Can we use GPS for attitude determination (phase difference between antennas)?
+  - I don't believe this would work. From what I understand, to do attitude determination using GPS, we either need a (very) large baseline between multiple antennas, or very accurate direction-of-arrival information for each GNSS signal.
