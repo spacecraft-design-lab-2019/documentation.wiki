@@ -7,7 +7,7 @@
 |http://www.byhead.com/index.php/Product/index/id/11|Sun Sensor|<5 g|33x11x6 mm|5 V|<0.5 deg|<10 mA|9 way female Nano-D|EUR3,300|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|Magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
-|https://www.cubesatshop.com/product/nss-magnetometer/|Magnetometer|<85 g|96x43x17mm|+5V DC|<8 nT|< 750mW|available as 0-5 V analogue outputs or optionally on a digital serial interface|$15000|
+|https://www.cubesatshop.com/product/nss-magnetometer/|Magnetometer|<85 g|96x43x17mm|+5V DC|<8 nT|< 750mW|available as 0-5 V analogue outputs or as Digital Serial Interface|$15000|
 |https://www.pololu.com/file/0J731/L3GD20H.pdf|Gyro|Not Listed|3x3x1 mm|2.2-3.6 V|16 bit spanning 245/500/2000 deg/sec|5 mA|I2C or SPI|$12.75|
 |https://www.siliconsensing.com/products/gyroscopes/crm-pinpoint/|Gyro|0.3 g|6.3x5.5x2.7 mm|3 V|0.14 deg/sec|4 mA|SPI|<$50|
 ### Questions:
