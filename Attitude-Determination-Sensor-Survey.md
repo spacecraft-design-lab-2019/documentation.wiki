@@ -12,3 +12,4 @@
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
 - Could we use the camera as a sun sensor?
+- Can we use GPS for attitude determination (phase difference between antennas)?
