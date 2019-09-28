@@ -8,8 +8,7 @@
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|Magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
 |https://www.pololu.com/file/0J731/L3GD20H.pdf|Gyro|Not Listed|3x3x1 mm|2.2-3.6 V|16 bit spanning 245/500/2000 deg/sec|5 mA|I2C or SPI|$12.75|
-|https://www.siliconsensing.com/products/gyroscopes/crm-pinpoint/|Gyro|0.3 g|6.3x5.5x2.7 mm|3 V|0.14 deg/sec|4 mA|
-SPI|<$50|
+|https://www.siliconsensing.com/products/gyroscopes/crm-pinpoint/|Gyro|0.3 g|6.3x5.5x2.7 mm|3 V|0.14 deg/sec|4 mA|SPI|<$50|
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
 - Could we use the camera as a sun sensor?
