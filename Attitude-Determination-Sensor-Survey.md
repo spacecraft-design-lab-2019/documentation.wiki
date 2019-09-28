@@ -3,9 +3,10 @@
 |https://www.adcolemai.com/wp-content/uploads/2019/02/AMA-MAI-Sun-Sensor.pdf|Sun Sensor|3.5 g|28x17x2 mm|3.3 or 5 V|Not Listed (raw voltage output)|5 mW|0-5 V output voltage|Not listed|
 |https://www.cubesatshop.com/product/nano-ssoc-a60-analog-sun-sensor|Sun Sensor|3.7 g|27.4x14x5.9 mm|3.3 V|.5 deg ( 3 sigma )|< 2 mA (@ 3.3 V)|0-5 V output voltage|2200 Euro|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-fss-(1).aspx|Sun Sensor|3 g|22x11x5.5 mm|3.3 V|.5 deg (3 sigma)|< 2 mA (@ 3.3 V)|Digital interface (I2C)|Not listed|
+|http://bradford-space.com/products-aocs-cosine-sun-sensors.php|Sun Sensor|24 g|30x20x14.5 mm|Passive|+/- 3 degrees of arc|Passive|Typically produces 5 mA|Not listed|
+|https://www.cubesatshop.com/product/digital-fine-sun-sensor/|Sun Sensor|<5 g|33x11x6 mm|5 V|<0.5 deg|<10 mA|9 way female Nano-D|EUR3,300|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|Magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
-|http://bradford-space.com/products-aocs-cosine-sun-sensors.php|Sun Sensor|24 g|30x20x14.5 mm|Passive|+/- 3 degrees of arc|Passive|Typically produces 5 mA|Not listed|
 |https://www.pololu.com/file/0J731/L3GD20H.pdf|Gyro|Not Listed|3x3x1 mm|2.2-3.6 V|16 bit spanning 245/500/2000 deg/sec|5 mA|I2C or SPI|$12.75|
 
 ### Questions:
