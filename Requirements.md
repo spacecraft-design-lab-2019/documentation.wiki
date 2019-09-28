@@ -18,4 +18,5 @@
 ## Solar Panels/Torque Coils/Antennas
 
 ## GNC/Flight Software
+1. Code will be written in Python
 
