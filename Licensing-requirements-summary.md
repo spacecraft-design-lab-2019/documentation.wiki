@@ -13,10 +13,11 @@
 
 
 #TODO
-Breakdown NOAA license information to the team that's required for them. 
-Initial Contact form 
-License chain of authority - especially because this portion will generate lots of email traffic. 
-FCC reqs
+* Breakdown NOAA license information to the team that's required for them. 
+* Initial Contact form 
+* License chain of authority - especially because this portion will generate lots of email traffic. 
+* FCC reqs
+* IARU reqs
 
 
 #Remote sensing - NOAA
