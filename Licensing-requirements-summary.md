@@ -1,17 +1,29 @@
 #General Req table
 
-|Form|Agency|Deadline|Date Contraint|Predecessors|
-|Initial Contact
-
-
+|Form|Agency|Deadline (w/o slack)|Date Contraint|Predecessors|
+|Initial Contact|NOAA|---|---|---|
+|Liscense application|120 days prior to launch|NOAA|Details: launch info, space segment, ground segment|
+|Public system information summary|NOAA|30 days after License approval|---|liscense approval|
+|Pre-ship Questionaire |30 Days prior to launch |---|---|
+|Deployment notification|7 days after launch|NOAA|---|---|
+|Deployment updates|As requried|NOAA|---|once operational|
+#TODO
+1. Breakdown NOAA license information to team that's required for them. 
+2. Initial Contact form 
+3. License chain of authority - especially because this portion will generate lots of email traffic. 
 
 #Remote sensing - NOAA
 We definitely require this license from NOAA. Primary source: https://www.nesdis.noaa.gov/CRSRA/licenseHome.html
 
 ## Initial Contact 
+This is a google form that NOAA makes clear as being non-binding. https://docs.google.com/a/noaa.gov/forms/d/1STEt0B6EUweGMmk1QyXAoo1KZAnQ1G8JJcnsuifO1SA/viewform?edit_requested=true
+https://www.nesdis.noaa.gov/CRSRA/generalResources.html
+Might be good to say hi early and often to them. 
+
 ## License application
-NOAA has 120 days to do this form. Must submit a hard copy and electronic form. 
+NOAA has 120 days to approve this form once submitted. Must submit a hard copy and electronic form. There's no required format, but a long list of the required information. Flowdown of these details should be broken down to the teams. 
 <details>
+https://www.nesdis.noaa.gov/CRSRA/generalApplication.html
 Sec. I Corporate Information
 The name, street address and mailing address, telephone number and citizenship(s) of (as applicable):
 Applicant as well as any affiliates or subsidiaries;
@@ -68,14 +80,27 @@ The applicant will submit a plan for post-mission disposition of any remote-sens
 </details>
 
 ###Israel sensing limitation document 
-This should be a gimmee. 
+This should be a gimmee. We're clearly underneath the standard of "commercially available" imagery on Israel. 
+
 ### Spacecraft Disposal and Orbital Debris Mitigation Plan
 Standard: https://www.nesdis.noaa.gov/CRSRA/files/USG_Orbital%20Debris_Standard_Practices.pdf
+The standard is loopholey as all heck and our system is low enough and small enough that it should burn without any trouble or risk, but we should still keep this in mind, especially as we develop deployment plans that might kick off debris. Much of this could wait until mission planning stages?
 
 ## Public system information summary
 "NOAA requires licensees to provide a summary of system information that can be made public within 30 days of issuance of the license." https://www.nesdis.noaa.gov/CRSRA/licenseHome.html
 
+## Data Protection Plan
+"A Data Protection Plan (DPP) must be submitted no later than 120-days prior to launch. Applicants and Licensees should consult the resources page for additional guidance on developing a DPP." https://www.nesdis.noaa.gov/CRSRA/generalFAQ.html
+https://www.nesdis.noaa.gov/CRSRA/files/DPP_Template_Word_format_10-03-2018.pdf
 
+## Pre-ship Questionaire 
+This isn't well found on the website, but a form exists for 30 days prior to launch. https://www.nesdis.noaa.gov/CRSRA/pdf/PreShip_Questionnaire_100318.pdf
 
+##Post deployment notice
+This is found in the Pre-ship questionnaire, https://www.nesdis.noaa.gov/CRSRA/pdf/PreShip_Questionnaire_100318.pdf
+
+"Notify CRSRA of successful satellite deployment one week following rocket launch,
+including verification of the achieved altitude, and inclination. Further, notify CRSRA
+once the satellite or payload becomes operational (capable of capturing imagery)."
 
 
