@@ -51,3 +51,5 @@
 * AdaFruit, SparkFun, MikroE brands source their batteries from seemingly reputable Chinese suppliers, have most detailed datasheets
 * TinyCircuits also source from Chinese suppliers, but provide little data on battery cells - questionable
 * Tenergy is based in Silicon Valley; limited options and not found on DigiKey/Mouser
+* We should consider duty cycle requirements, a sun-synchronous orbit might allow us continual solar panel operation. 
+* Should we consider talking to companies early/before our power requirements have a 2nd draft revision? 
