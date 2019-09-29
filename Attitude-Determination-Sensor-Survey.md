@@ -21,6 +21,7 @@
 |https://www.berlin-space-tech.com/portfolio/star-tracker-st400-and-st200/|Star Tracker|40 g|30 x 30 x 38 mm|3.7–5.0 V|10 arcsec (RMS)|650 mW|UART (TTL), RS422 (optional) + i2C + SPI|Not Listed|
 |https://www.cubesatshop.com/product/nst-3-nano-star-tracker/|Star Tracker (w/o baffle)|165 g|50 x 50 x 50 mm|Not Listed|5″/70″ (3-sigma)|Not Listed|Not Listed|‎£30,000|
 |https://www.adcolemai.com/attitude-systems/|Star Tracker (w/o baffle)|170 g|50 x 50 x 47 mm|5.0 V|5.7 arcsec|1.5–2.0 W|UART TTL / I2C|Not Listed|
+|https://www.cubesatshop.com/product/mai-ses-ir-earth-sensor/|Earth Limb Sensor|33 g|43.3 x 31.8 x 31.8 mm|3.3 V|0.25–1.0 deg|132 mW|I2C or SCI|$14,900|
 
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
