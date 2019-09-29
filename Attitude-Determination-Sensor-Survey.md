@@ -17,6 +17,7 @@
 |https://www.analog.com/en/products/adis16375.html?doc=ADIS16375.pdf#product-overview|Gyro|Not Listed|44x47x14 mm|3.3V|300 deg/s|Not Listed|SPI|Not Listed
 |https://www.vectornav.com/products/vn-100/specifications|IMU|3.5 g|24 x 22 x 3 mm|3.2 V to 5.5 V|Heading: 2 deg RMS, Pitch/Roll (Static): 0.5 Deg|185 mW|Serial TTL, SPI|Not Listed|
 |https://sputnix.ru/en/equipment/cubesat-devices/sun-sensor-flight-proof-1|Sun Sensor|10 g|28 х 23 х 11 mm|4-15 V|<0.5 deg (3-Sigma)|15 mW|CAN 2.0B|2,655 Euro|
+|https://www.analog.com/en/products/adis16375.html?doc=ADIS16375.pdf#product-overview|IMU|25 g|44 mm × 47 mm × 14 mm|3.3 V|0.45 deg/s RMS|0.5709 W|SPI|Not Listed|
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
   - I don't think that a magnetorquer is able to perform the same task as magnetometer. They are separate products as the magnetorquer generally just produces the torque by generating a magnetic dipole, but it isn't able to sense the magnetic field itself. 
