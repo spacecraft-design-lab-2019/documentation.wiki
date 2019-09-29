@@ -7,7 +7,7 @@
 |http://bradford-space.com/products-aocs-cosine-sun-sensors.php|Sun Sensor|24 g|30x20x14.5 mm|Passive|+/- 3 degrees of arc|Passive|Typically produces 5 mA|Not listed|
 |http://www.byhead.com/index.php/Product/index/id/11|Sun Sensor|<5 g|33x11x6 mm|5 V|<0.5 deg|<10 mA|9 way female Nano-D|EUR3,300|
 |https://www.cubesatshop.com/product/digital-fine-sun-sensor/|Sun Sensor|<35 g|34x32x20 mm|5 V|<0.5 deg RMS|130 mW peak|RS-485 UART|$12,000|
-|https://www.cubesatshop.com/product/mai-ke-sun-sensor/|Sun Sensor|Not Listed|5.08x1.905x0.20 mm|0 to 250 mV|0.5 deg (3 sigma)|Not Listed|Compatible with MAI-400 ADACS|Pack of 6 for $5,940|
+|https://www.cubesatshop.com/product/mai-ke-sun-sensor/|Sun Sensor|Not Listed|5.08x1.905x0.2 mm|0 to 250 mV|0.5 deg (3 sigma)|Not Listed|Compatible with MAI-400 ADACS|Pack of 6 for $5,940|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|Magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
 |https://www.cubesatshop.com/product/nss-magnetometer/|Magnetometer|<85 g|96x43x17mm|+5V DC|<8 nT|< 750mW|available as 0-5 V analogue outputs or as Digital Serial Interface|$15000|
