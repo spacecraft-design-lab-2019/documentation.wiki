@@ -12,7 +12,7 @@
 |https://cdn-shop.adafruit.com/datasheets/HMC5883L_3-Axis_Digital_Compass_IC.pdf|Magnetometer|18 mg|3.0x3.0x0.9mm|1.26 to 3.5 V|±0.8mT|100 micro-amp|I2C|Not listed| 
 |https://www.pololu.com/file/0J731/L3GD20H.pdf|Gyro|Not Listed|3x3x1 mm|2.2-3.6 V|16 bit spanning 245/500/2000 deg/sec|5 mA|I2C or SPI|$12.75|
 |https://www.siliconsensing.com/products/gyroscopes/crm-pinpoint/|Gyro|0.3 g|6.3x5.5x2.7 mm|3 V|0.14 deg/sec|4 mA|SPI|<$50|
-|https://www.analog.com/en/products/adis16375.html?doc=ADIS16375.pdf#product-overview|Gyro|Not Included|44x47x14 mm|3.3V|300 deg/s|Not Included|SPI|Not Included
+|https://www.analog.com/en/products/adis16375.html?doc=ADIS16375.pdf#product-overview|Gyro|Not Listed|44x47x14 mm|3.3V|300 deg/s|Not Listed|SPI|Not Listed
 |https://www.vectornav.com/products/vn-100/specifications|IMU|3.5 g|24 x 22 x 3 mm|3.2 V to 5.5 V|Heading: 2 deg RMS, Pitch/Roll (Static): 0.5 Deg|185 mW|Serial TTL, SPI|Not Listed|
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
