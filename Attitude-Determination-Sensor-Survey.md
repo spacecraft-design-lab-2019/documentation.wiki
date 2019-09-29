@@ -21,6 +21,7 @@
 |https://www.berlin-space-tech.com/portfolio/star-tracker-st400-and-st200/|Star Tracker|40 g|30 x 30 x 38 mm|3.7–5.0 V|10 arcsec (RMS)|650 mW|UART (TTL), RS422 (optional) + i2C + SPI|Not Listed|
 |https://www.cubesatshop.com/product/nst-3-nano-star-tracker/|Star Tracker (w/o baffle)|165 g|50 x 50 x 50 mm|Not Listed|5″/70″ (3-sigma)|Not Listed|Not Listed|‎£30,000|
 |https://www.adcolemai.com/attitude-systems/|Star Tracker (w/o baffle)|170 g|50 x 50 x 47 mm|5.0 V|5.7 arcsec|1.5–2.0 W|UART TTL / I2C|Not Listed|
+
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
   - I don't think that a magnetorquer is able to perform the same task as magnetometer. They are separate products as the magnetorquer generally just produces the torque by generating a magnetic dipole, but it isn't able to sense the magnetic field itself. 
@@ -28,6 +29,7 @@
   - Since we are planning on using the camera to take pictures of the Earth, I don't think we can use it as a Sun Sensor. We could use it as a nadir sensor possibly.
 - Can we use GPS for attitude determination (phase difference between antennas)?
   - I don't believe this would work. From what I understand, to do attitude determination using GPS, we either need a (very) large baseline between multiple antennas, or very accurate direction-of-arrival information for each GNSS signal.
+
 ### Comments:
 - The ST200 from Berlin Space Technologies is our best bet for a COTS PocketQube Star Tracker, even if it takes up almost 25% of our available volume.  The other options are some combination of too big and too expensive.
 - There are researchers in Japan and Korea working on an [Arcsecond Pico Star Tracker (APST)](https://www.jstage.jst.go.jp/article/tjsass/60/6/60_T-16-65/_pdf/-char/en) that is probably closest to what we need, but there's no ETA on when this could be available for us to use.  
