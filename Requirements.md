@@ -21,6 +21,8 @@
 1. Code will be written in Python
 
 ## Licensing
+<details>
+<summary> Details and breakout in progress on seperate page. </summary>
 ### General
 This list likely not exhaustive. Details on the licensing page.  
 ### 1. Remote Sensing - NOAA
@@ -29,3 +31,4 @@ This list likely not exhaustive. Details on the licensing page.
 #### c. Data Protection Plan
 
 ### 2. 
+</details>
