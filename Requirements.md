@@ -19,16 +19,17 @@
 
 ## GNC/Flight Software
 1. Code will be written in Python
+2. The flight software shall use information from gyroscopes, magnetometers, sun sensors, and star trackers to determine spacecraft attitude
 
 ## Licensing
 <details>
-<summary> Details and breakout in progress on seperate page. </summary>
+<summary> Details and breakout in progress on separate page. </summary>
 
 ### General
 This list likely not exhaustive. Details on the licensing page.  
 ### 1. Remote Sensing - NOAA
 #### a. Initial Contact Form (optional)
-#### b. Remote Sensing Liscense
+#### b. Remote Sensing License
 #### c. Data Protection Plan
 
 ### 2. 
