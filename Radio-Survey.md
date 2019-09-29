@@ -3,7 +3,7 @@
 * Link budget possible with available ground systems
 * Min datarate TBD
 * Target datarate TBD
-* Must have no dimension larger than 40mm
+* Must have no dimension larger than 40mm (not really an issue)
 
 
 | Design                 | Modulation | Dimensions | Voltage | Tx Current | Rx Current | Output Power | Rx Sensitivity |
@@ -17,3 +17,13 @@
 
 ### Design Considerations
 * Isotropic vs Directional Antennas. ACS failure effects, fallback communications, antenna diversity. Dual radios?
+
+### Open Questions
+* Orbit altitude, flyover range?
+* What ground systems are available?
+* Minimum and target data rates
+* Power budget
+
+### ToDo
+* Answer open questions
+* Put together link budget
