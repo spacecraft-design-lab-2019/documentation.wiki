@@ -28,8 +28,9 @@
 |[Renata ICP651321PA](https://www.mouser.com/ProductDetail/Renata/ICP651321PA?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O1DFe%252BnXbBYo%3D)|23x13x6.6mm|3.3g|3.7V|120mAh|1C (120mA)|
 |[Renata ICP501421PS](https://www.mouser.com/ProductDetail/Renata/ICP501421PS?qs=sGAEpiMZZMuXcNZ31nzYhXht66Ayoktb3icKK%2FW750E%3D)|22.5x14.1x.2mm|3.1g|3.7V|115mAh|1C (115mA)|
 |[Renata ICP501022UPM](https://www.mouser.com/ProductDetail/Renata/ICP501022UPM?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OsHGTKt3yZ2Q%3D)|24x10x5.5mm|2.6g|3.7V|80mAh|1C (80mA)|
+|[Padre Electronics PD501221](https://www.pdbattery.com/small-lipo-battery-pd501221.html)|21x12x5mm|2.5g|3.7V|80mAh|?|
+|[Padre Electronics PD521417](https://www.pdbattery.com/very-small-lipo-pd521417-60mah.html)|19x14x5.2mm|1g|3.7V|80mAh|2C|
 |[TinyCircuits ASR00011](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00011?qs=sGAEpiMZZMuXcNZ31nzYhVDpnbDBeICu9zio2U1xinw%3D)|16x15x5mm|1.65g|3.7V|70mAh|?|
-
 
 ### Links
 * https://hypercellbattery.com/lithtium-polymer-battery/ [mfg. catalog, supplier for MikroE]
@@ -51,5 +52,6 @@
 * AdaFruit, SparkFun, MikroE brands source their batteries from seemingly reputable Chinese suppliers, have most detailed datasheets
 * TinyCircuits also source from Chinese suppliers, but provide little data on battery cells - questionable
 * Tenergy is based in Silicon Valley; limited options and not found on DigiKey/Mouser
+* Padre Electronics is also a Chinese supplier, requires an inquiry for price/ ordering
 * We should consider duty cycle requirements, a sun-synchronous orbit might allow us continual solar panel operation. 
 * Should we consider talking to companies early/before our power requirements have a 2nd draft revision? 
