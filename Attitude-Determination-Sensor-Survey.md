@@ -8,6 +8,7 @@
 |http://www.byhead.com/index.php/Product/index/id/11|Sun Sensor|<5 g|33x11x6 mm|5 V|<0.5 deg|<10 mA|9 way female Nano-D|EUR3,300|
 |https://www.cubesatshop.com/product/digital-fine-sun-sensor/|Sun Sensor|<35 g|34x32x20 mm|5 V|<0.5 deg RMS|130 mW peak|RS-485 UART|$12,000|
 |https://www.cubesatshop.com/product/mai-ke-sun-sensor/|Sun Sensor|Not Listed|5.08x1.905x0.2 mm|0 to 250 mV|0.5 deg (3 sigma)|Not Listed|Compatible with MAI-400 ADACS|Pack of 6 for $5,940|
+|https://sputnix.ru/en/equipment/cubesat-devices/sun-sensor-flight-proof-1|Sun Sensor|10 g|28 х 23 х 11 mm|4-15 V|<0.5 deg (3-Sigma)|15 mW|CAN 2.0B|2,655 Euro|
 |https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-m315.aspx|Magnetometer|8 g|23x20x8 mm|3.3-5 V|15 nT|2.5 mA (@ 3.3 V)|Digital interface (I2C slave)|Not listed|
 |https://www.st.com/en/mems-and-sensors/iis2mdc.html|Magnetometer|Not Listed|2x2x.7 mm|1.76-3.6 V|1.13 mA|Not Listed|I2C or SPI|Not listed|
 |https://www.cubesatshop.com/product/nss-magnetometer/|Magnetometer|<85 g|96x43x17mm|+5V DC|<8 nT|< 750mW|available as 0-5 V analogue outputs or as Digital Serial Interface|$15000|
@@ -16,7 +17,6 @@
 |https://www.siliconsensing.com/products/gyroscopes/crm-pinpoint/|Gyro|0.3 g|6.3x5.5x2.7 mm|3 V|0.14 deg/sec|4 mA|SPI|<$50|
 |https://www.analog.com/en/products/adis16375.html?doc=ADIS16375.pdf#product-overview|Gyro|Not Listed|44x47x14 mm|3.3V|300 deg/s|Not Listed|SPI|Not Listed
 |https://www.vectornav.com/products/vn-100/specifications|IMU|3.5 g|24 x 22 x 3 mm|3.2 V to 5.5 V|Heading: 2 deg RMS, Pitch/Roll (Static): 0.5 Deg|185 mW|Serial TTL, SPI|Not Listed|
-|https://sputnix.ru/en/equipment/cubesat-devices/sun-sensor-flight-proof-1|Sun Sensor|10 g|28 х 23 х 11 mm|4-15 V|<0.5 deg (3-Sigma)|15 mW|CAN 2.0B|2,655 Euro|
 |https://www.analog.com/en/products/adis16375.html?doc=ADIS16375.pdf#product-overview|IMU|25 g|44 mm × 47 mm × 14 mm|3.3 V|0.45 deg/s RMS|0.5709 W|SPI|Not Listed|
 |https://www.berlin-space-tech.com/portfolio/star-tracker-st400-and-st200/|Star Tracker|40 g|30 x 30 x 38 mm|3.7–5.0 V|10 arcsec (RMS)|650 mW|UART (TTL), RS422 (optional) + i2C + SPI|Not Listed|
 |https://www.cubesatshop.com/product/nst-3-nano-star-tracker/|Star Tracker (w/o baffle)|165 g|50 x 50 x 50 mm|Not Listed|5″/70″ (3-sigma)|Not Listed|Not Listed|‎£30,000|
