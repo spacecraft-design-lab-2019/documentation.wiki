@@ -20,3 +20,12 @@
 ## GNC/Flight Software
 1. Code will be written in Python
 
+## Licensing
+### General
+This list likely not exhaustive. Details on the licensing page.  
+### 1. Remote Sensing - NOAA
+#### a. Initial Contact Form (optional)
+#### b. Remote Sensing Liscense
+#### c. Data Protection Plan
+
+### 2. 
