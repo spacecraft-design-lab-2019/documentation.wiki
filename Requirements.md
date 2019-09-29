@@ -29,7 +29,7 @@
 9. The ACDS sensors shall be capable of operating between -30 degrees Celsius and 85 degrees Celsius.
 10. The flight software shall be capable of implementing a safe mode in the case of GNC anomaly.
 11. The flight software shall be receptive to control inputs from the ground. 
-
+12. The GNC system shall be capable of 10 degrees of pointing accuracy (derived from Mission Requirement).
 
 ## Licensing
 <details>
