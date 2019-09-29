@@ -8,3 +8,6 @@
 | OpenLST (CC1110)       | 500GFSK    |            |         |            |            |              |
 | S6C (Si4463)           | 500GFSK    |QFN         | 3.3v    |            |            | 20dBm        |
 | LoRa (Semtech SX1278?) | LoRa       |QFN         |         |            |            |              |
+
+### Links:
+* https://www.planet.com/pulse/planet-openlst-radio-solution-for-cubesats/
