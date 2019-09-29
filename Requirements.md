@@ -24,6 +24,11 @@
 4. The flight software shall send attitude control signals to the relevant spacecraft actuators at a frequency no less than __ Hz.  (TBD)
 5. The flight software shall implement an attitude determination filter to compensate for noise and model uncertainty.
 6. The flight software shall manipulate the spacecraft attitude so that the camera is appropriately placed during pass(es) of the photography objective(s).  (Need more information about photography requirements.)
+7. The actuators shall keep the rotation rate below 1 deg/s (?) during the photography phase of the mission. 
+8. The flight software shall be robust to filter diversion. 
+9. The ACDS sensors shall be capable of operating between -30 degrees Celsius and 85 degrees Celsius.
+10. The flight software shall be capable of implementing a safe mode in the case of GNC anomaly.
+11. The flight software shall be receptive to control inputs from the ground. 
 
 
 ## Licensing
