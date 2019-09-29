@@ -13,9 +13,11 @@
 
 
 #TODO
-1. Breakdown NOAA license information to team that's required for them. 
-2. Initial Contact form 
-3. License chain of authority - especially because this portion will generate lots of email traffic. 
+Breakdown NOAA license information to the team that's required for them. 
+Initial Contact form 
+License chain of authority - especially because this portion will generate lots of email traffic. 
+FCC reqs
+
 
 #Remote sensing - NOAA
 We definitely require this license from NOAA. Primary source: https://www.nesdis.noaa.gov/CRSRA/licenseHome.html
