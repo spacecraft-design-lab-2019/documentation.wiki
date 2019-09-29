@@ -18,6 +18,8 @@
 |https://www.vectornav.com/products/vn-100/specifications|IMU|3.5 g|24 x 22 x 3 mm|3.2 V to 5.5 V|Heading: 2 deg RMS, Pitch/Roll (Static): 0.5 Deg|185 mW|Serial TTL, SPI|Not Listed|
 ### Questions:
 - Could we use the attitude control magnetorquers for attitude determination?
+  - I don't think that a magnetorquer is able to perform the same task as magnetometer. They are separate products as the magnetorquer generally just produces the torque by generating a magnetic dipole, but it isn't able to sense the magnetic field itself. 
 - Could we use the camera as a sun sensor?
+  - Since we are planning on using the camera to take pictures of the Earth, I don't think we can use it as a Sun Sensor. We could use it as a nadir sensor possibly.
 - Can we use GPS for attitude determination (phase difference between antennas)?
   - I don't believe this would work. From what I understand, to do attitude determination using GPS, we either need a (very) large baseline between multiple antennas, or very accurate direction-of-arrival information for each GNSS signal.
