@@ -12,7 +12,7 @@
 
 
 
-#TODO
+# TODO
 * Breakdown NOAA license information to the team that's required for them. 
 * Initial Contact form 
 * License chain of authority - especially because this portion will generate lots of email traffic. 
@@ -20,7 +20,7 @@
 * IARU reqs
 
 
-#Remote sensing - NOAA
+# Remote sensing - NOAA
 We definitely require this license from NOAA. Primary source: https://www.nesdis.noaa.gov/CRSRA/licenseHome.html
 
 ## Initial Contact 
@@ -90,7 +90,7 @@ The applicant will submit a plan for post-mission disposition of any remote-sens
 
 
 
-###Israel sensing limitation document 
+### Israel sensing limitation document 
 This should be a gimmee. We're clearly underneath the standard of "commercially available" imagery on Israel. 
 
 ### Spacecraft Disposal and Orbital Debris Mitigation Plan
@@ -113,5 +113,11 @@ This is found in the Pre-ship questionnaire, https://www.nesdis.noaa.gov/CRSRA/p
 "Notify CRSRA of successful satellite deployment one week following rocket launch,
 including verification of the achieved altitude, and inclination. Further, notify CRSRA
 once the satellite or payload becomes operational (capable of capturing imagery)."
+
+
+# FCC
+
+# IARU
+This is largely a subset of FCC 
 
 
