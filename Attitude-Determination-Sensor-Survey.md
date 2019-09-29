@@ -30,4 +30,4 @@
   - I don't believe this would work. From what I understand, to do attitude determination using GPS, we either need a (very) large baseline between multiple antennas, or very accurate direction-of-arrival information for each GNSS signal.
 ### Comments:
 - The ST200 from Berlin Space Technologies is our best bet for a COTS PocketQube Star Tracker, even if it takes up almost 25% of our available volume.  The other options are some combination of too big and too expensive.
-- There are researchers in Japan and Korea working on an Arcsecond Pico Star Tracker (APST) that is probably closest to what we need, but there's no ETA on when this could be available for us to use.
+- There are researchers in Japan and Korea working on an [Arcsecond Pico Star Tracker (APST)](https://www.jstage.jst.go.jp/article/tjsass/60/6/60_T-16-65/_pdf/-char/en) that is probably closest to what we need, but there's no ETA on when this could be available for us to use.  
