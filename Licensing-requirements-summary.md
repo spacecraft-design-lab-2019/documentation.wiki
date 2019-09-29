@@ -6,8 +6,8 @@
 |Liscense application|NOAA|120 days prior to launch|Details: launch info, space segment, ground segment|
 |Public system information summary|NOAA|30 days after License approval|---|liscense approval|
 |Pre-ship Questionaire |NOAA|30 Days prior to launch |---|---|
-|Deployment notification|NOAA|7 days after launch|NOAA|---|---|
-|Deployment updates|As requried|NOAA|---|once operational|
+|Deployment notification|NOAA|7 days after launch|---|---|---|
+|Deployment updates|NOAA|As requried|---|once operational|
 
 
 
