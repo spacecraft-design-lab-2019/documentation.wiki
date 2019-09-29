@@ -23,6 +23,7 @@
 3. The flight software shall use information about Earth’s magnetic field along its trajectory as well as trajectory optimization algorithms to control the spacecraft attitude over time
 4. The flight software shall send attitude control signals to the relevant spacecraft actuators at a frequency no less than __ Hz.  (TBD)
 5. The flight software shall implement an attitude determination filter to compensate for noise and model uncertainty.
+6. The flight software shall manipulate the spacecraft attitude so that the camera is appropriately placed during pass(es) of the photography objective(s).  (Need more information about photography requirements.)
 
 
 ## Licensing
