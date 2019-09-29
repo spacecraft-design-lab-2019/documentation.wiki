@@ -3,11 +3,15 @@
 |Form|Agency|Deadline (w/o slack)|Date Contraint|Predecessors|
 |----|------|--------------------|-------------|---------|
 |Initial Contact|NOAA| | | |
-|Liscense application|120 days prior to launch|NOAA|Details: launch info, space segment, ground segment|
+|Liscense application|NOAA|120 days prior to launch|Details: launch info, space segment, ground segment|
 |Public system information summary|NOAA|30 days after License approval|---|liscense approval|
-|Pre-ship Questionaire |30 Days prior to launch |---|---|
-|Deployment notification|7 days after launch|NOAA|---|---|
+|Pre-ship Questionaire |NOAA|30 Days prior to launch |---|---|
+|Deployment notification|NOAA|7 days after launch|NOAA|---|---|
 |Deployment updates|As requried|NOAA|---|once operational|
+
+
+
+
 #TODO
 1. Breakdown NOAA license information to team that's required for them. 
 2. Initial Contact form 
@@ -79,6 +83,9 @@ Any other relationship between the applicant, affiliate, or subsidiary and the U
 Any plans to provide preferred or exclusive access to the unenhanced data to any particular user or class of users.
 The applicant will submit a plan for post-mission disposition of any remote-sensing satellites owned or operated by the applicant. If the satellite disposition involves an atmospheric re-entry the applicant must provide an estimate of the total debris casualty area of the system's components and structure likely to survive re-entry.
 </details>
+
+
+
 
 ###Israel sensing limitation document 
 This should be a gimmee. We're clearly underneath the standard of "commercially available" imagery on Israel. 
