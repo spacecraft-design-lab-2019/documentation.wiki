@@ -1,9 +1,8 @@
 #General Req table
 
 |Form|Agency|Deadline (w/o slack)|Date Contraint|Predecessors|
-|Initial Contact|NOAA|---|---|---|
-
-
+|----|------|--------------------|-------------|---------|
+|Initial Contact|NOAA| | | |
 |Liscense application|120 days prior to launch|NOAA|Details: launch info, space segment, ground segment|
 |Public system information summary|NOAA|30 days after License approval|---|liscense approval|
 |Pre-ship Questionaire |30 Days prior to launch |---|---|
