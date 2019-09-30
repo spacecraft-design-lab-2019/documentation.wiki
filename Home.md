@@ -40,6 +40,7 @@ Design and test...
    * microprocessor
    * sensors
    * radios (UHF and S-Band)
+   * camera
    * battery charging circuit
    * power regulation circuit
    * burnwire circuit
