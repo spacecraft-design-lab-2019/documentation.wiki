@@ -118,6 +118,6 @@ once the satellite or payload becomes operational (capable of capturing imagery)
 # FCC
 
 # IARU
-This is largely a subset of FCC 
+All satellites must have frequencies coordinated by IARU, ITU, and any national spectrum management agency. (This is largely a subset of FCC)
 
 
