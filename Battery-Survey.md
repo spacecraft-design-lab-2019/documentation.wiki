@@ -50,6 +50,7 @@
 * https://www.digikey.com/short/p2bz1z [search for batteries on DigiKey]
 * https://sst-soa.arc.nasa.gov/03-power [overview of batteries on small sats and cubesats, may only be useful as a reference as batteries all seem too large]
 * https://static1.squarespace.com/static/53ce14b9e4b03fc272f43709/t/586e5e95e4fcb57853a2947b/1483628182901/Bugryniec+mini+project+report.pdf [overview of battery type choice, testing, and safety]
+* https://commonsensehome.com/18650-battery [overview of 18650 batteries]
 
 
 ### Notes
