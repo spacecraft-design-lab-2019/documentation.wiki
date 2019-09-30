@@ -13,22 +13,24 @@
 |[Renata ICP622540PMT](https://www.mouser.com/ProductDetail/Renata/ICP622540PMT?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OOot33oTqiiQ%3D)|42.5x25.7x6.5mm|11g|3.7V|600mAh|1C (600mA)|
 |[Jauch Quartz LP802036JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP802036-PCM-WIRES-50MM/1908-1359-ND/9560981)|38x20.5x8.5mm|8g|3.7V|500mAh|2C (1000mA)|
 |[TinyCircuits ASR00035](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00035?qs=sGAEpiMZZMuXcNZ31nzYhRfWkipPMnn048o78HUJZXY%3D)|31x20x9.5mm|9.3g|3.7V|500mAh|?|
-|[AdaFruit 1578](https://www.adafruit.com/product/1578)|36x29x4.75mm|10.5g|3.7V|500mAh|1C (500mAh)|
+|[AdaFruit 1578](https://www.adafruit.com/product/1578)|36x29x4.75mm|10.5g|3.7V|500mAh|1C (500mA)|
 |[Renata ICP582930PR-01](https://www.mouser.com/ProductDetail/Renata/ICP582930PR-01?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OX6La6aRGPp4%3D)|32x29.5x6.2mm|9.1g|3.7V|450mAh|1C (450mA)|
 |[Jauch Quartz LP333437JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP333437JU-PCM-WIRES-50MM/1908-1390-ND/9562753)|39x34x4mm|10g|3.7V|430mAh|2C (860mA)|
 |[AdaFruit 3898](https://www.digikey.com/product-detail/en/adafruit-industries-llc/3898/1528-2731-ND/9685336)|37x17.5x8.2mm|8.2g|3.7V|400mAh|1.5C (600mA)|
 |[Renata ICP602823PA-01](https://www.mouser.com/ProductDetail/Renata/ICP602823PA-01?qs=sGAEpiMZZMuXcNZ31nzYhdBkZl3DtybHCZAnf%2FBP2JU%3D)|28.2x25.5x6.4mm|7.3g|3.7V|350mAh|1C (350mA)|
+|[AdaFruit 2750](https://www.adafruit.com/product/2750)|36x20x5.6mm|7.9g|3.7V|350mAh|1C (350mA)|
 |[TinyCircuits ASR00007](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00007?qs=sGAEpiMZZMuXcNZ31nzYhWU9pPI3i6ApO4tzyQsVfbI%3D)|24x24x5.75mm|5.9g|3.7V|270mAh|?|
 |[Renata ICP521630PM](https://www.mouser.com/ProductDetail/Renata/ICP521630PM?qs=sGAEpiMZZMuXcNZ31nzYhXht66AyoktbAomnvfkiFzU%3D)|31.5x17x5.7mm|5.4g|3.7V|250mAh|1C (250mA)|
 |[MikroE MIKROE-2759](https://www.mikroe.com/li-polymer-battery-37v-190mah)|24.5x23.5x4.2mm|4.5g|3.7V|190mAh|2C<sub>5</sub>A (76mA)|
 |[Renata ICP641620PA](https://www.mouser.com/ProductDetail/Renata/ICP641620PA?qs=sGAEpiMZZMuXcNZ31nzYhXht66AyoktbENiJk91x%252B6s%3D)|21.5x16x6.9mm|3.9g|3.7V|165mAh|1C (165mA)|
 |[Renata ICP402025PC-01](https://www.mouser.com/ProductDetail/Renata/ICP402025PC-1?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O4IjliSK8X6A%3D)|27.5x20.5x4.3mm|4g|3.7V|155mAh|1C (155mA)|
 |[TinyCircuits ASR00003](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00003?qs=sGAEpiMZZMuXcNZ31nzYhWU9pPI3i6ApDvSN63BTRzI%3D)|20x20x5mm|3.77g|3.7V|150mAh|?|
+|[AdaFruit 1317](https://www.adafruit.com/product/1317)|26.02x19.75x3.8mm|4.65g|3.7V|150mAh|1C (150mA)|
 |[Renata ICP581323PA](https://www.mouser.com/ProductDetail/Renata/ICP581323PA?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O1jlSd%2F5uiN0%3D)|24.5x13.2x6.2mm|3.7g|3.7V|145mAh|1C (145mA)|
 |[Renata ICP401230UPR](https://www.mouser.com/ProductDetail/Renata/ICP401230UPR?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O0KNPP7vRoRE%3D)|31x12.7x4.5mm|3.5g|3.7V|130mAh|1C (130mA)|
 |[Renata ICP651321PA](https://www.mouser.com/ProductDetail/Renata/ICP651321PA?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O1DFe%252BnXbBYo%3D)|23x13x6.6mm|3.3g|3.7V|120mAh|1C (120mA)|
 |[Renata ICP501421PS](https://www.mouser.com/ProductDetail/Renata/ICP501421PS?qs=sGAEpiMZZMuXcNZ31nzYhXht66Ayoktb3icKK%2FW750E%3D)|22.5x14.1x.2mm|3.1g|3.7V|115mAh|1C (115mA)|
-|[AdaFruit 1570](https://www.adafruit.com/product/1570)|31x11.5x3.8mm|3g|3.7V|105mAh|1C (105mAh)|
+|[AdaFruit 1570](https://www.adafruit.com/product/1570)|31x11.5x3.8mm|3g|3.7V|105mAh|1C (105mA)|
 |[Renata ICP501022UPM](https://www.mouser.com/ProductDetail/Renata/ICP501022UPM?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OsHGTKt3yZ2Q%3D)|24x10x5.5mm|2.6g|3.7V|80mAh|1C (80mA)|
 |[Padre Electronics PD501221](https://www.pdbattery.com/small-lipo-battery-pd501221.html)|21x12x5mm|2.5g|3.7V|80mAh|?|
 |[Padre Electronics PD521417](https://www.pdbattery.com/very-small-lipo-pd521417-60mah.html)|19x14x5.2mm|1g|3.7V|80mAh|2C|
