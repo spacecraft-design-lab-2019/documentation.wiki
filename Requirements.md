@@ -7,11 +7,16 @@
 6. The spacecraft shall conform to the [1p PocketQube specification](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/PocketQube_Standard_v1.pdf).
 7. The spacecraft shall be compatible with the [AlbaPod deployer ICD](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/Alba_ICD_v0.1.pdf).
 
-## Mechanical/Structure/Batteries
-### Suggestions
+
+## Suggestions
 1. All spacecraft structures shall comply with structural design, test, and service life factors specified by [NASA-STD-5001](https://standards.nasa.gov/standard/nasa/nasa-std-5001) (OR [ECSS-E-ST-32-10](https://ecss.nl/standard/ecss-e-st-32-10c-rev-2-corr-1-structural-factors-of-safety-for-spaceflight-hardware-1-august-2019/))
 2. All spacecraft mechanisms shall comply with [NASA-STD-5017](https://standards.nasa.gov/standard/nasa/nasa-std-5017) (OR [ECSS-E-ST-33-01](https://ecss.nl/standard/ecss-e-st-33-01c-rev-2-1-march-2019-space-engineering-mechanisms/))
-3. The spacecraft shall be verified to be compatible with the mechanical and thermal environments expected of launch on the [SpaceX Falcon 9](https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf) vehicle (User's Guide Section 4), in compliance with the above listed standards.
+
+## Interfacing and Integration
+1. The spacecraft shall be verified to be compatible with the mechanical and thermal environments expected of launch on the [SpaceX Falcon 9](https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf) vehicle (User's Guide Section 4), in compliance with the above listed standards.
+2. The spacecraft shall have a mass of less than or equal to 250 g per 1p
+
+## Mechanical/Structure/Batteries
 
 ## Flight Computer/Sensors
 
@@ -30,6 +35,10 @@
 10. The flight software shall be capable of implementing a safe mode in the case of GNC anomaly.
 11. The flight software shall be receptive to control inputs from the ground. 
 12. The GNC system shall be capable of 10 degrees of pointing accuracy (derived from Mission Requirement).
+
+## Qualification Testing
+1. The spacecraft shall complete a vibration test for sinusoidal and random vibration prior to integration into AlbaPod.
+2. The spacecraft shall complete a thermal vacuum bakeout to boil off sublimates and de-risk outgassing issues prior to integration into AlbaPod.
 
 ## Licensing
 <details>
