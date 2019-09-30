@@ -30,7 +30,12 @@
   - Since we are planning on using the camera to take pictures of the Earth, I don't think we can use it as a Sun Sensor. We could use it as a nadir sensor possibly.
 - Can we use GPS for attitude determination (phase difference between antennas)?
   - I don't believe this would work. From what I understand, to do attitude determination using GPS, we either need a (very) large baseline between multiple antennas, or very accurate direction-of-arrival information for each GNSS signal.
-
+- What's the overall budget/attitude sensor budget?
+- How space-tested/rad hardened must components be? Are COTS MEMS devices ok?
+- What's the mission length?
+- What are the orbit knowledge requirments for the control algorithm? Will we have/need a GPS receiver
+- Does infrastructure exist for the coupled attitude control/power generation issue (i.e. you have less available energy for using the magnetorquers when the solar arrays are pointed away from the sun)? Should this be discussed at the systems level? Should we be able to control based solely on batteries? etc.
+- Where does flight software begin and firmware end? Is GNC responsible for boot-up? etc.
 ### Comments:
 - The ST200 from Berlin Space Technologies is our best bet for a COTS PocketQube Star Tracker, even if it takes up almost 25% of our available volume.  The other options are some combination of too big and too expensive.
   - Operating temperature range is -20°C to +40°C, which is narrower than desired and slightly concerning
