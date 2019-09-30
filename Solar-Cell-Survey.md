@@ -5,8 +5,12 @@
 |https://www.digikey.com/product-detail/en/ixys/SLMD121H4/SLMD121H4-ND/2754275|43.00mm x 14.00mm x 2.00mm|2.52V|25%|Yes|Yes|
 |http://www.azurspace.com/index.php/en/products/products-space/space-solar-cells|40mmx80mmx110um|2.7V|29.5%|Yes|Yes|
 |https://www.sparkfun.com/datasheets/Prototyping/Solar/bpw34.pdf|5.4mmx4.3mmx3.2mm|350mV|-|Yes|Yes|
+|https://www.trisolx.com/solar-cells/|10mmx26.3mmx160um|2.62V|28%|Yes|Unknown|
 
 ### Notes
 1. Based on AlbaPod ICD v0.1, 2 solar panel envelopes should have size 10.5*54.5 [mm]. 
 2. What are the power requirements? Will we need folding solar assemblies? This drives selection in part. 
 3. Azurespace product is too large, but offers customization. (And they have TONS of heritage)
+4. Albacore has pre-made pocketQube solar panels at http://www.albaorbital.com/hardware/solar-panels-1p-set-qty-5
+-This uses Spectrolab's TASJ solar cells, which may be custom made (Might be able to go to spectrolab?)
+5. Trisolx's solar cells are "cut" versions of Azurspace's 3G28C that would actually fit
