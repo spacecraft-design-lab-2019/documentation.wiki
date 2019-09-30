@@ -25,6 +25,8 @@
 ## Flight Computer/Sensors
 
 ## Solar Panels/Torque Coils/Antennas
+1. No dimension of the solar cells or antennas shall be larger than 45mm before deployment. 
+
 
 ## GNC/Flight Software
 1. The flight software shall be written in Python
