@@ -26,6 +26,7 @@
 
 ## Solar Panels/Torque Coils/Antennas
 1. No dimension of the solar cells or antennas shall be larger than 45mm before deployment. 
+2. The solar panels & any deployment mechanisms must remain within 7mm of the satellite before deployment
 
 
 ## GNC/Flight Software
