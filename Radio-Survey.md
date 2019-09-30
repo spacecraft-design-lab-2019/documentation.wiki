@@ -20,6 +20,7 @@
 * Do we want integrated circuits or individual components?
 * What type of amplification is necessary? What power draw will that require and can our power budget allow for that?
 * How strict is the size restriction? The current size requirements prohibit the use of the OpenLST option, which is shown in the reference material to be reliable.
+* Is there a minimum frequency requirement for the radio?
 
 ### Other Considerations:
 Planet’s UHF radio has been integrated and flown on 200 satellites; Planet has contacted 100% of its successfully deployed Dove CubeSats. OpenLST reliability may benefit from the flight experience and radio development expertise of Planet. According to Planet, communications subsystems contribute to at least 29% of CubeSat failures in the first 90 days on-orbit.
