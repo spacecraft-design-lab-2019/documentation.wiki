@@ -19,6 +19,8 @@
 ## Mechanical/Structure/Batteries
 1. A model of the spacecraft will be made in SolidWorks
 2. All materials used on the spacecraft must be able to withstand expected environmental conditions
+3. The spacecraft must have secure mounting for sensors and batteries
+4. The batteries must have no dimension larger than 45mm
 
 ## Flight Computer/Sensors
 
