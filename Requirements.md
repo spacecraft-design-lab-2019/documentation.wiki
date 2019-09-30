@@ -21,6 +21,7 @@
 2. All materials used on the spacecraft must be able to withstand expected environmental conditions
 3. The spacecraft must have secure mounting for sensors and batteries
 4. The batteries must have no dimension larger than 45mm
+5. Batteries shall meet or exceed the UL 1642 lithium battery testing specifications
 
 ## Flight Computer/Sensors
 
