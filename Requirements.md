@@ -17,6 +17,8 @@
 2. The spacecraft shall have a mass of less than or equal to 250 g per 1p
 
 ## Mechanical/Structure/Batteries
+1. A model of the spacecraft will be made in SolidWorks
+2. All materials used on the spacecraft must be able to withstand expected environmental conditions
 
 ## Flight Computer/Sensors
 
