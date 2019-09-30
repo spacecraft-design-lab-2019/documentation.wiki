@@ -13,7 +13,7 @@
 |[Renata ICP622540PMT](https://www.mouser.com/ProductDetail/Renata/ICP622540PMT?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OOot33oTqiiQ%3D)|42.5x25.7x6.5mm|11g|3.7V|600mAh|1C (600mA)|
 |[Jauch Quartz LP802036JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP802036-PCM-WIRES-50MM/1908-1359-ND/9560981)|38x20.5x8.5mm|8g|3.7V|500mAh|2C (1000mA)|
 |[TinyCircuits ASR00035](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00035?qs=sGAEpiMZZMuXcNZ31nzYhRfWkipPMnn048o78HUJZXY%3D)|31x20x9.5mm|9.3g|3.7V|500mAh|?|
-|[AdaFruit 1578](https://www.adafruit.com/product/1578)|29x36x4.75mm|10.5g|3.7V|500mAh|1C (500mAh)|
+|[AdaFruit 1578](https://www.adafruit.com/product/1578)|36x29x4.75mm|10.5g|3.7V|500mAh|1C (500mAh)|
 |[Renata ICP582930PR-01](https://www.mouser.com/ProductDetail/Renata/ICP582930PR-01?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OX6La6aRGPp4%3D)|32x29.5x6.2mm|9.1g|3.7V|450mAh|1C (450mA)|
 |[Jauch Quartz LP333437JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP333437JU-PCM-WIRES-50MM/1908-1390-ND/9562753)|39x34x4mm|10g|3.7V|430mAh|2C (860mA)|
 |[AdaFruit 3898](https://www.digikey.com/product-detail/en/adafruit-industries-llc/3898/1528-2731-ND/9685336)|37x17.5x8.2mm|8.2g|3.7V|400mAh|1.5C (600mA)|
