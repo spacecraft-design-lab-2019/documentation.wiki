@@ -15,3 +15,4 @@
 4. Albacore has pre-made pocketQube solar panels at http://www.albaorbital.com/hardware/solar-panels-1p-set-qty-5
 -This uses Spectrolab's TASJ solar cells, which may be custom made (Might be able to go to spectrolab?)
 5. Trisolx's solar cells are "cut" versions of Azurspace's 3G28C that would actually fit
+6. [Spectrolab's TASC solar cells](http://www.spectrolab.com/DataSheets/PV/PV_NM_TASC_ITJ.pdf) look perfect, but may be discontinued - should contact them before adding to list
