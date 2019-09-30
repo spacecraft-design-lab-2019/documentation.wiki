@@ -6,6 +6,7 @@
 |http://www.azurspace.com/index.php/en/products/products-space/space-solar-cells|40mmx80mmx110um|2.7V|29.5%|Yes|Yes|
 |https://www.sparkfun.com/datasheets/Prototyping/Solar/bpw34.pdf|5.4mmx4.3mmx3.2mm|350mV|-|Yes|Yes|
 |https://www.trisolx.com/solar-cells/|10mmx26.3mmx160um|2.62V|28%|Yes|Unknown|
+|[Aoshike Solar cells on Amazon](https://www.amazon.com/AOSHIKE-Polycrystalline-Silicon-Charger-1-5x1-2inch/dp/B01NBL6TGW/ref=sr_1_9?keywords=solar+cells+for+projects&pd_rd_r=db468663-a8a7-45c4-a8a8-ebcd8e966871&pd_rd_w=B7vyo&pd_rd_wg=Czi9e&pf_rd_p=7be70e42-b5c0-4077-873a-35a472a6fbd4&pf_rd_r=BKCD7GA5ZDJ1J1WJET4A&qid=1569867178&s=gateway&sr=8-9)|39x31.2mm|0.5V|17%|No|Yes|
 
 ### Notes
 1. Based on AlbaPod ICD v0.1, 2 solar panel envelopes should have size 10.5*54.5 [mm]. 
