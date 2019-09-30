@@ -4,13 +4,20 @@
 
 ## Teams
 Each team has core spacecraft capabilities they are responsible for:
-### Team 1: Flight Software
-* 
+### Team 1: 
+<details>
+  <summary>Flight Software</summary>
+</details>
 
-### Team 2: Structure & Mechanics
-* 
+### Team 2: 
+<details>
+  <summary>Structure & Mechanics</summary>
+</details>
 
-### Team 3: Solar & Actuators
+### Team 3: 
+<details>
+  <summary>Solar & Actuators</summary>
+
 Design and test...
 * Solar panels
 * Magnetorquers
@@ -23,8 +30,11 @@ Collaborate with Avionics Team on...
 Collaborate with the Mechanics Team on...
 * Structure requirements for the solar panel boards
 * Mechanism for deploying UHF antenna
+</details>
 
-### Team 4: Avionics & Sensors
+### Team 4: 
+<details>
+  <summary>Avionics & Sensors</summary>
 Design and test...
 * Main spacecraft motherboard (based on [PyCubed mainboard](http://pycubed.org))
    * microprocessor
@@ -42,3 +52,5 @@ Collaborate with Solar Team on...
 
 Collaborate with the Mechanics Team on...
 * PCB size requirements, mounting locations, etc...
+</details>
+
