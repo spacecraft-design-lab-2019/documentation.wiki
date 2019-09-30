@@ -18,3 +18,6 @@
 
 ### Questions:
 * Do we want integrated circuits or individual components?
+
+### Other Considerations:
+Planet’s UHF radio has been integrated and flown on 200 satellites; Planet has contacted 100% of its successfully deployed Dove CubeSats. OpenLST reliability may benefit from the flight experience and radio development expertise of Planet.
