@@ -4,7 +4,7 @@
 * Must have no dimension larger than 40mm
 
 | Design | Modulation | Dimensions | Voltage | Tx Current | Rx Current | Output Power | Rx Sensitivity | Interface | Price | Comments|
-
+| - | - | - | - | - | - | - | - | - | - | - | - |
 | [OpenLST (CC1110)](https://www.planet.com/pulse/planet-openlst-radio-solution-for-cubesats) | 500GFSK | ~6x5 cm | - | - | - | - | - | - | - | Probably too large (20 grams). Full design files, including schematics, bill of materials, and layout are available by cloning the git repositories in the link.|
 | S6C (Si4463)| 500GFSK | QFN | 3.3v | - | - | 20dBm | - | - | - | - |
 | LoRa (Semtech SX1278?) | LoRa | QFN | - | - | - | - | - | - | - | - |
