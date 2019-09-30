@@ -1,6 +1,6 @@
-Welcome to the documentation wiki!
+# Welcome to the documentation wiki!
 
-Project Kanban: [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
+📄 Project Kanban: [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
 
 ## Teams
 Each team has core spacecraft capabilities they are responsible for:
