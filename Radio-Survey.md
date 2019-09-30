@@ -5,7 +5,7 @@
 
 | Design | Modulation | Dimensions | Voltage | Tx Current | Rx Current | Output Power | Rx Sensitivity | Interface | Price | Comments|
 | - | - | - | - | - | - | - | - | - | - | - |
-| [OpenLST (CC1110)](https://www.planet.com/pulse/planet-openlst-radio-solution-for-cubesats) | 500GFSK | ~6x5 cm | - | - | - | - | - | - | Probably too large (20 grams). Full design files, including schematics, bill of materials, and layout are available by cloning the git repositories in the link.|
+| [OpenLST (CC1110)](https://www.planet.com/pulse/planet-openlst-radio-solution-for-cubesats) | 500GFSK | ~6x5 cm | - | - | - | - | - | - | - | Probably too large (20 grams). Full design files, including schematics, bill of materials, and layout are available by cloning the git repositories in the link.|
 | S6C (Si4463)| 500GFSK | QFN | 3.3v | - | - | 20dBm | - | - | - | - |
 | LoRa (Semtech SX1278?) | LoRa | QFN | - | - | - | - | - | - | - | - |
 | [Lambda62C-9S-ND](https://www.digikey.com/product-detail/en/rf-solutions/LAMBDA62C-9S/LAMBDA62C-9S-ND/9749699) | LoRa | 23x20 mm | 1.8~3.7v | 118 mA | 5.3 mA | 22 dBm | -148 dBm | SPI | - | - |
