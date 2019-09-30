@@ -35,6 +35,7 @@ Collaborate with the Mechanics Team on...
 ### Team 4: 
 <details>
   <summary>Avionics & Sensors</summary>
+
 Design and test...
 * Main spacecraft motherboard (based on [PyCubed mainboard](http://pycubed.org))
    * microprocessor
