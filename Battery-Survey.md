@@ -28,6 +28,7 @@
 |[Renata ICP401230UPR](https://www.mouser.com/ProductDetail/Renata/ICP401230UPR?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O0KNPP7vRoRE%3D)|31x12.7x4.5mm|3.5g|3.7V|130mAh|1C (130mA)|
 |[Renata ICP651321PA](https://www.mouser.com/ProductDetail/Renata/ICP651321PA?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9O1DFe%252BnXbBYo%3D)|23x13x6.6mm|3.3g|3.7V|120mAh|1C (120mA)|
 |[Renata ICP501421PS](https://www.mouser.com/ProductDetail/Renata/ICP501421PS?qs=sGAEpiMZZMuXcNZ31nzYhXht66Ayoktb3icKK%2FW750E%3D)|22.5x14.1x.2mm|3.1g|3.7V|115mAh|1C (115mA)|
+|[AdaFruit 1570](https://www.adafruit.com/product/1570)|31x11.5x3.8mm|3g|3.7V|105mAh|1C (105mAh)|
 |[Renata ICP501022UPM](https://www.mouser.com/ProductDetail/Renata/ICP501022UPM?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OsHGTKt3yZ2Q%3D)|24x10x5.5mm|2.6g|3.7V|80mAh|1C (80mA)|
 |[Padre Electronics PD501221](https://www.pdbattery.com/small-lipo-battery-pd501221.html)|21x12x5mm|2.5g|3.7V|80mAh|?|
 |[Padre Electronics PD521417](https://www.pdbattery.com/very-small-lipo-pd521417-60mah.html)|19x14x5.2mm|1g|3.7V|80mAh|2C|
