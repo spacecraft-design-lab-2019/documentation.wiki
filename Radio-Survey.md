@@ -11,6 +11,7 @@
 | [Lambda62C-9S-ND](https://www.digikey.com/product-detail/en/rf-solutions/LAMBDA62C-9S/LAMBDA62C-9S-ND/9749699) | LoRa | 23x20 mm | 1.8~3.7v | 118 mA | 5.3 mA | 22 dBm | -148 dBm | SPI | - | - |
 | [Semtech SX1279IMLTRT](https://www.digikey.com/product-detail/en/semtech-corporation/SX1279IMLTRT/SX1279IMLTRTCT-ND/7105567) | LoRa | 6x6 mm | 1.8~3.7 | 20-28 mA | 9.9~13.8 mA | 20 dBm | -148 dBm | SPI | - | - |
 | [Advantech WISE-1510WMB](https://www.mouser.com/ProductDetail/Advantech/WISE-1510WMB-SDA1E?qs=sGAEpiMZZMuIes%252BYBRf57SFEJXj9E9gZSqyKWvy%252BEdZBCCp1bL1xwA%3D%3D) | LoRa | 22x30 mm | 3.3v | 45 mA | 27 mA | 20dBm | - | SPI I2C UART USB | - | - |
+| [Semtech SX1280](https://www.semtech.com/products/wireless-rf/24-ghz-transceivers/sx1280) | 2.4 GHz LoRa | QFN & modules | - | - | - | - | - | SPI | - | - |
 
 ### Links:
 * https://www.planet.com/pulse/planet-openlst-radio-solution-for-cubesats/
