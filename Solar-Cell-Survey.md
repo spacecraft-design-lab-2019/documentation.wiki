@@ -2,8 +2,10 @@
 |------|-----------------|-----|------------|---------------|--------------|
 |https://store.sundancesolar.com/3-0v-70ma-solar-cell/|50x50x3mm|3.5V|16.0%|Yes|Unknown|
 |https://www.digikey.com/product-detail/en/ixys/SM400K10L/SM400K10L-ND/9990467|33x15x1.8mm|6.91V|25%|Yes|Yes|
-|https://www.digikey.com/product-detail/en/ixys/SLMD121H4/SLMD121H4-ND/2754275|43.00mm x 14.00mm x 2.00mm|2.52V|25%|Yes|Yes|
-|http://www.azurspace.com/index.php/en/products/products-space/space-solar-cells|40mmx80mmx110um|2.7V|29.5%|Yes|Yes|
+|https://www.digikey.com/product-detail/en/ixys/SM111K06L/SM111K06L-ND/9990436|42.0mm x 21.0mm x 2.3mm|2.52V|25%|Yes|Yes|
+|https://www.digikey.com/product-detail/en/ixys/KXOB25-14X1F-TR/KXOB25-14X1FTR-ND/9990479|23.00mm x 8.00mm x 1.80mm|560mV|25%|Yes|Unknown|
+|https://www.digikey.com/product-detail/en/ixys/SM111K04L/SM111K04L-ND/9990435|43.0mm x 14.0mm x 2.0mm|2.23V|25%|Yes|Unknown|
+|http://www.azurspace.com/index.php/en/products/products-space/space-solar-cells|40mmx80mmx110um|4.15V|29.5%|Yes|Yes|
 |https://www.sparkfun.com/datasheets/Prototyping/Solar/bpw34.pdf|5.4mmx4.3mmx3.2mm|350mV|-|Yes|Yes|
 |https://www.trisolx.com/solar-cells/|10mmx26.3mmx160um|2.62V|28%|Yes|Unknown|
 |[Aoshike Solar cells on Amazon](https://www.amazon.com/AOSHIKE-Polycrystalline-Silicon-Charger-1-5x1-2inch/dp/B01NBL6TGW/ref=sr_1_9?keywords=solar+cells+for+projects&pd_rd_r=db468663-a8a7-45c4-a8a8-ebcd8e966871&pd_rd_w=B7vyo&pd_rd_wg=Czi9e&pf_rd_p=7be70e42-b5c0-4077-873a-35a472a6fbd4&pf_rd_r=BKCD7GA5ZDJ1J1WJET4A&qid=1569867178&s=gateway&sr=8-9)|39x31.2mm|0.5V|17%|No|Yes|
