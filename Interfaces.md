@@ -28,9 +28,9 @@ This wiki page is for documenting and listing interfaces between different sub-t
 1. Solar cell area & position (re. pointing requirements; do we need deployable panels?)
 2. Solar panel actuation requirements (if deployable panels required)
 3. Expected solar performance (maybe GNC team, re. pointing requirements & eclipse period)
-5. Ideal antenna design, for us to convert to deployable form (maybe avionics team?)
+4. Ideal antenna design, for us to convert to deployable form (maybe avionics team?)
 #### Deliver:
-1. Solar cell layout restrictions (sensor/camera placement forcing gaps in solar array)
+1. Solar cell layout restrictions (sensor/camera placement forcing gaps in the solar array)
 
 ### Flight Computer/Sensors
 #### Receive:
@@ -42,11 +42,38 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ----------------------------
 
 ## Team 3: Actuators/Solar Panels
-### Mechanical/Mechanisms
-### Flight Software
-### GNC
-### Flight Computer/Sensors
 
+
+### Mechanical/Mechanisms
+#### Receive: 
+1. Solar cell layout restrictions (sensor/camera placement forcing gaps in the solar array)
+#### Deliver:
+1. Solar cell area & position, need to decide:
+1) Pointing requirements
+2) Whether use deployable panels? 
+2. Expected solar performance including eclipse period (after interacted with GNC team)
+3. Antenna design, need to decide:
+1) Size of the antenna
+2) How to deploy?
+
+### Flight Software
+#### Receive:
+#### Deliver:
+
+
+### GNC
+#### Receive:
+1. Orbit and orientation design and planning
+#### Deliver:
+1. Expected solar performance (i.e., pointing requirements & eclipse period)
+
+
+### Flight Computer/Sensors
+#### Receive:
+1. Power budget based on battery capacity and charge/discharge capability
+2. Pointing requirements for sensors (if needed.) need to interact with solar panel pointing requirements
+#### Deliver:
+1.Solar panel pointing requirements
 ----------------------------
 
 ## Team 4: Flight Computer/Sensors
