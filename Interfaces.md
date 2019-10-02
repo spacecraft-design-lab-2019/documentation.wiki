@@ -49,12 +49,12 @@ This wiki page is for documenting and listing interfaces between different sub-t
 1. Solar cell layout restrictions (sensor/camera placement forcing gaps in the solar array)
 #### Deliver:
 1. Solar cell area & position, need to decide:
-1) Pointing requirements
-2) Whether use deployable panels? 
+   - Pointing requirements
+   - Whether use deployable panels? 
 2. Expected solar performance including eclipse period (after interacted with GNC team)
 3. Antenna design, need to decide:
-1) Size of the antenna
-2) How to deploy?
+   - Size of the antenna
+   - How to deploy?
 
 ### Flight Software
 #### Receive:
