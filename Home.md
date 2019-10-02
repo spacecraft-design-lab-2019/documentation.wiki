@@ -2,19 +2,29 @@
 
 📄 Project Kanban: [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
 
-## Teams
 Each team has core spacecraft capabilities they are responsible for:
-### Team 1: 
+## Team 1: Flight Software
 <details>
-  <summary>Flight Software</summary>
+<summary> Flight Software </summary>
 </details>
 
-### Team 2: 
+## Team 2: Structure & Mechanisms
 <details>
-  <summary>Structure & Mechanics</summary>
+  <summary>Structure & Mechanisms</summary>
+
+[Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
+
+To do 10/2/19:
+* Batteries: characterize shielding requirements (Jeff)
+* CAD: figure out how many boards can fit with the battery configurations and camera (Matthew)
+* Gantt chart: first draft (Ellise)
+* Wiki: drop in drawings (Keiko)
+
+### Wiki Links:
+* [Structural Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Structural-Requirements)
 </details>
 
-### Team 3: 
+## Team 3: Solar & Actuators
 <details>
   <summary>Solar & Actuators</summary>
 
@@ -32,7 +42,7 @@ Collaborate with the Mechanics Team on...
 * Mechanism for deploying UHF antenna
 </details>
 
-### Team 4: 
+## Team 4: Avionics & Sensors
 <details>
   <summary>Avionics & Sensors</summary>
 
@@ -56,3 +66,7 @@ Collaborate with the Mechanics Team on...
 * PCB size requirements, mounting locations, etc...
 </details>
 
+## Team 5: GNC
+<details>
+  <summary>GNC</summary>
+</details>
