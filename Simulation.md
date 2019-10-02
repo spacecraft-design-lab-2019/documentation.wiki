@@ -1,4 +1,10 @@
 # Details on the simulation used for hardware in the loop 
+## Sensors
+- Antenna
+- Battery charge
+- Sun sensor
+- Magnetometer
+- Gyro
 ## Orbit Perturbations
 ### Nongravitational Forces
 - Aerodynamic drag
