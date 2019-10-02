@@ -40,14 +40,6 @@ Environments from [SpaceX Falcon 9 User's Guide](https://www.spacex.com/sites/sp
 ![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/mechanical_drawings/Components_Envelope.PNG)
 ![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/mechanical_drawings/Contact_Surface.PNG)
 
-## Kill switches:
-* PQ-Mech-12: shall use at least two kill switches to keep the PocketQube offline in deployer
-* PQ-Mech-13: kill switches shall make contact witht the deployer rail or with another PocketQube (see figure 6)
-* PQ-Mech-14: kill switches shall be located only on the Z-axis; placement options (see figure 6):
-  * in the lateral side of the satellite within 20mm from the Z-faces and touching the deployment rails
-  * aligned with the backplate in the Z-face and in contact and in contact with the PocketQube below or the pusher plate
-      PQ-Mech-15: kill switches shall not obstruct ejection of the satellite from the deployer
-
 ## Mass:
 * PQ-Mass-01: >=250g
 * PQ-Mass-04: center of mass shall not exceed 1 cm from its geometric center in stowed position
