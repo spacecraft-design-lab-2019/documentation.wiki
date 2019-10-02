@@ -30,6 +30,7 @@ To do 10/2/19:
 ### Wiki Links:
 * [Structural Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Structural-Requirements)
 * [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
+* [Killswitch](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Killswitch)
 </details>
 
 ## Team 3: Solar & Actuators
