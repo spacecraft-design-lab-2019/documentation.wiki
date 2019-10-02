@@ -1,7 +1,7 @@
 ### Requirements:
 * Must have no dimension larger than 45mm
 
-## Current Batteries Considered 
+#### Current Batteries Considered 
 
 | Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
 |------|------------|------|---------|----------|--------------------|
@@ -10,7 +10,7 @@
 |[Renata ICP622540PMT](https://www.mouser.com/ProductDetail/Renata/ICP622540PMT?qs=sGAEpiMZZMuXcNZ31nzYhU45aShppu9OOot33oTqiiQ%3D)|42.5x25.7x6.5mm|11g|3.7V|600mAh|1C (600mA)|
 
 
-## Batteries Surveyed
+#### Batteries Surveyed
 
 | Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
 |------|------------|------|---------|----------|--------------------|
