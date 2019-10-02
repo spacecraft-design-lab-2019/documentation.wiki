@@ -37,7 +37,7 @@ Environments from [SpaceX Falcon 9 User's Guide](https://www.spacex.com/sites/sp
 * PQ-Mech-11: contact surface between pusher plate or stacked PocketQubes is outlined in figure 7
 ![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/mechanical_drawings/1P_Drawing.PNG)
 ![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/mechanical_drawings/Components_Envelope.PNG)
-
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/mechanical_drawings/Contact_Surface.PNG)
 ## Kill switches:
 * PQ-Mech-12: shall use at least two kill switches to keep the PocketQube offline in deployer
 * PQ-Mech-13: kill switches shall make contact witht the deployer rail or with another PocketQube (see figure 6)
