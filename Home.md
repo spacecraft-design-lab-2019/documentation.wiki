@@ -1,6 +1,11 @@
 # Welcome to the documentation wiki!
 
-📄 Project Kanban: [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
+* [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
+* [Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Requirements)
+* [Licensing](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Licensing-requirements)
+* [Team Interfaces](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Interfaces)
+* [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
+* [PCB Layout Resources](https://github.com/spacecraft-design-lab-2019/documentation/wiki/PCB-Layout-Resources)
 
 Each team has core spacecraft capabilities they are responsible for:
 
@@ -24,6 +29,7 @@ To do 10/2/19:
 
 ### Wiki Links:
 * [Structural Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Structural-Requirements)
+* [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
 </details>
 
 ## Team 3: Solar & Actuators
@@ -43,6 +49,9 @@ Collaborate with Avionics Team on...
 Collaborate with the Mechanics Team on...
 * Structure requirements for the solar panel boards
 * Mechanism for deploying UHF antenna
+
+### Wiki Links:
+* [Solar Cell Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Solar-Cell-Survey)
 </details>
 
 ## Team 4: Avionics & Sensors
@@ -68,6 +77,9 @@ Collaborate with Solar Team on...
 
 Collaborate with the Mechanics Team on...
 * PCB size requirements, mounting locations, etc...
+
+### Wiki Links:
+* [Radio Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Radio-Survey)
 </details>
 
 ## Team 5: GNC
