@@ -3,6 +3,7 @@
 📄 Project Kanban: [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
 
 Each team has core spacecraft capabilities they are responsible for:
+
 ## Team 1: Flight Software
 <details>
 <summary> Flight Software </summary>
@@ -10,7 +11,8 @@ Each team has core spacecraft capabilities they are responsible for:
 
 ## Team 2: Structure & Mechanisms
 <details>
-  <summary>Structure & Mechanisms</summary>
+  <summary>Team 2: Structure & Mechanisms</summary>
+<br>
 
 [Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
 
@@ -27,6 +29,7 @@ To do 10/2/19:
 ## Team 3: Solar & Actuators
 <details>
   <summary>Solar & Actuators</summary>
+<br>
 
 Design and test...
 * Solar panels
@@ -45,6 +48,7 @@ Collaborate with the Mechanics Team on...
 ## Team 4: Avionics & Sensors
 <details>
   <summary>Avionics & Sensors</summary>
+<br>
 
 Design and test...
 * Main spacecraft motherboard (based on [PyCubed mainboard](http://pycubed.org))
