@@ -15,28 +15,29 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### Flight Software
 #### Receive:
 #### Deliver:
+
 ### GNC
 #### Receive:
-1. Need to know where sensors should be placed
-2. Need to know expected solar performance (maybe this is solar panel people's item?)
-3. Need to know hardware mass and dimensions
+1. Ideal sensors placements
+2. Expected solar performance (re. pointing requirements & eclipse period) (maybe solar team?)
 #### Deliver:
 1. Mass and inertia properties
+
 ### Actuators/Solar Panels
 #### Receive:
-1. Need to know what they need to put into the sat
-2. Need to know power supply from solar panels
-3. Need to know hardware mass and dimensions
-4. Need to know if the panels will be exterior/ not deployable
-5. Need to know configuration that antennas need to be at for the radio
+1. Solar cell area & position (re. pointing requirements; do we need deployable panels?)
+2. Solar panel actuation requirements (if deployable panels required)
+3. Expected solar performance (maybe GNC team, re. pointing requirements & eclipse period)
+5. Ideal antenna design, for us to convert to deployable form (maybe avionics team?)
 #### Deliver:
-1. Packaging location for sensors (where holes in boards will be)
+1. Solar cell layout restrictions (sensor/camera placement forcing gaps in solar array)
+
 ### Flight Computer/Sensors
 #### Receive:
-1. Need to know power requirements
-2. Need to know hardware mass and dimensions
+1. Power requirements
+2. Sensor size, mass, ideal locations
 #### Deliver:
-1. Communicate power budget (power during eclipse/ in the sun)
+1. Power budget based on battery capacity and charge/discharge capability
 
 ----------------------------
 
