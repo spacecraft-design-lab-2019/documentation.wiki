@@ -1,3 +1,5 @@
+[Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
+
 Requirements from [PocketQube Standard](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/PocketQube_Standard_v1.pdf) and [AlbaPod ICD](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/Alba_ICD_v0.1.pdf)
 
 Environments from [SpaceX Falcon 9 User's Guide](https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf)
