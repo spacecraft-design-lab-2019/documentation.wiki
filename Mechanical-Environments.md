@@ -1,4 +1,7 @@
-From [PocketQube Standard](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/PocketQube_Standard_v1.pdf)
+Requirements from [PocketQube Standard](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/PocketQube_Standard_v1.pdf) and [AlbaPod ICD](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/Alba_ICD_v0.1.pdf)
+
+Environments from [SpaceX Falcon 9 User's Guide](https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf)
+
 
 ## General
 * PQ-Gen-01: No detatchment of any components throughout entire mission
@@ -19,8 +22,8 @@ From [PocketQube Standard](https://github.com/spacecraft-design-lab-2019/documen
   * CVCM <=0.1%
   
 ## Vibration
-* Must complete testing for sinusoidal and random vibration (found in launch vehicle suppliers Payload User Guide)
-* Falcon 9 Launch Vehicle Payload User's Guide (January 2019): https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf
+* albapod: Must complete testing for sinusoidal and random vibration (found in launch vehicle suppliers Payload User Guide)
+* 
     
 ## Dimensions/ Tolerances (1P PocketQube)
 * Dimensions: 50x50x50mm cube with 58x64x1.6mm backplate (see albaorbital reference or PocketQube Standard table 1 and figure 2 in section 2.2)
@@ -32,6 +35,7 @@ From [PocketQube Standard](https://github.com/spacecraft-design-lab-2019/documen
 * PQ-Mech-09: all deployable must be constrained by the PocketQube and not the deployer
 * PQ-Mech-10: min. contact surface of the PocketQube shall be 21.5mm from both sides on the Z-axis (see figure 6 in the PocketQube Standard)
 * PQ-Mech-11: contact surface between pusher plate or stacked PocketQubes is outlined in figure 7
+
 ## Kill switches:
 * PQ-Mech-12: shall use at least two kill switches to keep the PocketQube offline in deployer
 * PQ-Mech-13: kill switches shall make contact witht the deployer rail or with another PocketQube (see figure 6)
@@ -39,9 +43,11 @@ From [PocketQube Standard](https://github.com/spacecraft-design-lab-2019/documen
   * in the lateral side of the satellite within 20mm from the Z-faces and touching the deployment rails
   * aligned with the backplate in the Z-face and in contact and in contact with the PocketQube below or the pusher plate
       PQ-Mech-15: kill switches shall not obstruct ejection of the satellite from the deployer
+
 ## Mass:
 * PQ-Mass-01: >=250g
 * PQ-Mass-04: center of mass shall not exceed 1 cm from its geometric center in stowed position
+
 ## Deployables: 
 * Must not touch the walls of the AlbaPod
     
