@@ -3,6 +3,12 @@
 
 | Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
 |------|------------|------|---------|----------|--------------------|
+|[SparkFun PRT-13854 (DataPower DTP603443)](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-13854/1568-1495-ND/6605201)|43.3x34x6mm|20g|3.7V|850mAh|1C (850mA)|
+|[AdaFruit 3898](https://www.digikey.com/product-detail/en/adafruit-industries-llc/3898/1528-2731-ND/9685336)|37x17.5x8.2mm|8.2g|3.7V|400mAh|1.5C (600mA)|
+
+
+| Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
+|------|------------|------|---------|----------|--------------------|
 |[TinyCircuits ASR00008](https://www.mouser.com/ProductDetail/TinyCircuits/ASR00008?qs=sGAEpiMZZMuXcNZ31nzYhVDpnbDBeICuK6tHxmLGtUE%3D)|42x39x5.5mm|20g|3.7V|1100mAh|?|
 |[Jauch Quartz LP603443JU](https://www.digikey.com/product-detail/en/jauch-quartz/LP603443JU-PCM-WIRES-70MM/1908-1365-ND/9560987)|45x34.5x6.5mm|20g|3.7V|900mAh|2C (1800mA)|
 |[SparkFun PRT-13854 (DataPower DTP603443)](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-13854/1568-1495-ND/6605201)|43.3x34x6mm|20g|3.7V|850mAh|1C (850mA)|
