@@ -57,3 +57,9 @@ Environments from [SpaceX Falcon 9 User's Guide](https://www.spacex.com/sites/sp
     
 ## Batteries
 * PQ-Gen-03: Batteries will be protected from thermal runaway
+
+# To do:
+* Batteries: characterize shielding requirements (Jeff)
+* CAD: figure out how many boards can fit with the battery configurations and camera (Matthew)
+* Gantt chart: first draft (Ellise)
+* Wiki: drop in drawings (Keiko)
