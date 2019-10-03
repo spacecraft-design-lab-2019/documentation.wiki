@@ -20,11 +20,11 @@
 
 - Proposed timeline for sim **(FILL IN)**:
   - Week #2: Identification of which blocks need to be ported (sketch)
-  - Week #3: 
+  - Week #3: Sim code is in place; full hardware testing begins.
   - Week #4: 
-  - Week #5: 
-  - Week #7: Sim code is in place; full hardware testing begins.
-  - Week #11: Have sim done, up-and-running, and tested
+  - Week #5: Have sim done, up-and-running, and tested
+  - Week #7: 
+  - Week #11: 
 
 # State Machine
 ## Outline of States
