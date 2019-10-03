@@ -47,10 +47,11 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### Mechanical/Mechanisms
 #### Receive: 
 1. Solar cell layout restrictions (sensor/camera placement forcing gaps in the solar array)
+2. Power requirements
 #### Deliver:
 1. Solar cell area & position, need to decide:
    - Pointing requirements
-   - Whether use deployable panels? 
+   - Whether to use deployable panels? 
 2. Expected solar performance including eclipse period (after interacted with GNC team)
 3. Antenna design, need to decide:
    - Size of the antenna
@@ -58,12 +59,13 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ### Flight Software
 #### Receive:
+1. Power requirements
 #### Deliver:
-
 
 ### GNC
 #### Receive:
 1. Orbit and orientation design and planning
+2. Power requirements
 #### Deliver:
 1. Expected solar performance (i.e., pointing requirements & eclipse period)
 
@@ -73,7 +75,8 @@ This wiki page is for documenting and listing interfaces between different sub-t
 1. Power budget based on battery capacity and charge/discharge capability
 2. Pointing requirements for sensors (if needed.) need to interact with solar panel pointing requirements
 #### Deliver:
-1.Solar panel pointing requirements
+1. Solar panel pointing requirements
+2. Solar panel circuit integration plan (MPPT, etc.)
 ----------------------------
 
 ## Team 4: Flight Computer/Sensors
