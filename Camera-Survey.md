@@ -1,5 +1,6 @@
-Camera options:
- 
+## Camera options:
 
-Pixy: https://pixycam.com/pixy-cmucam5/
-OpenMV (Programmable in Python!): https://openmv.io/
+| Product | Link | Dimensions | Mass | Power Requirement | Other Comments |
+|---------|------|------------|------|-------------------|----------------|
+| Pixy | https://pixycam.com/pixy-cmucam5/| | | | |
+| OpenMV |  https://openmv.io/ | | | 200 mA | Programmable in Python! |
