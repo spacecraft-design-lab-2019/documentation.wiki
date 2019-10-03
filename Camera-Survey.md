@@ -1,2 +1,5 @@
 Camera options:
-https://pixycam.com/pixy-cmucam5/
+ 
+| | |
+|Pixy | https://pixycam.com/pixy-cmucam5/|
+|OpenMV (Programmable in Python!) | https://openmv.io/|
