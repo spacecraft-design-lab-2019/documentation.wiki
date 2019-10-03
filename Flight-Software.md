@@ -5,9 +5,18 @@
     - To get it by next week takes 4 ppl @ 24/7
     - To get it by week 5 makes more sense
     - Most likely by end of quarter
+  - Zac's response:
+    - 
+    - 
+    - 
 - Thoughts on timeline?
 - Which states are we missing?
 - Which states are extra?
+- How far should we go in terms of perturbations?
+  - J2 should be fine.  Drag, torque, gravity gradient.  For gravity, spherical term should be sufficient.  Up to order 10 is reasonable for high-fidelity simulation.  4th order is more than what we need anyways.  Pull in a real atmosphere and use 2.2 as your "fudge factor."  We don't really care about solar radiation pressure -- just skip.  Drag is, by far, the most important and most uncertain.  Third-body interactions can be ignored.  *Maybe* J4 will matter.
+- What's happening WRT the sensor re-work?
+- What's next?
+  - Once we have the sim done, we want to model the sensors (i.e., inputs vs. outputs) and looking at the noise.
 
 # Timeline
 
