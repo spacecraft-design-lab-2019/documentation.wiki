@@ -35,36 +35,36 @@
 - Data Uplink
 - Power Dump (Saturated Battery; Ask Zac?)
 
-### Idle (Default Mode)
+## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors and conducts attitude control normally
 
-### Deployment/Post-Launch Delay
+## Deployment/Post-Launch Delay
 - *Definition:* Wait t seconds after kill switches are disengaged
 - Intention: Mode entered only once when kill switches are disengaged and deployment begins
 - In practice: Mode will probably activate upon startup, any time startup occurs (including simulation)
 
-### De-tumbling
+## De-tumbling
 - *Definition:* After deployment and whenever tumbling is detected, focus primarily on lowering rotation rates about all axes until they are within an acceptable range
 - Mode entered immediately after post-launch delay (optional)
 - Mode entered from idle (+ other states?) whenever sensors/software detects excessive rotation rates
 - Sensor measurement proceeds as usual
 
-### Low-Power
+## Low-Power
 - *Definition:* Enter low power at 20% charge; exit at 50% charge
 - Shut down all auxiliary functions: Camera, Sun Sensor(s), -Antenna-, IMU (and magnetometer), etc.
 - Consider active attitude control to maximize solar power generation?
 
-### Active Recharge
+## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
 - Enter from low-power mode if solar panels detect power generation above a certain threshold
 - (Optional) Enter from idle mode if 
 
-### Photography
+## Photography
 
-### Data Downlink
+## Data Downlink
 
-### Data Uplink
+## Data Uplink
 
-### Power Dump (Saturated Battery; Ask Zac?)
+## Power Dump (Saturated Battery; Ask Zac?)
 - *Definition:* If battery is saturated, and power generation exceeds power consumption, increase magnetorquer power
 - Essentially replaces idle mode under the above conditions
