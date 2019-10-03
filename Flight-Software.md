@@ -1,3 +1,28 @@
+# Active Questions
+
+- Ask Zac: What does he expect us to have by next week?
+- - To get it by next week takes 4 ppl @ 24/7
+- - To get it by week 5 makes more sense
+- - Most likely by end of quarter
+
+# Timeline
+
+- Proposed timeline for state machine:
+- - Week #2: List of all states and their definitions
+- - Week #3: Have “cartoon” state machine framework complete
+- - Week #4: 
+- - Week #5: State machine framework complete
+- - Week #7: State machine software debugged; sim code is in place; testing begins.
+- - Week #11: Have state machine done, up-and-running, and tested
+
+- Proposed timeline for sim **(FILL IN)**:
+- - Week #2: Identification of which blocks need to be ported (sketch)
+- - Week #3: 
+- - Week #4: 
+- - Week #5: 
+- - By week #7: Sim code is in place; full hardware testing begins.
+- - By week #11: Have sim done, up-and-running, and tested
+
 # State Machine
 ## Outline of States
 - Idle (Default Mode)
