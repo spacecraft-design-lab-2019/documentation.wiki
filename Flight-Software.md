@@ -26,7 +26,7 @@
 # State Machine
 ## Outline of States
 - Idle (Default Mode)
-- Post-Launch Delay
+- Deployment/Post-Launch Delay
 - De-tumbling
 - Low-Power
 - Active Recharge
@@ -36,12 +36,18 @@
 - Power Dump (Saturated Battery; Ask Zac?)
 
 ### Idle (Default Mode)
-- **Definition:**
+- *Definition:* No special conditions; reads all sensors and conducts attitude control normally
 
-### Post-Launch Delay
+### Deployment/Post-Launch Delay
+- *Definition:* Wait t seconds after kill switches are disengaged
+- Intention: Mode entered only once when kill switches are disengaged and deployment begins
+- In practice: Mode will probably activate upon startup, any time startup occurs (including simulation)
 
 ### De-tumbling
-- **Definition:** 
+- *Definition:* After deployment and whenever tumbling is detected, focus primarily on lowering rotation rates about all axes until they are within an acceptable range
+- Mode entered immediately after post-launch delay (optional)
+- Mode entered from idle (+ other states?) whenever sensors/software detects excessive rotation rates
+- Sensor measurement proceeds as usual
 
 ### Low-Power
 - *Definition:* Enter low power at 20% charge; exit at 50% charge
