@@ -1,4 +1,5 @@
-Decision made to use OpenMV module.
+**Decision made to use OpenMV module**
+* OpenMV3 R2 with camera module OV7715-M7
 
 GitHub here:
 https://github.com/openmv/openmv
