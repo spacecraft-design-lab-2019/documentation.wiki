@@ -36,11 +36,12 @@
 - Power Dump (Saturated Battery; Ask Zac?)
 
 ### Idle (Default Mode)
+- **Definition:**
 
 ### Post-Launch Delay
 
 ### De-tumbling
-- *Definition:* 
+- **Definition:** 
 
 ### Low-Power
 - *Definition:* Enter low power at 20% charge; exit at 50% charge
