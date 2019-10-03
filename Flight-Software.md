@@ -37,6 +37,7 @@
 
 ## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors and conducts attitude control normally
+- Enter other states using logic based on sensor readings
 
 ## Deployment/Post-Launch Delay
 - *Definition:* Wait t seconds after kill switches are disengaged
@@ -57,7 +58,7 @@
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
 - Enter from low-power mode if solar panels detect power generation above a certain threshold
-- (Optional) Enter from idle mode if 
+- (Optional) Enter from idle mode if power drops below 30% and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
 
 ## Photography
 
