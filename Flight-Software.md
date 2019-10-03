@@ -49,7 +49,7 @@
 
 ### Active Recharge
 
-### Camera
+### Photography
 
 ### Data Downlink
 
