@@ -3,7 +3,7 @@
 | Product | Link | Dimensions | Mass | Power Requirement | Other Comments |
 |---------|------|------------|------|-------------------|----------------|
 | Pixy | https://pixycam.com/pixy-cmucam5/ | | | | Intelligent camera with on-board processor |
-| OpenMV |  https://openmv.io/ | | | 200 mA | Programmable in Python! |
+| OpenMV |  https://openmv.io/ | | | | Programmable in Python! |
 | Arducam | https://www.arducam.com/product-category/spi-camera-for-arduino/ | | | | |
 
 ## Considerations 
