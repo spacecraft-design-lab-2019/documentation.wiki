@@ -66,6 +66,9 @@
 - Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
 
 ## Data Downlink
+- *Definition:* Prepare to, and actually, send a data package down to the ground station
+- Enter this state from idle (+ other modes) upon approach to the ground station
+- Run other functions as needed in parallel
 
 ## Data Uplink
 - *Definition:* Prepare to, and actually, receive and interpret TLE signals from ground station
