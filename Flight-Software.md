@@ -5,6 +5,9 @@
     - To get it by next week takes 4 ppl @ 24/7
     - To get it by week 5 makes more sense
     - Most likely by end of quarter
+- Thoughts on timeline?
+- Which states are we missing?
+- Which states are extra?
 
 # Timeline
 
