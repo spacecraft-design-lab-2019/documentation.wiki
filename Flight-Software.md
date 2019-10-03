@@ -46,6 +46,7 @@
 - Data Downlink
 - Data Uplink
 - Power Dump (Saturated Battery; Ask Zac?)
+- Radios
 
 ## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors and conducts attitude control normally
@@ -72,7 +73,7 @@
 - Enter from low-power mode if solar panels detect power generation above a certain threshold
 - (Optional) Enter from idle mode if power drops below 30% (?) and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
 
-## Photography
+## Photography -- change this to Payload (using magnetorquers for active attitude control)
 - *Definition:* Actively manipulate attitude to prepare to take photo of target
 - Essentially idle mode, but with extra function calls
 - Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
