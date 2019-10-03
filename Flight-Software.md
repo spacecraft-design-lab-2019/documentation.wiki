@@ -5,27 +5,27 @@
     - To get it by next week takes 4 ppl @ 24/7
     - To get it by week 5 makes more sense
     - Most likely by end of quarter
-  - Zac's response:
-    - 
-    - 
-    - 
+  - Question ended up being redundant after coding rework
 - Thoughts on timeline?
 - Which states are we missing?
+  - None ATM
 - Which states are extra?
+  - Data uplink, data downlink, power dump
 - How far should we go in terms of perturbations?
   - J2 should be fine.  Drag, torque, gravity gradient.  For gravity, spherical term should be sufficient.  Up to order 10 is reasonable for high-fidelity simulation.  4th order is more than what we need anyways.  Pull in a real atmosphere and use 2.2 as your "fudge factor."  We don't really care about solar radiation pressure -- just skip.  Drag is, by far, the most important and most uncertain.  Third-body interactions can be ignored.  *Maybe* J4 will matter.
 - What's happening WRT the sensor re-work?
 - What's next?
-  - Once we have the sim done, we want to model the sensors (i.e., inputs vs. outputs) and looking at the noise.
+  - Once we have the sim done, we want to model the sensors (i.e., inputs vs. outputs) and model the noise.
 
 # Timeline
 
 - Proposed timeline for state machine:
   - Week #2: List of all states and their definitions
   - Week #3: Have “cartoon” state machine framework complete
-  - Week #5: State machine framework complete
-  - Week #7: State machine software debugged; sim code is in place; testing begins.
-  - Week #11: Have state machine done, up-and-running, and tested
+  - Week #4: State machine framework complete
+  - Week #6: State machine software debugged; sim code is in place; testing begins.
+  - Week #8: Have state machine done, up-and-running, and tested
+  - Week #11: Have state machine interfaced with simulator
 
 - Proposed timeline for sim **(FILL IN)**:
   - Week #2: Identification of which blocks need to be ported (sketch)
@@ -33,7 +33,7 @@
   - Week #4: 
   - Week #5: Have sim done, up-and-running, and tested
   - Week #7: 
-  - Week #11: 
+  - Week #11: A working hardware-in-the-loop simulation
 
 # State Machine
 ## Outline of States
