@@ -51,10 +51,13 @@
 
 ### Low-Power
 - *Definition:* Enter low power at 20% charge; exit at 50% charge
-- Shut down all auxiliary functions: Camera, Sun Sensor(s), -Antenna-, IMU (and magnetometer)
+- Shut down all auxiliary functions: Camera, Sun Sensor(s), -Antenna-, IMU (and magnetometer), etc.
 - Consider active attitude control to maximize solar power generation?
 
 ### Active Recharge
+- *Definition:* Focus attitude control efforts on maximizing power generation from Sun
+- Enter from low-power mode if solar panels detect power generation above a certain threshold
+- (Optional) Enter from idle mode if 
 
 ### Photography
 
@@ -63,3 +66,5 @@
 ### Data Uplink
 
 ### Power Dump (Saturated Battery; Ask Zac?)
+- *Definition:* If battery is saturated, and power generation exceeds power consumption, increase magnetorquer power
+- Essentially replaces idle mode under the above conditions
