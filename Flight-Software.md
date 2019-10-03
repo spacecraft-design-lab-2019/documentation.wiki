@@ -51,20 +51,27 @@
 - Sensor measurement proceeds as usual
 
 ## Low-Power
-- *Definition:* Enter low power at 20% charge; exit at 50% charge
+- *Definition:* Enter low power at 20% (?) charge; exit at 50% (?) charge
 - Shut down all auxiliary functions: Camera, Sun Sensor(s), -Antenna-, IMU (and magnetometer), etc.
 - Consider active attitude control to maximize solar power generation?
 
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
 - Enter from low-power mode if solar panels detect power generation above a certain threshold
-- (Optional) Enter from idle mode if power drops below 30% and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
+- (Optional) Enter from idle mode if power drops below 30% (?) and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
 
 ## Photography
+- *Definition:* Actively manipulate attitude to prepare to take photo of target
+- Essentially idle mode, but with extra function calls
+- Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
 
 ## Data Downlink
 
 ## Data Uplink
+- *Definition:* Prepare to, and actually, receive and interpret TLE signals from ground station
+- Enter this state from idle (+ other modes) when sensors detect an incoming TLE signal
+- Receive and interpret data while running all other idle functions, then return to previous state
+- Is a separate state necessary here?  Maybe just needs to be a function call from idle mode . . .
 
 ## Power Dump (Saturated Battery; Ask Zac?)
 - *Definition:* If battery is saturated, and power generation exceeds power consumption, increase magnetorquer power
