@@ -1,5 +1,9 @@
 # Active Questions
 
+- None ATM
+
+# Meeting Minutes: 2019-10-03
+
 - Ask Zac: What does he expect us to have by next week?
   - Preliminary investigation suggests:
     - To get it by next week takes 4 ppl @ 24/7
@@ -7,6 +11,7 @@
     - Most likely by end of quarter
   - Question ended up being redundant after coding rework
 - Thoughts on timeline?
+  - Modified per discussion
 - Which states are we missing?
   - None ATM
 - Which states are extra?
@@ -14,8 +19,11 @@
 - How far should we go in terms of perturbations?
   - J2 should be fine.  Drag, torque, gravity gradient.  For gravity, spherical term should be sufficient.  Up to order 10 is reasonable for high-fidelity simulation.  4th order is more than what we need anyways.  Pull in a real atmosphere and use 2.2 as your "fudge factor."  We don't really care about solar radiation pressure -- just skip.  Drag is, by far, the most important and most uncertain.  Third-body interactions can be ignored.  *Maybe* J4 will matter.
 - What's happening WRT the sensor re-work?
+  - Still need photoresistor
+  - Explore newer IMUs (< 2yo)
 - What's next?
   - Once we have the sim done, we want to model the sensors (i.e., inputs vs. outputs) and model the noise.
+  - Figure out how to use the camera
 
 # Timeline
 
@@ -27,7 +35,7 @@
   - Week #8: Have state machine done, up-and-running, and tested
   - Week #11: Have state machine interfaced with simulator
 
-- Proposed timeline for sim **(FILL IN)**:
+- Proposed timeline for sim:
   - Week #2: Identification of which blocks need to be ported (sketch)
   - Week #3: Sim code is in place; full hardware testing begins.
   - Week #4: 
