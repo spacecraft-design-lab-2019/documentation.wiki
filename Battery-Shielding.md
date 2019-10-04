@@ -1,5 +1,5 @@
 ## Battery Chemicals
-### [SparkFun PRT-13854 (DataPower DTP603443)](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-13854/1568-1495-ND/6605201)
+### [SparkFun PRT-13854 (DataPower DTP603443)](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey#batteries-surveyed)
 | Chemical | Formula | Weight % | CAS No. | Notes |
 | -------- | ------- | -------- | ------- | ----- |
 | Lithium Cobalt Oxide| LiCoO<sub>2</sub> | 35 | 12190-79-3 | positive electrode |
