@@ -2,7 +2,7 @@
 * OpenMV3 R2 with camera module OV7715-M7
 
 GitHub here:
-https://github.com/openmv/openmv
+https://github.com/openmv
 
 Issue can be found here:
 https://github.com/spacecraft-design-lab-2019/documentation/issues/12
