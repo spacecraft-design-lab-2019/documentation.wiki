@@ -39,9 +39,10 @@
 - Control Attitude (probably more complicated than that)
 - Data DownLink
 - Data UpLink
+- Camera
 
 ## Idle (Default Mode)
-- *Definition:* No special conditions; reads all sensors and conducts attitude control normally
+- *Definition:* No special conditions; reads all sensors, charges passively, and conducts no attitude control
 - Enter other states using logic based on sensor readings
 
 ## Deployment/Post-Launch Delay
@@ -107,6 +108,12 @@
 - List of modes that call this function:
   - Idle
   - De-tumbling
+  - Payload/Active Attitude Control
+
+## Camera
+- *Definition:* Take a photo
+- Function should only be called from Payload/Active Attitude Control if target attitude is reached during photo target flyby
+- List of modes that call this function:
   - Payload/Active Attitude Control
 
 # Meeting Minutes
