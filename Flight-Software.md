@@ -1,6 +1,8 @@
 # Active Questions
 
 - For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
+- Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
+- Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
 
 # Timeline
 
@@ -58,7 +60,7 @@
 - Enter from low-power mode if solar panels detect power generation above a certain threshold
 - (Optional) Enter from idle mode if power drops below 30% (?) and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
 
-## Photography -- change this to Payload (using magnetorquers for active attitude control)
+## Payload/Active Attitude Control
 - *Definition:* Actively manipulate attitude to prepare to take photo of target
 - Essentially idle mode, but with extra function calls
 - Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
@@ -66,15 +68,20 @@
 # Functions
 
 ## Data Downlink
-- *Definition:* Prepare to, and actually, send a data package down to the ground station
-- Enter this state from idle (+ other modes) upon approach to the ground station
-- Run other functions as needed in parallel
+- *Definition:* Send a data package down to the ground station
+- Call this function from idle (+ other modes) regularly to maintain a connection at (almost) all times
+- List of modes that call this function:
+  - Idle
+  - De-tumbling
+  - Payload/Active Attitude Control
 
 ## Data Uplink
-- *Definition:* Prepare to, and actually, receive and interpret TLE signals from ground station
-- Enter this state from idle (+ other modes) when sensors detect an incoming TLE signal
-- Receive and interpret data while running all other idle functions, then return to previous state
-- Is a separate state necessary here?  Maybe just needs to be a function call from idle mode . . .
+- *Definition:* Receive and interpret TLE signals from ground station
+- Call this function from idle (+ other modes) regularly to maintain a connection at (almost) all times or when sensors detect an incoming TLE signal (?)
+- List of modes that call this function:
+  - Idle
+  - De-tumbling
+  - Payload/Active Attitude Control
 
 # Meeting Minutes
 
