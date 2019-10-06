@@ -96,7 +96,7 @@
   - From **Deployment/Post-Launch Delay:** If battery level is below Low-Power entrance threshold after delay
   - From **Idle:** If battery level is below Low-Power entrance threshold at any time
   - From **De-tumbling:** If battery level is below Low-Power entrance threshold at any time
-  - From **Active Recharge:** If battery level is below an EXTREME level (this exists to prevent active recharge from draining the spacecraft's battery)
+  - From **Active Recharge:** If battery level is below an EXTREME level or if battery level falls more than a certain amount during Active Recharge (this exists to prevent active recharge from draining the spacecraft's battery)
   - From **Payload/Active Attitude Control:** If battery level is below Low-Power entrance threshold at any time
 - Exit conditions (in order of priority (?)):
   - To **Idle:** If battery level is above Low-Power exit threshold at any time
@@ -110,7 +110,7 @@
   - From **Low-Power Mode:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
   - From **Idle:** If optional active recharge condition is triggered
 - Exit conditions (in order of priority):
-  - To **Low-Power Mode:** If battery level is below an EXTREME level (this exists to prevent active recharge from draining the spacecraft's battery)
+  - To **Low-Power Mode:** If battery level is below an EXTREME level or if battery level falls more than a certain amount during Active Recharge (this exists to prevent active recharge from draining the spacecraft's battery)
   - To **Idle:** If battery level exceeds Active Recharge exit threshold (?)
 
 ## Payload/Active Attitude Control
