@@ -30,7 +30,7 @@
 - De-tumbling
 - Low-Power
 - Active Recharge
-- Camera
+- Payload/Active Attitude Control
 
 ## List of Functions
 - DataDownLink()
