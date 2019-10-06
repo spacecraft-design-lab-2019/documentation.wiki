@@ -13,6 +13,7 @@
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
 - Let's discuss active recharge in general and the optional entrance/exit condition in particular
 - Should we have separate attitude control functions depending on the calling state?  Or is it best to have one attitude control function with different inputs?  In this case, would de-tumbling and target attitude require different functions?
+- We gotta define the thresholds for the entrance/exit conditions
 
 # Timeline
 
@@ -77,9 +78,17 @@
   - To **Idle:** If rotation rates about all body axes are below exit thresholds 
 
 ## Low-Power
-- *Definition:* Enter low power at 20% (?) charge; exit at 50% (?) charge
-- Shut down all auxiliary functions: Camera, Sun Sensor(s), -Antenna-, IMU (and magnetometer), Radios, etc.
-- Consider active attitude control to maximize solar power generation?
+- *Definition:* Shut down all auxiliary functions once battery level falls below entrance threshold
+- List of auxiliary functions: 
+  - Camera
+  - Sun Sensor(s)
+  - NOT the Antenna
+  - IMU
+  - Magnetometer
+  - Radios
+  - Etc.
+  - **To be filled out as the situation develops**
+- Consider active attitude control to maximize solar power generation? (**Discuss**)
 
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
