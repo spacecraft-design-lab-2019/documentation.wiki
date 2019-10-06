@@ -9,6 +9,7 @@
 # Active Questions
 
 - **What is the intended architecture of the flight software?**  Infinite loop?
+- Which sensors should be running in Low-Power mode?
 - For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
 - Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
@@ -47,7 +48,8 @@
 - Payload/Active Attitude Control
 
 ## List of Functions
-- Read Sensors
+- Read Critical Sensors Only
+- Read All Sensors
 - Determine Attitude
 - Control Attitude (probably more complicated than that)
 - Data DownLink
@@ -92,7 +94,7 @@
   - From **Idle:** If Low-Power entrance conditions are not triggered, and sensors detect excessive rotation rates about any body axes
 - Exit conditions (in order of priority):
   - To **Low-Power:** If battery level is below Low-Power entrance threshold at any time
-  - To **Idle:** If above conditions are not triggered, and rotation rates about all body axes are below De-tumbling exit thresholds 
+  - To **Idle:** If above conditions are not triggered, and rotation rates about all body axes are below De-tumbling exit thresholds
 
 ## Low-Power
 - *Definition:* Shut down all auxiliary functions once battery level falls below entrance threshold
@@ -141,9 +143,30 @@
 
 # Functions
 
-## Read Sensors
+## Read Critical Sensors
+- *Definition:* Read and analyze only critical sensor data
+- List of critical sensors (?):
+  - Sun Sensor
+  - Antenna
+- List of modes that call this function:
+  - Low-Power
+
+## Read All Sensors
+- *Definition:* Read and analyze both critical and non-critical sensor data
+- List of modes that call this function:
+  - Idle
+  - De-tumbling
+  - Active Recharge
+  - Payload/Active Attitude Control
 
 ## Determine Attitude
+- *Definition:* Use sensor data to determine spacecraft attitude
+- Could probably be consolidated into Read All Sensors (?)
+- List of modes that call this function:
+  - Idle
+  - De-tumbling
+  - Active Recharge
+  - Payload/Active Attitude Control
 
 ## Control Attitude
 - *Definition:* Use Andrew's trajopt algorithm to send signals to magnetorquers to control spacecraft attitude
