@@ -36,7 +36,8 @@
   - Week #7: 
   - Week #11: A working hardware-in-the-loop simulation
 
-# State Machine
+# Index
+
 ## Outline of States
 - Idle (Default Mode)
 - Deployment/Post-Launch Delay
@@ -53,9 +54,22 @@
 - Data UpLink
 - Camera
 
+# State Machine
+
 ## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors, charges passively, and conducts no attitude control
 - Enter other states using logic based on sensor readings
+- Entrance conditions:
+  - From **Deployment/Post-Launch Delay:** By default if none of the Low-Power, Active Recharge, or De-tumbling conditions are triggered
+  - From **De-tumbling:** If Low-Power conditions are not triggered, and rotation rates about all body axes are below exit thresholds
+  - From **Low-Power:** If battery level is above Low-Power exit threshold at any time
+  - From **Active Recharge:** If battery level exceeds Active Recharge exit threshold (?)
+  - From **Payload/Active Attitude Control:** After running the Camera function, or when spacecraft exits the specified range of the photo objective (distance or time)
+- Exit conditions (in order of priority):
+  - To **Low-Power:** If battery level is below Low-Power entrance threshold at any time
+  - To **De-tumbling:** If above conditions are not triggered, but sensors detect excessive rotation rates about any body axes
+  - To **Active Recharge:** If above conditions are not triggered, but optional active recharge condition is triggered
+  - To **Payload/Active Attitude Control:** If above conditions are not triggered, and spacecraft is within a specified range of the photo objective (distance or time)
 
 ## Deployment/Post-Launch Delay
 - *Definition:* Wait t seconds after kill switches are disengaged
@@ -64,7 +78,7 @@
 - Entrance conditions:
   - First state entered upon initial (and possibly any) startup 
 - Exit conditions (in order of priority):
-  - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold after delay
+  - To **Low-Power:** If battery level is below Low-Power entrance threshold after delay
   - To **Active Recharge:** If above conditions are not triggered, but optional active recharge condition is triggered
   - To **De-tumbling:** If above conditions are not triggered, but sensors detect excessive rotation rates about any body axes
   - To **Idle:** Otherwise
@@ -75,10 +89,10 @@
 - This mode should probably not be able to exit to active recharge (?)
 - Entrance conditions:
   - From **Deployment/Post-Launch Delay:** If battery charge exceeds Low-Power entrance threshold and sensors detect excessive rotation rates about any body axes
-  - From **Idle:** If sensors detect excessive rotation rates about any body axes
+  - From **Idle:** If Low-Power entrance conditions are not triggered, and sensors detect excessive rotation rates about any body axes
 - Exit conditions (in order of priority):
-  - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold at any time
-  - To **Idle:** If above conditions are not triggered, and rotation rates about all body axes are below exit thresholds 
+  - To **Low-Power:** If battery level is below Low-Power entrance threshold at any time
+  - To **Idle:** If above conditions are not triggered, and rotation rates about all body axes are below De-tumbling exit thresholds 
 
 ## Low-Power
 - *Definition:* Shut down all auxiliary functions once battery level falls below entrance threshold
@@ -105,13 +119,13 @@
 
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
-- Enter from low-power mode if solar panels detect power generation above a certain threshold
-- (Optional) Enter from idle mode if power drops below Active Recharge entrance threshold (?) and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
+- Enter from Low-Power mode if solar panels detect power generation above a certain threshold
+- (Optional) Enter from idle mode if power drops below Active Recharge entrance threshold (?) and CubeSat needs to charge urgently (i.e., Low-Power mode would prevent upcoming photography or data downlink from occurring)
 - Entrance conditions:
-  - From **Low-Power Mode:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
-  - From **Idle:** If optional active recharge condition is triggered
+  - From **Low-Power:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
+  - From **Idle:** If Low-Power and De-tumbling conditions are not triggered, but optional active recharge condition is triggered
 - Exit conditions (in order of priority):
-  - To **Low-Power Mode:** If battery level is below an EXTREME level or if battery level falls more than a certain amount during Active Recharge (this exists to prevent active recharge from draining the spacecraft's battery)
+  - To **Low-Power:** If battery level is below an EXTREME level or if battery level falls more than a certain amount during Active Recharge (this exists to prevent active recharge from draining the spacecraft's battery)
   - To **Idle:** If battery level exceeds Active Recharge exit threshold (?)
 
 ## Payload/Active Attitude Control
@@ -120,9 +134,9 @@
 - Probably not a good idea to have this exit to Active Recharge
 - Essentially idle mode, but with extra function calls
 - Entrance Conditions:
-  - From **Idle:** When spacecraft is within a specified range of the photo objective (distance or time)
-- Exit Conditions:
-  - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold at any time
+  - From **Idle:** If Low-Power, De-tumbling, and optional Active Recharge conditions are not triggered, and spacecraft is within a specified range of the photo objective (distance or time)
+- Exit Conditions (in order of priority):
+  - To **Low-Power:** If battery level is below Low-Power entrance threshold at any time
   - To **Idle:** After running the Camera function, or when spacecraft exits the specified range of the photo objective (distance or time)
 
 # Functions
