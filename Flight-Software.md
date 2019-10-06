@@ -7,7 +7,7 @@
 # Active Questions
 
 - **What is the intended architecture of the flight software?**  Infinite loop?
-- Which sensors should be running in Low-Power mode?
+- Which sensors should be running in Low-Power mode?  Which functions?
 - For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
 - Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
@@ -46,7 +46,7 @@
 - Payload/Active Attitude Control
 
 ## List of Functions
-- Read Critical Sensors Only
+- Read Critical Sensors
 - Read All Sensors
 - Determine Attitude
 - Control Attitude (probably more complicated than that)
@@ -59,6 +59,11 @@
 ## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors, charges passively, and conducts no attitude control
 - Enter other states using logic based on sensor readings
+- Callable Functions:
+  - Read All Sensors
+  - Determine Attitude
+  - Data DownLink
+  - Data UpLink
 - Entrance conditions:
   - From **Deployment/Post-Launch Delay:** By default if none of the Low-Power, Active Recharge, or De-tumbling conditions are triggered
   - From **De-tumbling:** If Low-Power conditions are not triggered, and rotation rates about all body axes are below exit thresholds
@@ -75,6 +80,9 @@
 - *Definition:* Wait t seconds after kill switches are disengaged
 - Intention: Mode entered only once when kill switches are disengaged and deployment begins
 - In practice: Unless EEPROM (or something similar) can be used to remember the most recent state in the event of unexpected power failure, this mode will probably activate upon startup, any time startup occurs (including simulation)
+- Callable Functions:
+  - Read All Sensors
+  - Determine Attitude
 - Entrance conditions:
   - First state entered upon initial (and possibly any) startup 
 - Exit conditions (in order of priority):
@@ -87,6 +95,12 @@
 - *Definition:* After deployment and whenever tumbling is detected, focus primarily on lowering rotation rates about all axes until they are within an acceptable range
 - Sensor measurements proceed as usual
 - This mode should probably not be able to exit to active recharge (?)
+- Callable Functions:
+  - Read All Sensors
+  - Determine Attitude
+  - Control Attitude
+  - Data DownLink
+  - Data UpLink
 - Entrance conditions:
   - From **Deployment/Post-Launch Delay:** If battery charge exceeds Low-Power entrance threshold and sensors detect excessive rotation rates about any body axes
   - From **Idle:** If Low-Power entrance conditions are not triggered, and sensors detect excessive rotation rates about any body axes
@@ -107,6 +121,10 @@
   - **To be filled out as the situation develops**
 - Consider active attitude control to maximize solar power generation? (**Discuss**)
 - Consider adding time delays to all entrance/exit conditions to combat noise? (**Discuss**)
+- Callable Functions:
+  - Read Critical Sensors
+  - Data DownLink (?)
+  - Data UpLink (?)
 - Entrance conditions:
   - From **Deployment/Post-Launch Delay:** If battery level is below Low-Power entrance threshold after delay
   - From **Idle:** If battery level is below Low-Power entrance threshold at any time
@@ -121,6 +139,12 @@
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
 - Enter from Low-Power mode if solar panels detect power generation above a certain threshold
 - (Optional) Enter from idle mode if power drops below Active Recharge entrance threshold (?) and CubeSat needs to charge urgently (i.e., Low-Power mode would prevent upcoming photography or data downlink from occurring)
+- Callable Functions:
+  - Read All Sensors
+  - Determine Attitude
+  - Control Attitude
+  - Data DownLink (?)
+  - Data UpLink (?)
 - Entrance conditions:
   - From **Low-Power:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
   - From **Idle:** If Low-Power and De-tumbling conditions are not triggered, but optional active recharge condition is triggered
@@ -133,6 +157,13 @@
 - Requires more info about spacecraft dynamics and expected power usage of magnetorquers
 - Probably not a good idea to have this exit to Active Recharge
 - Essentially idle mode, but with extra function calls
+- Callable Functions:
+  - Read All Sensors
+  - Determine Attitude
+  - Control Attitude
+  - Data DownLink
+  - Data UpLink
+  - Camera
 - Entrance Conditions:
   - From **Idle:** If Low-Power, De-tumbling, and optional Active Recharge conditions are not triggered, and spacecraft is within a specified range of the photo objective (distance or time)
 - Exit Conditions (in order of priority):
@@ -141,7 +172,7 @@
 
 # Functions
 
-## Read Critical Sensors
+## Read Critical Sensors Only
 - *Definition:* Read and analyze only critical sensor data
 - List of critical sensors (?):
   - Sun Sensor
@@ -182,6 +213,7 @@
 - List of modes that call this function:
   - Idle
   - De-tumbling
+  - Active Recharge (?)
   - Payload/Active Attitude Control
 
 ## Data Uplink
@@ -190,6 +222,7 @@
 - List of modes that call this function:
   - Idle
   - De-tumbling
+  - Active Recharge (?)
   - Payload/Active Attitude Control
 
 ## Camera
