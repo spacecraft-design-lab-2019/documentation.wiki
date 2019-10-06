@@ -3,6 +3,7 @@
 - For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
 - Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
+- Let's discuss active recharge in general and the optional entrance/exit condition in particular
 
 # Timeline
 
@@ -42,7 +43,14 @@
 ## Deployment/Post-Launch Delay
 - *Definition:* Wait t seconds after kill switches are disengaged
 - Intention: Mode entered only once when kill switches are disengaged and deployment begins
-- In practice: Mode will probably activate upon startup, any time startup occurs (including simulation)
+- In practice: Unless EEPROM (or something similar) can be used to remember the most recent state in the event of unexpected power failure, this mode will probably activate upon startup, any time startup occurs (including simulation)
+- Entrance conditions:
+  - First state entered upon initial (and possibly any) startup 
+- Exit conditions (in order of priority):
+  - To **Low-Power Mode:** If battery level is below 20% (?) charge after delay
+  - To **Active Recharge:** If above conditions are not triggered, but optional active recharge condition is triggered
+  - To **De-tumbling:** If above conditions are not triggered, but sensors detect rotation rates about any body axes above the threshold
+  - To **Idle:** Otherwise
 
 ## De-tumbling
 - *Definition:* After deployment and whenever tumbling is detected, focus primarily on lowering rotation rates about all axes until they are within an acceptable range
