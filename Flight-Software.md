@@ -38,7 +38,7 @@
 # Index
 
 ## Outline of States
-- Idle (Default Mode)
+- Idle (Default State)
 - Deployment/Post-Launch Delay
 - De-tumbling
 - Low-Power
@@ -56,7 +56,7 @@
 
 # State Machine
 
-## Idle (Default Mode)
+## Idle (Default State)
 - *Definition:* No special conditions; reads all sensors, charges passively, and conducts no attitude control
 - Enter other states using logic based on sensor readings
 - Callable Functions:
@@ -78,8 +78,8 @@
 
 ## Deployment/Post-Launch Delay
 - *Definition:* Wait t seconds after kill switches are disengaged
-- Intention: Mode entered only once when kill switches are disengaged and deployment begins
-- In practice: Unless EEPROM (or something similar) can be used to remember the most recent state in the event of unexpected power failure, this mode will probably activate upon startup, any time startup occurs (including simulation)
+- Intention: State entered only once when kill switches are disengaged and deployment begins
+- In practice: Unless EEPROM (or something similar) can be used to remember the most recent state in the event of unexpected power failure, this state will probably activate upon startup, any time startup occurs (including simulation)
 - Callable Functions:
   - Read All Sensors
   - Determine Attitude
@@ -94,7 +94,7 @@
 ## De-tumbling
 - *Definition:* After deployment and whenever tumbling is detected, focus primarily on lowering rotation rates about all axes until they are within an acceptable range
 - Sensor measurements proceed as usual
-- This mode should probably not be able to exit to active recharge (?)
+- This state should probably not be able to exit to Active Recharge (?)
 - Callable Functions:
   - Read All Sensors
   - Determine Attitude
@@ -138,7 +138,7 @@
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
 - Enter from Low-Power mode if solar panels detect power generation above a certain threshold
-- (Optional) Enter from idle mode if power drops below Active Recharge entrance threshold (?) and CubeSat needs to charge urgently (i.e., Low-Power mode would prevent upcoming photography or data downlink from occurring)
+- (Optional) Enter from Idle if power drops below Active Recharge entrance threshold (?) and spacecraft needs to charge urgently (i.e., Low-Power mode would prevent upcoming photography or data downlink from occurring)
 - Callable Functions:
   - Read All Sensors
   - Determine Attitude
@@ -156,7 +156,7 @@
 - *Definition:* Actively manipulate attitude using magnetorquers to prepare to take photo of target
 - Requires more info about spacecraft dynamics and expected power usage of magnetorquers
 - Probably not a good idea to have this exit to Active Recharge
-- Essentially idle mode, but with extra function calls
+- Essentially Idle, but with extra function calls
 - Callable Functions:
   - Read All Sensors
   - Determine Attitude
@@ -177,12 +177,12 @@
 - List of critical sensors (?):
   - Sun Sensor
   - Antenna
-- List of modes that call this function:
+- List of states that can call this function:
   - Low-Power
 
 ## Read All Sensors
 - *Definition:* Read and analyze both critical and non-critical sensor data
-- List of modes that call this function:
+- List of states that can call this function:
   - Idle
   - De-tumbling
   - Active Recharge
@@ -191,7 +191,7 @@
 ## Determine Attitude
 - *Definition:* Use sensor data to determine spacecraft attitude
 - Could probably be consolidated into Read All Sensors (?)
-- List of modes that call this function:
+- List of states that can call this function:
   - Idle
   - De-tumbling
   - Active Recharge
@@ -201,16 +201,16 @@
 - *Definition:* Use Andrew's trajopt algorithm to send signals to magnetorquers to control spacecraft attitude
 - The idea is to use this as a generic "attitude control" function, wherein the only difference between the inputs from different states is the "target" attitude or slew rate.  For example, if the calling state is De-tumbling, the "target" would be to neutralize the excess rotation rate(s).  If the calling state is Active Recharge, the "target" attitude is the one that maximizes power generation.  If the calling state is Payload/Active Attitude Control, the "target" attitude would probably align the camera with the photo objective.
 - De-tumbling may require a separate function that focuses more on target slew rate than on target attitude
-- Call this function only from modes that require attitude control
-- List of modes that call this function:
+- Call this function only from states that require attitude control
+- List of states that can call this function:
   - De-tumbling
   - Active Recharge
   - Payload/Active Attitude Control
 
 ## Data Downlink
 - *Definition:* Send a data package down to the ground station
-- Call this function from idle (+ other modes) regularly to maintain a connection at (almost) all times
-- List of modes that call this function:
+- Call this function from Idle (+ other states) regularly to maintain a connection at (almost) all times
+- List of states that can call this function:
   - Idle
   - De-tumbling
   - Active Recharge (?)
@@ -218,8 +218,8 @@
 
 ## Data Uplink
 - *Definition:* Receive and interpret TLE signals from ground station
-- Call this function from idle (+ other modes) regularly to maintain a connection at (almost) all times or when sensors detect an incoming TLE signal (?)
-- List of modes that call this function:
+- Call this function from Idle (+ other states) regularly to maintain a connection at (almost) all times or when sensors detect an incoming TLE signal (?)
+- List of states that can call this function:
   - Idle
   - De-tumbling
   - Active Recharge (?)
@@ -228,7 +228,7 @@
 ## Camera
 - *Definition:* Take a photo
 - Function should only be called from Payload/Active Attitude Control if target attitude is reached during photo target flyby
-- List of modes that call this function:
+- List of states that can call this function:
   - Payload/Active Attitude Control
 
 # Meeting Minutes
