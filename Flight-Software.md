@@ -8,6 +8,7 @@
 
 # Active Questions
 
+- **What is the intended architecture of the flight software?**  Infinite loop?
 - For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
 - Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
@@ -114,9 +115,15 @@
   - To **Idle:** If battery level exceeds Active Recharge exit threshold (?)
 
 ## Payload/Active Attitude Control
-- *Definition:* Actively manipulate attitude to prepare to take photo of target
+- *Definition:* Actively manipulate attitude using magnetorquers to prepare to take photo of target
+- Requires more info about spacecraft dynamics and expected power usage of magnetorquers
+- Probably not a good idea to have this exit to Active Recharge
 - Essentially idle mode, but with extra function calls
-- Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
+- Entrance Conditions:
+  - From **Idle:** When spacecraft is within a specified range of the photo objective (distance or time)
+- Exit Conditions:
+  - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold at any time
+  - To **Idle:** After running the Camera function, or when spacecraft exits the specified range of the photo objective (distance or time)
 
 # Functions
 
