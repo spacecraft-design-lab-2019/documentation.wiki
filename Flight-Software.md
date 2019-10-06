@@ -14,6 +14,7 @@
 - Let's discuss active recharge in general and the optional entrance/exit condition in particular
 - Should we have separate attitude control functions depending on the calling state?  Or is it best to have one attitude control function with different inputs?  In this case, would de-tumbling and target attitude require different functions?
 - We gotta define the thresholds for the entrance/exit conditions
+- Should the thresholds have time delays to combat noise?
 
 # Timeline
 
@@ -89,6 +90,16 @@
   - Etc.
   - **To be filled out as the situation develops**
 - Consider active attitude control to maximize solar power generation? (**Discuss**)
+- Consider adding time delays to all entrance/exit conditions to combat noise? (**Discuss**)
+- Entrance conditions:
+  - From **Deployment/Post-Launch Delay:** If battery level is below Low-Power entrance threshold after delay
+  - From **Idle:** If battery level is below Low-Power entrance threshold at any time
+  - From **De-tumbling:** If battery level is below Low-Power entrance threshold at any time
+  - From **Active Recharge:** If battery level is below an EXTREME level (this exists to prevent active recharge from draining the spacecraft's battery)
+  - From **Payload/Active Attitude Control:** If battery level is below Low-Power entrance threshold at any time
+- Exit conditions:
+  - To **Idle:** If battery level is above Low-Power exit threshold at any time
+  - To **Active Recharge:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
 
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
