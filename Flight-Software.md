@@ -4,6 +4,7 @@
 - Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
 - Let's discuss active recharge in general and the optional entrance/exit condition in particular
+- Should we have separate attitude control functions depending on the calling state?  Or is it best to have one attitude control function with different inputs?  In this case, would de-tumbling and target attitude require different functions?
 
 # Timeline
 
@@ -35,7 +36,7 @@
 ## List of Functions
 - Read Sensors
 - Determine Attitude
-- Control Attitude
+- Control Attitude (probably more complicated than that)
 - Data DownLink
 - Data UpLink
 
@@ -77,6 +78,20 @@
 - Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
 
 # Functions
+
+## Read Sensors
+
+## Determine Attitude
+
+## Control Attitude
+- *Definition:* Use Andrew's trajopt algorithm to send signals to magnetorquers to control spacecraft attitude
+- The idea is to use this as a generic "attitude control" function, wherein the only difference between the inputs from different states is the "target" attitude or slew rate.  For example, if the calling state is De-tumbling, the "target" would be to neutralize the excess rotation rate(s).  If the calling state is Active Recharge, the "target" attitude is the one that maximizes power generation.  If the calling state is Payload/Active Attitude Control, the "target" attitude would probably align the camera with the photo objective.
+- De-tumbling may require a separate function that focuses more on target slew rate than on target attitude
+- Call this function only from modes that require attitude control
+- List of modes that call this function:
+  - De-tumbling
+  - Active Recharge
+  - Payload/Active Attitude Control
 
 ## Data Downlink
 - *Definition:* Send a data package down to the ground station
