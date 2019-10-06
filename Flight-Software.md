@@ -2,8 +2,6 @@
 
 - Add list of functions that can be called from each state
 - Stop using "mode" and "state" interchangeably
-- Finish filling out the functions
-- Finish filling out the states
 - Make the state diagram
 
 # Active Questions
