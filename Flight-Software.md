@@ -32,21 +32,32 @@
 # Index
 
 ## Outline of States
-- Idle (Default State)
-- Deployment/Post-Launch Delay
-- De-tumbling
-- Low-Power
-- Active Recharge
-- Payload/Active Attitude Control
+1. Idle (Default State)
+2. Deployment/Post-Launch Delay
+3. De-tumbling
+4. Low-Power
+5. Active Recharge
+6. Payload/Active Attitude Control
 
 ## List of Functions
-- Read Critical Sensors
-- Read All Sensors
-- Determine Attitude
-- Control Attitude (probably more complicated than that)
-- Data DownLink
-- Data UpLink
-- Camera
+1. Read Critical Sensors
+2. Read All Sensors
+3. Determine Attitude
+4. Control Attitude (probably more complicated than that)
+5. Data DownLink
+6. Data UpLink
+7. Camera
+
+## List of State Transition Triggers
+1. Extremely Low Battery
+2. Low Battery
+3. Excessive Slew Rate
+4. High Recharge Potential
+5. In Range of Photo Target
+6. Battery Recharged
+7. Slew Rates Managed
+8. Photo Success/Failure
+9. Otherwise
 
 # State Machine
 
@@ -81,8 +92,8 @@
   - First state entered upon initial (and possibly any) startup 
 - Exit conditions (in order of priority):
   - To **Low-Power:** If battery level is below Low-Power entrance threshold after delay
-  - To **Active Recharge:** If above conditions are not triggered, but optional active recharge condition is triggered
   - To **De-tumbling:** If above conditions are not triggered, but sensors detect excessive rotation rates about any body axes
+  - To **Active Recharge:** If above conditions are not triggered, but optional active recharge condition is triggered
   - To **Idle:** Otherwise
 
 ## De-tumbling
