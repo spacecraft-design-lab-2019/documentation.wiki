@@ -1,6 +1,6 @@
 # Active Questions
 
-- None ATM
+- For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
 
 # Timeline
 
@@ -28,9 +28,10 @@
 - Low-Power
 - Active Recharge
 - Camera
-- Data Downlink
-- Data Uplink
-- Power Dump (Saturated Battery; Ask Zac?)
+
+## List of Functions
+- DataDownLink()
+- DataUpLink()
 
 ## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors and conducts attitude control normally
@@ -62,22 +63,22 @@
 - Essentially idle mode, but with extra function calls
 - Activates from idle (+ other modes) when CubeSat is 10 (?) minutes away from photo objective
 
-## Data Downlink (**REMOVE:** Should be function call)
+# Functions
+
+## Data Downlink
 - *Definition:* Prepare to, and actually, send a data package down to the ground station
 - Enter this state from idle (+ other modes) upon approach to the ground station
 - Run other functions as needed in parallel
 
-## Data Uplink (**REMOVE:** Should be function call)
+## Data Uplink
 - *Definition:* Prepare to, and actually, receive and interpret TLE signals from ground station
 - Enter this state from idle (+ other modes) when sensors detect an incoming TLE signal
 - Receive and interpret data while running all other idle functions, then return to previous state
 - Is a separate state necessary here?  Maybe just needs to be a function call from idle mode . . .
 
-## Power Dump (**REMOVE:** Not necessary)
-- *Definition:* If battery is saturated, and power generation exceeds power consumption, increase magnetorquer power
-- Essentially replaces idle mode under the above conditions
+# Meeting Minutes
 
-# Meeting Minutes: 2019-10-03
+## 3 October 2019
 
 - Ask Zac: What does he expect us to have by next week?
   - Preliminary investigation suggests:
