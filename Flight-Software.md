@@ -52,16 +52,21 @@
 - Entrance conditions:
   - First state entered upon initial (and possibly any) startup 
 - Exit conditions (in order of priority):
-  - To **Low-Power Mode:** If battery level is below 20% (?) charge after delay
+  - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold after delay
   - To **Active Recharge:** If above conditions are not triggered, but optional active recharge condition is triggered
-  - To **De-tumbling:** If above conditions are not triggered, but sensors detect rotation rates about any body axes above the threshold
+  - To **De-tumbling:** If above conditions are not triggered, but sensors detect excessive rotation rates about any body axes
   - To **Idle:** Otherwise
 
 ## De-tumbling
 - *Definition:* After deployment and whenever tumbling is detected, focus primarily on lowering rotation rates about all axes until they are within an acceptable range
-- Mode entered immediately after post-launch delay (optional)
-- Mode entered from idle (+ other states?) whenever sensors/software detects excessive rotation rates
-- Sensor measurement proceeds as usual
+- Sensor measurements proceed as usual
+- This mode should probably not be able to exit to active recharge (?)
+- Entrance conditions:
+  - From **Deployment/Post-Launch Delay:** If battery charge exceeds Low-Power entrance threshold and sensors detect excessive rotation rates about any body axes
+  - From **Idle:** If sensors detect excessive rotation rates about any body axes
+- Exit conditions:
+  - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold at any time
+  - To **Idle:** If rotation rates about all body axes are below exit thresholds 
 
 ## Low-Power
 - *Definition:* Enter low power at 20% (?) charge; exit at 50% (?) charge
