@@ -33,8 +33,11 @@
 - Payload/Active Attitude Control
 
 ## List of Functions
-- DataDownLink()
-- DataUpLink()
+- Read Sensors
+- Determine Attitude
+- Control Attitude
+- Data DownLink
+- Data UpLink
 
 ## Idle (Default Mode)
 - *Definition:* No special conditions; reads all sensors and conducts attitude control normally
