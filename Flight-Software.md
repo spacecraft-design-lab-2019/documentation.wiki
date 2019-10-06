@@ -1,9 +1,3 @@
-# To-Do:
-
-- Add list of functions that can be called from each state
-- Stop using "mode" and "state" interchangeably
-- Make the state diagram
-
 # Active Questions
 
 - **What is the intended architecture of the flight software?**  Infinite loop?
