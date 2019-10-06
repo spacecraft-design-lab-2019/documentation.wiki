@@ -15,6 +15,7 @@
 - Should we have separate attitude control functions depending on the calling state?  Or is it best to have one attitude control function with different inputs?  In this case, would de-tumbling and target attitude require different functions?
 - We gotta define the thresholds for the entrance/exit conditions
 - Should the thresholds have time delays to combat noise?
+- Discuss priority of Low-Power exit conditions
 
 # Timeline
 
@@ -74,9 +75,9 @@
 - Entrance conditions:
   - From **Deployment/Post-Launch Delay:** If battery charge exceeds Low-Power entrance threshold and sensors detect excessive rotation rates about any body axes
   - From **Idle:** If sensors detect excessive rotation rates about any body axes
-- Exit conditions:
+- Exit conditions (in order of priority):
   - To **Low-Power Mode:** If battery level is below Low-Power entrance threshold at any time
-  - To **Idle:** If rotation rates about all body axes are below exit thresholds 
+  - To **Idle:** If above conditions are not triggered, and rotation rates about all body axes are below exit thresholds 
 
 ## Low-Power
 - *Definition:* Shut down all auxiliary functions once battery level falls below entrance threshold
@@ -97,14 +98,20 @@
   - From **De-tumbling:** If battery level is below Low-Power entrance threshold at any time
   - From **Active Recharge:** If battery level is below an EXTREME level (this exists to prevent active recharge from draining the spacecraft's battery)
   - From **Payload/Active Attitude Control:** If battery level is below Low-Power entrance threshold at any time
-- Exit conditions:
+- Exit conditions (in order of priority (?)):
   - To **Idle:** If battery level is above Low-Power exit threshold at any time
   - To **Active Recharge:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
 
 ## Active Recharge
 - *Definition:* Focus attitude control efforts on maximizing power generation from Sun
 - Enter from low-power mode if solar panels detect power generation above a certain threshold
-- (Optional) Enter from idle mode if power drops below 30% (?) and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
+- (Optional) Enter from idle mode if power drops below Active Recharge entrance threshold (?) and CubeSat needs to charge urgently (i.e., low-power mode would prevent upcoming photography or data downlink from occurring)
+- Entrance conditions:
+  - From **Low-Power Mode:** If battery level is above EXTREME level and solar panels detect power generation above Active Recharge entrance threshold
+  - From **Idle:** If optional active recharge condition is triggered
+- Exit conditions (in order of priority):
+  - To **Low-Power Mode:** If battery level is below an EXTREME level (this exists to prevent active recharge from draining the spacecraft's battery)
+  - To **Idle:** If battery level exceeds Active Recharge exit threshold (?)
 
 ## Payload/Active Attitude Control
 - *Definition:* Actively manipulate attitude to prepare to take photo of target
