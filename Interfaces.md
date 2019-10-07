@@ -97,6 +97,19 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ## Team 5: GNC
 ### Mechanical/Mechanisms
+#### Receive:
+1. Mass matrix properties
+2. Actual magnetometer placements/orientations (iterative)
+#### Deliver:
+1. Ideal sensors placements
+2. Ideal magnetorquer placements/orientations (iterative)
 ### Flight Computer/Sensors
+#### Receive:
+1. 
 ### Actuators/Solar Panels
+1. Expected solar performance (i.e., pointing requirements & eclipse period)
+#### Deliver:
+1. Orbit and orientation design and planning
+2. Power requirements
 ### Flight Software
+
