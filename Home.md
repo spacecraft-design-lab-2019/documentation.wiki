@@ -19,19 +19,18 @@ Each team has core spacecraft capabilities they are responsible for:
   <summary>Team 2: Structure & Mechanisms</summary>
 <br>
 
+### Spreadsheets:
 [Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
-
-To do 10/2/19:
-* Batteries: characterize shielding requirements (FossaSat has some documentation for PocketQubes) (Jeff)
-* Gantt chart: first draft (Ellise)
-* Populate out-gassing tables (all, as we go)
-* Look into a bell jar vacuum setup (all)
+[Battery Comparison Spreadsheet](https://docs.google.com/spreadsheets/d/1xgHHXvAWT_VSTPfn-sxSXlnXyszOL-ULYpVOkniTf0o/edit#gid=0)
 
 ### Wiki Links:
 * [Structural Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Structural-Requirements)
 * [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
 * [Killswitch](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Killswitch)
 * [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
+* [Bell Jar]
+* [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
+
 ### Repositories:
 * [Mechanical CAD Models](https://github.com/spacecraft-design-lab-2019/mechanical_CAD)
 
