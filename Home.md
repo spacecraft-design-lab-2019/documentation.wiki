@@ -18,6 +18,7 @@ Each team has core spacecraft capabilities they are responsible for:
 <details>
   <summary>Team 2: Structure & Mechanisms</summary>
 <br>
+
 ### Spreadsheets:
 * [Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
 * [Battery Comparison Spreadsheet](https://docs.google.com/spreadsheets/d/1xgHHXvAWT_VSTPfn-sxSXlnXyszOL-ULYpVOkniTf0o/edit#gid=0)
