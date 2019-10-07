@@ -13,13 +13,30 @@
 D. Lisbona & T. Snee, _A review of hazards associated with primary lithium and lithium-ion batteries_, Process Safety and Environmental Protection, Volume 89, Issue 6, 2011, Pages 434-442, ISSN 0957-5820, https://doi.org/10.1016/j.psep.2011.06.022
 * "Solid-Electrolyte Interface becomes unstable above 70-100C and decomposes exothermically" (Section 3, bullet 2)
 * H<sub>2</sub> gas is produced at the negative terminal due to thermal effects, and can also be produced by reaction of Lithium with water if exposed (section 3.2)
-* Overcharge is a key contributor to safety issues & degradation
+* Overcharge/overvoltage is a key contributor to safety issues & degradation
 
 J. Jeevarajan, _Tolerance of Li-ion Pouch Cells to Varied Space Environment Pressures_, Lithium Power and Battery Safety 2012, JSC-CN-27596, https://ntrs.nasa.gov/search.jsp?R=20130000451
 * Unrestrained batteries will lose capacity drastically in vacuum
 * NASA JSC has tested many batteries and confirmed capacity reduction, swelling, and changes in off-nominal safety characteristics due to vacuum exposure
 
+B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in Space Applications_, NASA/TM-2009-215751, https://ntrs.nasa.gov/search.jsp?R=20090023862
+* Capacity is adversely affected by:
+  * high storage temperatures
+  * high state-of-charge during storage
+  * higher discharge rates
+  * low temperature during charging
+  * stand time between charge and discharge
+  * operation at temperatures either lower or higher than the cell optimum temperature
+* Voltage typically is lower and decreases faster with increased discharge rates and longer cycle life
+* Higher discharge currents cause:
+  * Decreased capacity, voltage, and life
+  * increased IR losses and heating
+  * more rapid decrease in voltage during the discharge
+* Very long discharge periods (i.e. low currents) can cause chemical deterioration that would reduce the capacity
+* Higher charge currents cause less capacity to be restored, as well as increased heating
+* For most Li-ion batteries the optimum temperature is between 20 and 40°C
+
 ## Notes
 * Primary purpose of "shielding" should be to apply 1 atm of pressure to the battery stack, to minimize effect of vacuum exposure
 * Secondary purpose of "shielding" should be thermal conduction away from battery cells to keep temp below 70C
-  * Maybe use sheetmetal Aluminum for shielding box instead of Windform - far greater modulus will help support pressure loads
+  * Maybe use sheetmetal Aluminum for shielding box instead of Windform - far greater modulus will help support pressure loads (~9 GPa vs ~70 GPa)
