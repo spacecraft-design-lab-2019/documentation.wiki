@@ -4,10 +4,46 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ----------------------------
 
 ## Team 1: Flight Software
+
 ### Mechanical/Mechanisms
+- What do we need from them?
+  - How deployment mechanisms interface with software
+  - Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
+  - Battery properties, like capacity, maximum power output, maximum charge rate, etc.
+  - How to read battery (if applicable)
+- What do we need to give them?
+  - TBD
+
 ### GNC
+- What do we need from them?
+  - GNC code (integrate into state machine)
+  - Test their C++ software vs. our Python sim
+  - Attitude determination/Kalman filter
+- What do we need to give them?
+  - Wrap GNC code in Python
+  - State machine framework
+  - Feedback on deviation from ground-truth sim
+
 ### Actuators/Solar Panels
+- What do we need from them?
+  - Actuator properties
+  - Conditions for antenna deployment (time, what needs to be actuated and how)
+  - How do we read the solar panel?  What sensors are we using, and how are they connected?
+  - Comms models (How does the radio work?  How do we uplink?  How do we downlink?)
+  - Power budget
+- What do we need to give them?
+  - Frequency (Hz) of the microcontroller loops, so they know what sort of frequencies to work with WRT comms
+  - CircuitPython comms functions (and possibly full state machine/framework) for radio testing
+
 ### Flight Computer/Sensors
+- What do we need from them?
+  - Magnetorquer models (specifically, we need to know what sort of signals to send the actuators to control them)
+  - Sensor specifications
+  - PyCubed set up with sensor models for hardware-in-the-loop testing
+  - Low-level hardware-interface code (how to read each sensor using CircuitPython)
+- What do we need to give them?
+  - Camera software integration
+  - Full state machine to help determine power allocation
 
 ----------------------------
 
