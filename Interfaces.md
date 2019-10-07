@@ -112,13 +112,26 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### Mechanical/Mechanisms
 #### Receive:
 1. Mass and inertia properties
+2. Actual magnetorquer placements/orientations (iterative)
 #### Deliver:
 1. Ideal sensors placements
-2. Expected solar performance (re. pointing requirements & eclipse period) (maybe solar team?)
+2. Ideal magnetorquer placements/orientations (iterative)
 ### Flight Computer/Sensors
+#### Receive
+1. Sensor model information/accuracy
+2. Maximum allowed command rate (also actuator team)
+#### Deliver
 ### Actuators/Solar Panels
 1. Expected solar performance (i.e., pointing requirements & eclipse period)
+2. Maximum allowed command rate (also flight computer team)
 #### Deliver:
 1. Orbit and orientation design and planning
 2. Power requirements
 ### Flight Software
+#### Receive
+1. Sensor information input format
+2. Spacecraft parameter input format
+3. Simulation for validation
+#### Deliver
+1. Command output format
+2. Interface for validation simulation
