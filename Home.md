@@ -23,10 +23,7 @@ Each team has core spacecraft capabilities they are responsible for:
 
 To do 10/2/19:
 * Batteries: characterize shielding requirements (FossaSat has some documentation for PocketQubes) (Jeff)
-* CAD: figure out how many boards can fit with the battery configurations and camera (Matthew)
 * Gantt chart: first draft (Ellise)
-* Wiki: drop in drawings (Keiko)
-* Come up with designs for 2 or 3 boards and battery layouts (all)
 * Populate out-gassing tables (all, as we go)
 * Look into a bell jar vacuum setup (all)
 
