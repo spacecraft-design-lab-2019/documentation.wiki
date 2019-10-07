@@ -65,6 +65,9 @@
 
 ![State Machine Diagram, Current As of 6 October 2019](https://lh5.googleusercontent.com/i9R07ThIgdnEEUzmp4RhH6qM2QjFpP0pLplGal8Lr7QxgUR7KR-qCEbh1Sc1jhXTlrR4s-kqUNkuaw=w1920-h942-rw)
 
+Links for editing:
+[State Machine Diagram Workspace](https://drive.google.com/file/d/1Gu3ZOzZRdZgkc4Etht9abGYLRQVpq2OE/view?usp=sharing)
+[Current Draft of State Machine Diagram](https://drive.google.com/file/d/1ae_oTcJsiwuxxiaZ88EX1lR9qa4M3k-b/view?usp=sharing)
 
 ## Idle (Default State)
 - *Definition:* No special conditions; reads all sensors, charges passively, and conducts no attitude control
