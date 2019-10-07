@@ -35,6 +35,8 @@ To do 10/2/19:
 * [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
 * [Killswitch](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Killswitch)
 * [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
+### Repositories:
+* [Mechanical CAD Models](https://github.com/spacecraft-design-lab-2019/mechanical_CAD)
 
 </details>
 
