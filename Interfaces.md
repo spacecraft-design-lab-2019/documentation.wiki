@@ -85,20 +85,20 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ## Team 4: Flight Computer/Sensors
 ### Mechanical/Mechanisms
-####Deliver:
+#### Deliver:
 1. Mainboard and camera final configuration for integration into PocketQube
 2. Mainboard and camera datasheets and component specifications for vacuum testing and materials lists
 
 ### GNC
-####Receive:
+#### Receive:
 1. Power requirements for magnetorquer to ensure power limits are observed for combined magnetorquer, mainboard, and camera loading
 
 ### Actuators/Solar Panels
-####Receive:
+#### Receive:
 1. Power budget from actuators/solar panels
 2. Battery power circuitry to determine interface with mainboard. 
 
-####Deliver:
+#### Deliver:
 1. Power requirements
 
 ### Flight Software
