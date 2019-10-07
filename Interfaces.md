@@ -48,6 +48,7 @@ This wiki page is for documenting and listing interfaces between different sub-t
 #### Receive: 
 1. Solar cell layout restrictions (sensor/camera placement forcing gaps in the solar array)
 2. Power requirements
+3. Structural composition (for use in analyzing antenna placement needs)
 #### Deliver:
 1. Solar cell area & position, need to decide:
    - Pointing requirements
@@ -55,12 +56,14 @@ This wiki page is for documenting and listing interfaces between different sub-t
 2. Expected solar performance including eclipse period (after interacted with GNC team)
 3. Antenna design, need to decide:
    - Size of the antenna
+         - Need to establish link budgets. 
    - How to deploy?
 
 ### Flight Software
 #### Receive:
 1. Power requirements
 #### Deliver:
+1. Interface to actuator. 
 
 ### GNC
 #### Receive:
@@ -77,6 +80,7 @@ This wiki page is for documenting and listing interfaces between different sub-t
 #### Deliver:
 1. Solar panel pointing requirements
 2. Solar panel circuit integration plan (MPPT, etc.)
+3. Interface to actuator control
 ----------------------------
 
 ## Team 4: Flight Computer/Sensors
