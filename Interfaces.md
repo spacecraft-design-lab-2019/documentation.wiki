@@ -85,9 +85,22 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ## Team 4: Flight Computer/Sensors
 ### Mechanical/Mechanisms
+####Deliver:
+1. Mainboard and camera final configuration for integration into PocketQube
+2. Mainboard and camera datasheets and component specifications for vacuum testing and materials lists
+
 ### GNC
+####Receive:
+1. Power requirements for magnetorquer to ensure power limits are observed for combined magnetorquer, mainboard, and camera loading
+
 ### Actuators/Solar Panels
-- The primary electrical interface are the connectors between the central PCBs and the solar/coil PCBs. 
+####Receive:
+1. Power budget from actuators/solar panels
+2. Battery power circuitry to determine interface with mainboard. 
+
+####Deliver:
+1. Power requirements
+
 ### Flight Software
 - The CPU shall be a SAME51J20, which is an Arm Cortex M4 with FPU. Max speed 120MHz.
 - Max has the most experience with circuitPython drivers. Ask him if additional support is needed.
@@ -97,19 +110,6 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ## Team 5: GNC
 ### Mechanical/Mechanisms
-#### Receive:
-1. Mass matrix properties
-2. Actual magnetometer placements/orientations (iterative)
-#### Deliver:
-1. Ideal sensors placements
-2. Ideal magnetorquer placements/orientations (iterative)
 ### Flight Computer/Sensors
-#### Receive:
-1. 
 ### Actuators/Solar Panels
-1. Expected solar performance (i.e., pointing requirements & eclipse period)
-#### Deliver:
-1. Orbit and orientation design and planning
-2. Power requirements
 ### Flight Software
-
