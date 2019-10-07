@@ -110,6 +110,15 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ## Team 5: GNC
 ### Mechanical/Mechanisms
+#### Receive:
+1. Mass and inertia properties
+#### Deliver:
+1. Ideal sensors placements
+2. Expected solar performance (re. pointing requirements & eclipse period) (maybe solar team?)
 ### Flight Computer/Sensors
 ### Actuators/Solar Panels
+1. Expected solar performance (i.e., pointing requirements & eclipse period)
+#### Deliver:
+1. Orbit and orientation design and planning
+2. Power requirements
 ### Flight Software
