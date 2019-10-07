@@ -20,15 +20,15 @@ Each team has core spacecraft capabilities they are responsible for:
 <br>
 
 ### Spreadsheets:
-[Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
-[Battery Comparison Spreadsheet](https://docs.google.com/spreadsheets/d/1xgHHXvAWT_VSTPfn-sxSXlnXyszOL-ULYpVOkniTf0o/edit#gid=0)
+* [Mechanical Team Gantt Chart](https://docs.google.com/spreadsheets/d/157eeiUjRTKPjSWqynG5utO2IVYo7QkwhGbE28IDZUfw/edit?usp=sharing)
+* [Battery Comparison Spreadsheet](https://docs.google.com/spreadsheets/d/1xgHHXvAWT_VSTPfn-sxSXlnXyszOL-ULYpVOkniTf0o/edit#gid=0)
 
 ### Wiki Links:
 * [Structural Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Structural-Requirements)
 * [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
 * [Killswitch](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Killswitch)
 * [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
-* [Bell Jar]
+* [Bell Jar Consideration](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Bell-Jar-Consideration)
 * [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
 
 ### Repositories:
