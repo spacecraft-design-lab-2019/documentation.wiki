@@ -87,7 +87,11 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### Mechanical/Mechanisms
 ### GNC
 ### Actuators/Solar Panels
+- The primary electrical interface are the connectors between the central PCBs and the solar/coil PCBs. 
 ### Flight Software
+- The CPU shall be a SAME51J20, which is an Arm Cortex M4 with FPU. Max speed 120MHz.
+- Max has the most experience with circuitPython drivers. Ask him if additional support is needed.
+- FC shall provide a pinout description for all final hardware
 
 ----------------------------
 
