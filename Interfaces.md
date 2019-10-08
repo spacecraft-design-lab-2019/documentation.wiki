@@ -50,7 +50,11 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ## Team 2: Mechanical/Mechanisms
 ### Flight Software
 #### Receive:
-#### Deliver:
+#### Deliver: 
+1. How deployment mechanisms interface with software
+2. Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
+3. Battery properties, like capacity, maximum power output, maximum charge rate, etc.
+4. How to read battery (if applicable)
 
 ### GNC
 #### Receive:
@@ -76,10 +80,7 @@ This wiki page is for documenting and listing interfaces between different sub-t
 2. Sensor size, mass, ideal locations
 #### Deliver:
 1. Power budget based on battery capacity and charge/discharge capability
-2. How deployment mechanisms interface with software
-3. Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
-4. Battery properties, like capacity, maximum power output, maximum charge rate, etc.
-5. How to read battery (if applicable)
+
 
 ----------------------------
 
