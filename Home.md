@@ -34,6 +34,9 @@ Each team has core spacecraft capabilities they are responsible for:
 ### Repositories:
 * [Mechanical CAD Models](https://github.com/spacecraft-design-lab-2019/mechanical_CAD)
 
+### Other Links:
+* [Fusion 360 Team (CAD Models)](https://myhub.autodesk360.com/ue28a06d7/g/projects/20191002221892731/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uY3ZjR2dhVHZUNGlyQmZta0tGMmpNdw)
+
 </details>
 
 ## Team 3: Solar & Actuators
