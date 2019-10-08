@@ -6,6 +6,7 @@
 5. The spacecraft shall support over-the-air software updates.
 6. The spacecraft shall conform to the [1p PocketQube specification](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/PocketQube_Standard_v1.pdf).
 7. The spacecraft shall be compatible with the [AlbaPod deployer ICD](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/references/Alba_ICD_v0.1.pdf).
+8. Spacecraft is compatible with 4-500km Sun-Synchronous Orbit. 
 
 ## Mechanical/Structure/Batteries
 1. All spacecraft structures shall comply with structural design, test, and service life factors specified by [NASA-STD-5001](https://standards.nasa.gov/standard/nasa/nasa-std-5001) (OR [ECSS-E-ST-32-10](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/standards/ECSS-E-ST-32-10C_Rev.2-Corr.1(1August2019).pdf) - see also [ECSS-E-ST-32](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/standards/ECSS-E-ST-32C_Rev.115November2008.pdf))
