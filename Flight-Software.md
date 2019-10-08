@@ -1,11 +1,15 @@
 # Active Questions
 
 - **What is the intended architecture of the flight software?**  Infinite loop?
+  - Could be loop-run or interrupt-run
+  - Interrupts are technically better, but start with loops to be sure it'll work
 - Which sensors should be running in Low-Power mode?  Which functions?
 - For Max: Does the PyCubed have EEPROM or something similar?  In case of accidental shutdown, what options does the spacecraft have for remembering what state it's in?
 - Should anything be happening during the post-launch delay?  Should the spacecraft be communicating with the ground station at all?
 - Should Data Uplink be called on every loop?  Or only when an incoming signal is detected?
 - Let's discuss active recharge in general and the optional entrance/exit condition in particular
+  - Definitely keep
+  - Continue discussing later
 - Should we have separate attitude control functions depending on the calling state?  Or is it best to have one attitude control function with different inputs?  In this case, would de-tumbling and target attitude require different functions?
 - We gotta define the thresholds for the entrance/exit conditions
 - Should the thresholds have time delays to combat noise?
