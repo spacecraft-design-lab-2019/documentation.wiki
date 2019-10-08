@@ -128,6 +128,7 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### GNC
 #### Receive:
 1. Power requirements for magnetorquer to ensure power limits are observed for combined magnetorquer, mainboard, and camera loading
+2. Sun sensor location (Maybe Mechanical and/or Solar?)
 
 ### Actuators/Solar Panels
 #### Receive:
