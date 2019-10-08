@@ -67,6 +67,8 @@ This wiki page is for documenting and listing interfaces between different sub-t
 4. Ideal antenna design, for us to convert to deployable form (maybe avionics team?)
 #### Deliver:
 1. Solar cell layout restrictions (sensor/camera placement forcing gaps in the solar array)
+2. Power requirements
+3. Structural composition (for use in analyzing antenna placement needs)
 
 ### Flight Computer/Sensors
 #### Receive:
@@ -74,6 +76,10 @@ This wiki page is for documenting and listing interfaces between different sub-t
 2. Sensor size, mass, ideal locations
 #### Deliver:
 1. Power budget based on battery capacity and charge/discharge capability
+2. How deployment mechanisms interface with software
+3. Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
+4. Battery properties, like capacity, maximum power output, maximum charge rate, etc.
+5. How to read battery (if applicable)
 
 ----------------------------
 
