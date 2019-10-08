@@ -124,6 +124,7 @@ This wiki page is for documenting and listing interfaces between different sub-t
 #### Receive:
 1. Power budget based on battery capacity and charge/discharge capability
 2. Pointing requirements for sensors (if needed.) need to interact with solar panel pointing requirements
+3. Battery power circuitry
 #### Deliver:
 1. Solar panel pointing requirements
 2. Solar panel circuit integration plan (MPPT, etc.)
