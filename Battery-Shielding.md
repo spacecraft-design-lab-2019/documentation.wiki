@@ -40,3 +40,14 @@ B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in
 * Primary purpose of "shielding" should be to apply 1 atm of pressure to the battery stack, to minimize effect of vacuum exposure
 * Secondary purpose of "shielding" should be thermal conduction away from battery cells to keep temp below 70C
   * Maybe use sheetmetal Aluminum for shielding box instead of Windform - far greater modulus will help support pressure loads (~9 GPa vs ~70 GPa)
+* Windform vs. Aluminum sheetmetal for battery box - sheetmetal better for heat transfer
+* Roark's Formulas for Stress & Strain, Table 11.4: Stress and Deflection in a flat rectangular plate of constant thickness
+  * q = 14.7 psi = 101325 Pa
+  * b ~ 40 mm
+  * β = 0.75 (arbitrary proportions due to uncertain design)
+  * σ = F<sub>tu</sub> = 8760 psi = 60 MPa (Windform LX 3.0)
+    * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00142 m
+  * σ = F<sub>tu</sub> = 40000 psi = 310 MPa (Al6061-T6)
+    * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00063 m
+  
+![Flat Rect Plate Pressure](https://raw.githubusercontent.com/spacecraft-design-lab-2019/documentation/master/Structure_Mechanisms/Flat%20Rect%20Plate%20Pressure.png)
