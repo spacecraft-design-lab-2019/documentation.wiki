@@ -59,9 +59,11 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### GNC
 #### Receive:
 1. Ideal sensors placements
-2. Expected solar performance (re. pointing requirements & eclipse period) (maybe solar team?)
+2. Ideal magnetorquer placements/orientations (iterative)
+3. Expected solar performance (re. pointing requirements & eclipse period) (maybe solar team?)
 #### Deliver:
 1. Mass and inertia properties
+2. Actual magnetorquer placements/orientations (iterative)
 
 ### Actuators/Solar Panels
 #### Receive:
@@ -78,6 +80,8 @@ This wiki page is for documenting and listing interfaces between different sub-t
 #### Receive:
 1. Power requirements
 2. Sensor size, mass, ideal locations
+3. Mainboard and camera final configuration for integration into PocketQube
+4. Mainboard and camera datasheets and component specifications for vacuum testing and materials lists
 #### Deliver:
 1. Power budget based on battery capacity and charge/discharge capability
 
