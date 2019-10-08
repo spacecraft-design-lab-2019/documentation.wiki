@@ -105,8 +105,12 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ### Flight Software
 #### Receive:
 1. Power requirements
+2. Python function for radio testing
 #### Deliver:
-1. Interface to actuator. 
+1. Interface to the actuator. 
+2. Power budget
+3. Communication models(i.e., uplink, downlink) 
+
 
 ### GNC
 #### Receive:
