@@ -66,7 +66,7 @@ Collaborate with the Mechanics Team on...
 Design and test...
 * Main spacecraft motherboard (based on [PyCubed mainboard](http://pycubed.org))
    * microprocessor
-   * sensors
+   * sensors (IMU, Sun-sensor)
    * radios (UHF and S-Band)
    * camera
    * battery charging circuit
