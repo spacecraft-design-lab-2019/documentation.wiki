@@ -40,17 +40,21 @@ This wiki page is for documenting and listing interfaces between different sub-t
   - How do we read the solar panel?  What sensors are we using, and how are they connected?
   - Comms models (How does the radio work?  How do we uplink?  How do we downlink?)
   - Power budget
+  - Python function for radio testing
 #### Flight Software to Actuators/Solar Panels
   - Frequency (Hz) of the microcontroller loops, so they know what sort of frequencies to work with WRT comms
   - CircuitPython comms functions (and possibly full state machine/framework) for radio testing
+  - Interface to the actuator. 
+  - Power budget
+  - Communication models(i.e., uplink, downlink) 
 
 ### Flight Computer/Sensors
-- What do we need from them?
+#### Flight Computer/Sensors to Flight Software
   - Magnetorquer models (specifically, we need to know what sort of signals to send the actuators to control them)
   - Sensor specifications
   - PyCubed set up with sensor models for hardware-in-the-loop testing
   - Low-level hardware-interface code (how to read each sensor using CircuitPython)
-- What do we need to give them?
+#### Flight Software to Flight COmputer/Sensors
   - Camera software integration
   - Full state machine to help determine power allocation
 
