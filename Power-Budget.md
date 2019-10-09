@@ -1,13 +1,11 @@
-This power budget remains preliminary, but exists to help establish if there is a need for deployable solar panels. 
+This power budget remains preliminary
+Exists for following:
+* establish if there is a need for deployable solar panels.
+* determine battery sizes 
 
+Spreadsheet here:
+(Power Budget)[https://docs.google.com/spreadsheets/d/11814s-gjNQc-008HdGfdg-j6MaVzPbWbjmLEI9LrRTc/edit?usp=sharing]
 
-| Component | Average Current | Voltage (V) | Voltage Conversion Efficiency | Power (mW) |
-|------|-----------------|-----|------------|---------------|
-|UHF Radio|
-|S-Band Radio|
-|Magnatorquers|
-|Camera|
-|Flight Computer (SAMD21?)|
 
 
 
