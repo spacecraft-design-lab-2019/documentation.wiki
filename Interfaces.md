@@ -19,19 +19,28 @@ This wiki page is for documenting and listing interfaces between different sub-t
   - GNC code (integrate into state machine)
   - Test their C++ software vs. our Python sim
   - Attitude determination/Kalman filter
+  - Command output format
+  - Interface for validation simulation
+  - Time format State format
 #### Flight Software to GNC
   - Wrap GNC code in Python
   - State machine framework
   - Feedback on deviation from ground-truth sim
+  - Sensor information input format
+  - Spacecraft parameter input format
+  - Simulation for validation
+  - State machine/mode information
+  - Time format
+  - State format
 
 ### Actuators/Solar Panels
-- What do we need from them?
+#### Actuators/Solar Panels to Flight Software
   - Actuator properties
   - Conditions for antenna deployment (time, what needs to be actuated and how)
   - How do we read the solar panel?  What sensors are we using, and how are they connected?
   - Comms models (How does the radio work?  How do we uplink?  How do we downlink?)
   - Power budget
-- What do we need to give them?
+#### Flight Software to Actuators/Solar Panels
   - Frequency (Hz) of the microcontroller loops, so they know what sort of frequencies to work with WRT comms
   - CircuitPython comms functions (and possibly full state machine/framework) for radio testing
 
@@ -108,13 +117,19 @@ This wiki page is for documenting and listing interfaces between different sub-t
    - How to deploy?
 
 ### Flight Software
-#### Receive:
-1. Power requirements
-2. Python function for radio testing
-#### Deliver:
-1. Interface to the actuator. 
-2. Power budget
-3. Communication models(i.e., uplink, downlink) 
+#### Actuators/Solar Panels to Flight Software
+  - Actuator properties
+  - Conditions for antenna deployment (time, what needs to be actuated and how)
+  - How do we read the solar panel?  What sensors are we using, and how are they connected?
+  - Comms models (How does the radio work?  How do we uplink?  How do we downlink?)
+  - Power budget
+  - Python function for radio testing
+#### Flight Software to Actuators/Solar Panels
+  - Frequency (Hz) of the microcontroller loops, so they know what sort of frequencies to work with WRT comms
+  - CircuitPython comms functions (and possibly full state machine/framework) for radio testing
+  - Interface to the actuator. 
+  - Power budget
+  - Communication models(i.e., uplink, downlink) 
 
 
 ### GNC
@@ -186,18 +201,17 @@ This wiki page is for documenting and listing interfaces between different sub-t
   - Wrap GNC code in Python
   - State machine framework
   - Feedback on deviation from ground-truth sim
+  - Sensor information input format
+  - Spacecraft parameter input format
+  - Simulation for validation
+  - State machine/mode information
+  - Time format
+  - State format
 #### GNC to Flight Software
   - GNC code (integrate into state machine)
   - Test their C++ software vs. our Python sim
   - Attitude determination/Kalman filter
-  -Command output format
-  -Interface for validation simulation
-  -Time format State format
-#### Receive
-1. Sensor information input format
-2. Spacecraft parameter input format
-3. Simulation for validation
-4. State machine/mode information
-5. Time format
-6. State format
-#### Deliver
+  - Command output format
+  - Interface for validation simulation
+  - Time format State format
+
