@@ -186,6 +186,10 @@ This wiki page is for documenting and listing interfaces between different sub-t
 2. Spacecraft parameter input format
 3. Simulation for validation
 4. State machine/mode information
+5. Time format
+6. State format
 #### Deliver
 1. Command output format
 2. Interface for validation simulation
+3. Time format
+4. State format
