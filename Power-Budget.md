@@ -4,7 +4,7 @@ Exists for following:
 * determine battery sizes 
 
 Spreadsheet here:
-(Power Budget)[https://docs.google.com/spreadsheets/d/11814s-gjNQc-008HdGfdg-j6MaVzPbWbjmLEI9LrRTc/edit?usp=sharing]
+[Power Budget](https://docs.google.com/spreadsheets/d/11814s-gjNQc-008HdGfdg-j6MaVzPbWbjmLEI9LrRTc/edit?usp=sharing)
 
 
 
