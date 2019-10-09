@@ -6,20 +6,20 @@ This wiki page is for documenting and listing interfaces between different sub-t
 ## Team 1: Flight Software
 
 ### Mechanical/Mechanisms
-- What do we need from them?
+#### Mechanical/Mechanisms to Flight Software 
   - How deployment mechanisms interface with software
   - Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
   - Battery properties, like capacity, maximum power output, maximum charge rate, etc.
   - How to read battery (if applicable)
-- What do we need to give them?
+#### Flight Software to Mechanical/Mechanisms
   - TBD
 
 ### GNC
-- What do we need from them?
+#### GNC to Flight Software
   - GNC code (integrate into state machine)
   - Test their C++ software vs. our Python sim
   - Attitude determination/Kalman filter
-- What do we need to give them?
+#### Flight Software to GNC
   - Wrap GNC code in Python
   - State machine framework
   - Feedback on deviation from ground-truth sim
@@ -49,12 +49,13 @@ This wiki page is for documenting and listing interfaces between different sub-t
 
 ## Team 2: Mechanical/Mechanisms
 ### Flight Software
-#### Receive:
-#### Deliver: 
-1. How deployment mechanisms interface with software
-2. Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
-3. Battery properties, like capacity, maximum power output, maximum charge rate, etc.
-4. How to read battery (if applicable)
+#### Flight Software to Mechanical/Mechanisms 
+  - TBD
+#### Mechanical/Mechanisms to Flight Software
+  - How deployment mechanisms interface with software
+  - Spacecraft mass properties (e.g., mass, moments of inertia, products of inertia, dimensions, etc.) 
+  - Battery properties, like capacity, maximum power output, maximum charge rate, etc.
+  - How to read battery (if applicable)
 
 ### GNC
 #### Receive:
@@ -181,6 +182,17 @@ This wiki page is for documenting and listing interfaces between different sub-t
 1. Orbit and orientation design and planning
 2. Power requirements
 ### Flight Software
+#### Flight Software to GNC
+  - Wrap GNC code in Python
+  - State machine framework
+  - Feedback on deviation from ground-truth sim
+#### GNC to Flight Software
+  - GNC code (integrate into state machine)
+  - Test their C++ software vs. our Python sim
+  - Attitude determination/Kalman filter
+  -Command output format
+  -Interface for validation simulation
+  -Time format State format
 #### Receive
 1. Sensor information input format
 2. Spacecraft parameter input format
@@ -189,7 +201,3 @@ This wiki page is for documenting and listing interfaces between different sub-t
 5. Time format
 6. State format
 #### Deliver
-1. Command output format
-2. Interface for validation simulation
-3. Time format
-4. State format
