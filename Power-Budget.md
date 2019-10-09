@@ -1,4 +1,4 @@
-This power budget remains preliminary
+This power budget remains preliminary.  
 Exists for following:
 * establish if there is a need for deployable solar panels.
 * determine battery sizes 
