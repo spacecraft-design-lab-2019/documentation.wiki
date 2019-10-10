@@ -1,5 +1,5 @@
-*OpenMV Software Hack*
-**Some Notes**
+# OpenMV Software Hack
+## Some Notes
 - Camera runs QVGA (320x240) by default
 - Mission requires at least VGA (640x480) resolution
 - Camera compatible with VGA, but experiences FPS slowdown on the order of 5x
