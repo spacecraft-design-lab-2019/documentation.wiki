@@ -40,7 +40,8 @@ B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in
 * Primary purpose of "shielding" should be to apply 1 atm of pressure to the battery stack, to minimize effect of vacuum exposure
 * Secondary purpose of "shielding" should be thermal conduction away from battery cells to keep temp below 70C
   * Maybe use sheetmetal Aluminum for shielding box instead of Windform - far greater modulus will help support pressure loads (~9 GPa vs ~70 GPa)
-* Windform vs. Aluminum sheetmetal for battery box - sheetmetal better for heat transfer
+
+## Calculations/Data
 * Roark's Formulas for Stress & Strain, Table 11.4: Stress and Deflection in a flat rectangular plate of constant thickness
   * q = 14.7 psi = 101325 Pa
   * b ~ 40 mm
@@ -51,3 +52,13 @@ B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in
     * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00063 m
   
 ![Flat Rect Plate Pressure](https://raw.githubusercontent.com/spacecraft-design-lab-2019/documentation/master/Structure_Mechanisms/Flat%20Rect%20Plate%20Pressure.png)
+
+* Windform XT2.0 vs. Al6061
+
+| Material | Density [kg/m^3] | F<sub>tu</sub> [MPa] | Tensile Modulus [GPa] | Heat Conductivity [W\m-K] | Specific Heat Capacity [J/kg-K] | Cost, exc. processing [$ per kg] | Notes |
+| -------- | ---------------- | -------------------- | --------------------- | ------------------------- | ------------------------------------ | -------------------------------- | ----- |
+| Al6061-T6 | 2712.6 | 289.6 | 68.95 | 147, 20C (121, -200F; 173, 700F) | 837.4, 20C (628, -200F; 1047, 700F) | 1.74 | |
+| Windform XT 2.0 | 1097 | 83.84 | 8.928 | 0.4776, 0C (0.4338, -60C; 0.4551, 60C) | 1304, 0C (1018, -60C; 1742, 60C) | 121 | |
+
+  * https://markets.businessinsider.com/commodities/aluminum-price
+  * [MMPDS-13](https://app.knovel.com/web/toc.v/cid:kpMMPDSM92/viewerType:toc//root_slug:metallic-materials-properties/url_slug:metallic-materials-properties?b-q=mmpds&sort_on=default&b-subscription=true&b-group-by=true&b-sort-on=default&b-content-type=all_references&include_synonyms=no)
