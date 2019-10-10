@@ -1,5 +1,8 @@
 **Decision made to use OpenMV module**
-* OpenMV3 R2 with camera module OV7715-M7
+* OpenMV4 with camera module OV7715-M7
+
+All camera info including eagle CAD files and datasheets are here:
+https://openmv.io/collections/cams/products/openmv-cam-h7
 
 GitHub here:
 https://github.com/openmv
@@ -11,8 +14,8 @@ https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 * Need to rearrange pcb, aiming for smaller (35mm x 35mm) footprint
 * Has STM32 Cortex-M7 (216MHz) MCU on chip, will need to be interfaced with main MCU
 
-**Alternative Option:**
-* OpenMV4 is available. 
+**OpenMV4 vs MV3:**
+* OpenMV4 is more readily available. 
 * Primary difference is MV4 uses STM32H7 MCU vs SM32F7 for MV3
 * H7 is a higher performance chip (400MHz)
 * Power consumption for H7 appears to be higher according to datasheet
