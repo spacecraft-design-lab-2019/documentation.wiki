@@ -1,9 +1,12 @@
 # OpenMV Software Hack
+
 ## Some Notes
 - Camera runs QVGA (320x240) by default
 - Mission requires at least VGA (640x480) resolution
 - Camera compatible with VGA, but experiences FPS slowdown on the order of 5x
 - Probably not a problem for a once-per-orbit picture, but don't use it as a webcam
+
+## Camera Survey Discussion
 
 **Decision made to use OpenMV module**
 * OpenMV4 with camera module OV7715-M7
