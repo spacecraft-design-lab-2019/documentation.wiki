@@ -36,7 +36,7 @@ Each team has core spacecraft capabilities they are responsible for:
 
 ### Other Links:
 * [Fusion 360 Team (CAD Models)](https://myhub.autodesk360.com/ue28a06d7/g/projects/20191002221892731/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uY3ZjR2dhVHZUNGlyQmZta0tGMmpNdw)
-* [lab64 3D Printers] (https://lab64.stanford.edu/3d-printers)
+* [lab64 3D Printers](https://lab64.stanford.edu/3d-printers)
 
 </details>
 
