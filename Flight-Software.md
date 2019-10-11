@@ -274,3 +274,55 @@ Links for editing (must be logged into Stanford Google Drive account and willing
 - What's next?
   - Once we have the sim done, we want to model the sensors (i.e., inputs vs. outputs) and model the noise.
   - Figure out how to use the camera
+
+## 10 October 2019
+
+- Converting MATLAB -> Python
+  - Try to be done by Wednesday, 10/16/2019
+  - “Stupid sanity checks” — make sure the MATLAB and Python functions match up
+  - Atmospheric Model Options:
+    - Look into MATLAB-calling-Python bridges
+    - JB2008 is industry standard; Zac says use this one, but send him a link so we can work on making a Python wrapper for Fortran
+    - He doesn’t care which model we use, as long as it’s representative
+    - **MSINC has a Python library, so we should probably use that one**
+  - “Unit tests”
+    - Call MATLAB, call Python, subtract, and make sure the answer is zero
+    - It automates the sanity checks and flags any failures
+    - Look into doing it in STK once for a final comparison
+  - Perturbations in order of priority, according to Zac:
+    - J2
+    - Atmospheric Drag
+    - Gravity gradient
+    - Drag torque
+    - Solar pressure (optional)
+- Interface between GNC and FSW teams
+  - Feed the GNC team fake sensor data to see if their simplified code holds up to our stress tests
+  - They’ll be working to validate their code independently
+  - Current sensors: magnetometer, gyro, sun sensor data
+- Noise models
+  - Magnetometer & gyro have more complicated, non-white noise models
+  - Gyro has a bias; use “Brownian” approach
+  - Magnetometer also has a bias (not discussed further during meeting)
+  - There are “kinks” in the coordinate axes.  To compensate for this, multiply by a positive semi-definite matrix to scale all of the magnetometer measurements appropriately
+    - Generate three random number close to 1 (Gaussian distribution; variance between 0.01 and 1)
+    - Sample random 3D vector “that’s like a few degrees”
+    - Turn that into a rotation matrix
+    - The stretch is represented by I + diagm([q1; q2; q3])
+    - Right-multiply the above sum by the rotation matrix (expm(q_hat))
+    - Sample the axis angles and exponentiate them to construct the rotation matrix
+- “Axis angle” is a 3D vector whose direction is the axis of rotation and whose magnitude is the magnitude of rotation
+  - This task is larger than we may have expected; at least a couple of weeks (probably 3 or 4, honestly)
+- Virtual machine
+  - Ubuntu
+  - Stop using windows
+- Camera
+  - Get it to communicate with an SAMD51 MCU
+  - Set a new task in KanBan
+- Task summary:
+  - FSW:
+    - Take credit for current camera task
+    - Add to-do for communication with MCU
+    - Get started on FSW code
+  - Sim
+    - Choose and implement an atmospheric model
+    - Begin/continue modeling perturbations in order of priority
