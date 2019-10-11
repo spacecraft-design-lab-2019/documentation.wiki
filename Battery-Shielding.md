@@ -10,16 +10,16 @@
 | [Other] | | 3 | | |
 
 ## References
-D. Lisbona & T. Snee, _A review of hazards associated with primary lithium and lithium-ion batteries_, Process Safety and Environmental Protection, Volume 89, Issue 6, 2011, Pages 434-442, ISSN 0957-5820, https://doi.org/10.1016/j.psep.2011.06.022
+#### D. Lisbona & T. Snee, _A review of hazards associated with primary lithium and lithium-ion batteries_, Process Safety and Environmental Protection, Volume 89, Issue 6, 2011, Pages 434-442, ISSN 0957-5820, https://doi.org/10.1016/j.psep.2011.06.022
 * "Solid-Electrolyte Interface becomes unstable above 70-100C and decomposes exothermically" (Section 3, bullet 2)
 * H<sub>2</sub> gas is produced at the negative terminal due to thermal effects, and can also be produced by reaction of Lithium with water if exposed (section 3.2)
 * Overcharge/overvoltage is a key contributor to safety issues & degradation
 
-J. Jeevarajan, _Tolerance of Li-ion Pouch Cells to Varied Space Environment Pressures_, Lithium Power and Battery Safety 2012, JSC-CN-27596, https://ntrs.nasa.gov/search.jsp?R=20130000451
+#### J. Jeevarajan, _Tolerance of Li-ion Pouch Cells to Varied Space Environment Pressures_, Lithium Power and Battery Safety 2012, JSC-CN-27596, https://ntrs.nasa.gov/search.jsp?R=20130000451
 * Unrestrained batteries will lose capacity drastically in vacuum
 * NASA JSC has tested many batteries and confirmed capacity reduction, swelling, and changes in off-nominal safety characteristics due to vacuum exposure
 
-B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in Space Applications_, NASA/TM-2009-215751, https://ntrs.nasa.gov/search.jsp?R=20090023862
+#### B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in Space Applications_, NASA/TM-2009-215751, https://ntrs.nasa.gov/search.jsp?R=20090023862
 * Capacity is adversely affected by:
   * high storage temperatures
   * high state-of-charge during storage
@@ -35,6 +35,12 @@ B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in
 * Very long discharge periods (i.e. low currents) can cause chemical deterioration that would reduce the capacity
 * Higher charge currents cause less capacity to be restored, as well as increased heating
 * For most Li-ion batteries the optimum temperature is between 20 and 40°C
+
+#### Henninger, J. H., _Solar absorptance and thermal emittance of some common spacecraft thermal-control coatings_, NASA-RP-1121, https://ntrs.nasa.gov/search.jsp?R=19840015630
+* Page 10 lists emittance & absorptance of anodized aluminum
+  * ε~0.8-0.88
+  * α strongly on thickness and color
+* Plain Al is a poor emitter and absorber
 
 ## Notes
 * Primary purpose of "shielding" should be to apply 1 atm of pressure to the battery stack, to minimize effect of vacuum exposure
