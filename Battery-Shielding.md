@@ -18,6 +18,7 @@
 #### J. Jeevarajan, _Tolerance of Li-ion Pouch Cells to Varied Space Environment Pressures_, Lithium Power and Battery Safety 2012, JSC-CN-27596, https://ntrs.nasa.gov/search.jsp?R=20130000451
 * Unrestrained batteries will lose capacity drastically in vacuum
 * NASA JSC has tested many batteries and confirmed capacity reduction, swelling, and changes in off-nominal safety characteristics due to vacuum exposure
+* Battery cell material typically aluminum foil with Nylon 6 outer layer
 
 #### B. McKissock, P. Loyselle, & E. Vogel, _Guidelines on Lithium-ion Battery Use in Space Applications_, NASA/TM-2009-215751, https://ntrs.nasa.gov/search.jsp?R=20090023862
 * Capacity is adversely affected by:
@@ -67,10 +68,11 @@
 
 * Windform XT2.0 vs. Al6061
 
-| Material | Density [kg/m^3] | F<sub>tu</sub> [MPa] | Tensile Modulus [GPa] | Heat Conductivity [W\m-K] | Specific Heat Capacity [J/kg-K] | Cost, exc. processing [$ per kg] | Notes |
+| Material | Density [kg/m^3] | F<sub>tu</sub> [MPa] | Tensile Modulus [GPa] | Thermal Conductivity [W\m-K] | Specific Heat Capacity [J/kg-K] | Cost, exc. processing [$ per kg] | Notes |
 | -------- | ---------------- | -------------------- | --------------------- | ------------------------- | ------------------------------------ | -------------------------------- | ----- |
 | Al6061-T6 | 2712.6 | 289.6 | 68.95 | 147, 20C (121, -200F; 173, 700F) | 837.4, 20C (628, -200F; 1047, 700F) | 1.74 | |
 | Windform XT 2.0 | 1097 | 83.84 | 8.928 | 0.4776, 0C (0.4338, -60C; 0.4551, 60C) | 1304, 0C (1018, -60C; 1742, 60C) | 121 | |
+| FR4 (G10/PCB) | 1850 | ~350 | ~20 | 0.29 (thru), 0.81 (in-plane) | ? | <$5 |  |
 
   * https://markets.businessinsider.com/commodities/aluminum-price
   * [MMPDS-13](https://app.knovel.com/web/toc.v/cid:kpMMPDSM92/viewerType:toc//root_slug:metallic-materials-properties/url_slug:metallic-materials-properties?b-q=mmpds&sort_on=default&b-subscription=true&b-group-by=true&b-sort-on=default&b-content-type=all_references&include_synonyms=no)
