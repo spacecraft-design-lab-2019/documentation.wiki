@@ -1,15 +1,26 @@
 ## Calculations
-ε(T)σT<sup>4</sup> = E(T)
+### Radiative Dissipation Capability
+ε(T<sub>body</sub>)σT<sub>body</sub><sup>4</sup> - σT<sub>BG</sub><sup>4</sup> = E(T<sub>body</sub>)
 
 Desired battery temp: ~ 0-40 C
 
 Worst-case heat dissipation at lower end -> 273K
 
+Cosmic Microwave background temperature: 2.73 K
+
+Earth black-body temperature: ~288 K
+
 Max. radiator area without deployables: 0.0025 m<sup>2</sup>
 
+Facing space:
 * Anodized Aluminum: ε ~ 0.8 -> E = 252 W/m<sup>2</sup> -> 0.63 W
 * Sandblasted Aluminum: ε ~ 0.3 -> E = 94.5 W/m<sup>2</sup> -> 0.24 W
 * As-received Aluminum: ε ~ 0.05 -> E = 15.8 W/m<sup>2</sup> -> 0.04 W
+
+Facing Earth:
+* Anodized Aluminum: ε ~ 0.8, α ~ 0.5 -> E = 57 W/m<sup>2</sup> -> 0.1425 W
+* Sandblasted Aluminum: ε ~ 0.3, α ~ 0.5 -> E = -100 W/m<sup>2</sup> -> -0.25 W
+* As-received Aluminum: ε ~ 0.05, α ~ 0.3 -> E = -101 W/m<sup>2</sup> -> -0.25 W
 
 ## References
 
