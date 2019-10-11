@@ -5,6 +5,9 @@
 | [SparkFun PRT-12711](https://www.digikey.com/products/en?keywords=PRT-12711) | $15.95 | 1 | DigiKey | Y | Li-Poly battery charger board with in + output ports, 100mA or 500mA |
 | [SparkFun PRT-13777](https://www.digikey.com/products/en?keywords=PRT-13777) | $19.95 | 1 | DigiKey | Y | Li-Poly battery manager board with sensing for battery voltage & current (helpful for discharge cycle) |
 | [SkyRC iMAX B6AC V2](https://www.pololu.com/product/2588) | $59.95 | 1 | Pololu | Y | Battery balance charger/discharger, adjustable in & out current & voltage [mfg. link](https://www.skyrc.com/iMAX_B6AC_V2_Charger) \| [Amazon link](https://www.amazon.com/SKYRC-LiIon-Battery-Charger-Discharger/dp/B01MZ1ZZ7Z) |
+| [95947A004](https://www.mcmaster.com/95947a004) | $0.59 | 8 | McMaster-Carr | Y | Aluminum Female Threaded Standoff, M3, 8mm lg |
+| [91290A110](https://www.mcmaster.com/91290a110) | $8.92/100 | ? | McMaster-Carr | Y | Black-Oxide Alloy Steel Socket Head Screw, M3, 5mm lg |
+| [89015K171](https://www.mcmaster.com/89015k171) | $5.46 | 1? | McMaster-Carr | Y | 6061 Aluminum Sheet, .05" x 2" x 24" per AMS 4027 |
 
 * batteries
 * battery charger/discharger
