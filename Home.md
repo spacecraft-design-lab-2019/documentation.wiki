@@ -30,6 +30,7 @@ Each team has core spacecraft capabilities they are responsible for:
 * [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
 * [Bell Jar Consideration](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Bell-Jar-Consideration)
 * [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
+* [Battery Testing](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Testing)
 
 ### Repositories:
 * [Mechanical CAD Models](https://github.com/spacecraft-design-lab-2019/mechanical_CAD)
