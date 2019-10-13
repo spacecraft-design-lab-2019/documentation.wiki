@@ -1,3 +1,5 @@
+Chosen Solar Cell: [30.7mW, 23mm x 8mm IXYS Solar Cell](https://www.digikey.com/product-detail/en/ixys/KXOB25-14X1F-TR/KXOB25-14X1FTR-ND/9990479)
+
 | Link | Cell Dimensions | Voc | Efficiency | Encapsulated? | Reflow-able? |
 |------|-----------------|-----|------------|---------------|--------------|
 |https://store.sundancesolar.com/3-0v-70ma-solar-cell/|50x50x3mm|3.5V|16.0%|Yes|Unknown|
