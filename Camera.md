@@ -5,6 +5,7 @@
 - Mission requires at least VGA (640x480) resolution
 - Camera compatible with VGA, but experiences FPS slowdown on the order of 5x
 - Probably not a problem for a once-per-orbit picture, but don't use it as a webcam
+- MV3 has camera chip mounted directly to PCB, MV4/H7 uses a connector to an auxiliary chip. This wastes a lot of space so the new layout should incorporate the V3 direct mount design
 
 ## Camera Survey Discussion
 
