@@ -35,3 +35,5 @@ Facing Earth:
 
 #### Lee, J., Kim, Y., Jung, U., and Chung, W., _Thermal conductivity of anodized aluminum oxide layer: The effect of electrolyte and temperature_, Materials Chemistry and Physics, Vol. 141(2-3), 2013, pp. 680-685, https://doi.org/10.1016/j.matchemphys.2013.05.058
 ![Aluminum Oxide Layer Thermal Conductivity](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/aluminum_anodize_therm_conduct.jpg)
+
+#### https://www.digikey.com/en/articles/techzone/2010/dec/optimizing-pcb-thermal-performance-for-cree-xlamp-leds
