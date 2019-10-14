@@ -51,6 +51,7 @@
     * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00142 m
   * σ = F<sub>tu</sub> = 40000 psi = 310 MPa (Al6061-T6)
     * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00063 m
+    * t = 0.0086 m = 0.86 mm (FS<sub>u</sub> = 2)
   
 ![Flat Rect Plate Pressure](https://raw.githubusercontent.com/spacecraft-design-lab-2019/documentation/master/Structure_Mechanisms/Flat%20Rect%20Plate%20Pressure.png)
 
