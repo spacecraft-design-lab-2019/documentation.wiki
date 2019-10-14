@@ -29,7 +29,7 @@
 
 ## Test Plan:
 * Secure cells in "shielding"/clamp/restraint
-* Place battery pack in vacuum chamber
+* Place battery pack in [vacuum chamber](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Chamber)
 * Cycle at rated current capability & observe performance after __ cycles
   * use battery charger "out" port to connect to resistive load / discharge tester
 
