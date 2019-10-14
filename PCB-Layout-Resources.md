@@ -9,3 +9,4 @@ Much of the avionics design will leverage the PyCubed mainboard for full-size cu
 # Specific KiCad Instruction Videos
 If you're new to PCB design, or even if you just need to see how specific functions are performed in KiCad, Chris Gammell has a lot of great videos on his [Contextual Electronics youtube](https://github.com/pycubed/hardware). Specific playlists that will be helpful:
 1. "[Getting to Blinky 5.0](https://www.youtube.com/watch?v=LaUd8WfFooU&list=PLy2022BX6EspFAKBCgRuEuzapuz_4aJCn)" good, fast overview of all the steps it takes to go from a circuit sketched on paper to a finished working PCB in-hand. 
+2. "[KiCAD Quick-Start Tutorial](https://www.youtube.com/watch?v=zK3rDhJqMu0)" - short introductory video demonstrating a basic work-flow through schematic capture and PCB layout modules
