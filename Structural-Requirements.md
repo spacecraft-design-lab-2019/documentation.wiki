@@ -2,6 +2,7 @@ Requirements from [PocketQube Standard](https://github.com/spacecraft-design-lab
 
 Environments from [SpaceX Falcon 9 User's Guide](https://www.spacex.com/sites/spacex/files/falcon_users_guide_0619.pdf)
 
+Windform XT 2.0 [Datasheet](file:///C:/Users/ellis/Downloads/SCHEDA_WF_XT_2_0_ENG_L.pdf)
 
 ## General
 * PQ-Gen-01: No detatchment of any components throughout entire mission
