@@ -8,6 +8,7 @@
 | [95947A004](https://www.mcmaster.com/95947a004) | $0.59 | 8 | McMaster-Carr | Y | Aluminum Female Threaded Standoff, M3, 8mm lg |
 | [91290A110](https://www.mcmaster.com/91290a110) | $8.92/100 | ? | McMaster-Carr | Y | Black-Oxide Alloy Steel Socket Head Screw, M3, 5mm lg |
 | [89015K171](https://www.mcmaster.com/89015k171) | $5.46 | 1? | McMaster-Carr | Y | 6061 Aluminum Sheet, .05" x 2" x 24" per AMS 4027 |
+| [Diligent 240-080](https://www.digikey.com/product-detail/en/digilent-inc/240-080/1286-1099-ND/5418219) | $9.99 | 1? | DigiKey | Y | K-Type Thermocouple, bare wire end, 1m leads |
 
 * batteries
 * battery charger/discharger
