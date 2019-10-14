@@ -1,2 +1,8 @@
-| Link | Type | Mass | Dimensions | Voltage | Accuracy | Power | Interface | Price|
-|------|------|------|------------|---------|----------|-------|-----------|------|
+| Link | Mass | Dimensions | Voltage | Accuracy | Power | Interface | Price|
+|------|------|------------|---------|----------|-------|-----------|------|
+|https://www.adcolemai.com/wp-content/uploads/2019/02/AMA-MAI-Sun-Sensor.pdf|5.5g|80.80x19.05x2.03mm|3.3 or 5V|Unlisted||Unlisted|Analog Voltage range 3.3 or 5V|Unlisted
+https://www.cubesatshop.com/product/nano-ssoc-a60-analog-sun-sensor/|4g|27.4x14x5.9mm|3.3 or 5V|<.5 deg|<2mA|4 analog voltage outputs|$2450|
+https://www.cubesatshop.com/product/nss-cubesat-sun-sensor/|5g|33x11x6mm|5V|<.5 deg|<10mA|5 analog voltage outputs|$3300|
+https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-fss-(1).aspx|2.2g|22x11x5mm|3.3V|<.5 deg|4mA|I2C|Unlisted|
+http://bradford-space.com/products-aocs-cosine-sun-sensors.php|24g|30x30x14.5mm|Unlisted|3 deg|Unlisted|Analog voltage|Unlisted|
+https://www.cubesatshop.com/wp-content/uploads/2016/06/Sun-Sensor-Spec-20151002.pdf|Unlisted|5.08x1.905x0.20cm|Unlisted|Unlisted|Unlisted|250mV output|$5940 for 6|
