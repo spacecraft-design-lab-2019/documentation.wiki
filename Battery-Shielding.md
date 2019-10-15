@@ -48,7 +48,8 @@
   * b ~ 40 mm
   * β = 0.75 (arbitrary proportions due to uncertain design)
   * σ = F<sub>tu</sub> = 8760 psi = 60 MPa (Windform LX 3.0)
-    * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00142 m
+    * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.0018 m
+    * t = 0.0025 m = 2.5 mm (FS<sub>u</sub> = 2)
   * σ = F<sub>tu</sub> = 40000 psi = 310 MPa (Al6061-T6)
     * t = ![t](http://chart.apis.google.com/chart?cht=tx&chl=\sqrt{\frac{\beta%20q%20b^2}{\sigma}}) = 0.00063 m
     * t = 0.0086 m = 0.86 mm (FS<sub>u</sub> = 2)
