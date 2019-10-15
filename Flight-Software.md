@@ -67,7 +67,7 @@
 
 ## Current Diagram
 
-![State Machine Diagram, Current As of 6 October 2019](https://github.com/spacecraft-design-lab-2019/groundtruth-simulator/blob/master/References/State%20Machine%20Diagram%20(2019-10-07).jpg)
+![State Machine Diagram, Current As of 14 October 2019](https://github.com/spacecraft-design-lab-2019/groundtruth-simulator/blob/master/References/State%20Machine%20Diagram%20(2019-10-14).jpg)
 
 Links for editing (must be logged into Stanford Google Drive account and willing to use [draw.io](https://www.draw.io)):
 
