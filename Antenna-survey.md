@@ -1,0 +1,12 @@
+Assumption:
+
+The antenna will be a tape-measure dipole, secured by burn wire until deployment. Mechanical retention via killswitch is not acceptable. Dipole antennas are mildly directional but perform best in a direction perpendicular to the antenna. Placing the antennas on the camera side plate of the satellite seems the best case for ground-seeing access and minimizing shadows. 
+
+TODO: Dipole antenna desired size/orientation. 
+TODO: Patch antenna requirement?
+
+Simple, standard option:
+https://static1.squarespace.com/static/5b3bd5a9266c077a5bdfcafd/t/5b649b406d2a73ddb1ddff1f/1533320001896/TUNA-CAN-ANTENNA-DESIGN-FOR-CUBESAT-MISSIONS.pdf
+
+Super complicated, but mechanically elegant set up: https://www.nrl.navy.mil/news/sites/edit-www.nrl.navy.mil.news/files/archive/pressreleases/2014/AMS-Paper-A-Nichrome-Burn-Wire-Release-Mechanism-for-CubeSats-Final-Adam-Thurn.pdf
+
