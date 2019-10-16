@@ -1,14 +1,23 @@
 ## BOM (not all items listed, need to reduce)
 | Item | Price | Qty | Vendor | In Stock? | Description |
 | - | - | - | - | - | - |
-| [AdaFruit 3898](https://www.digikey.com/products/en?keywords=adafruit%203898) | $6.95 | 8-10 | DigiKey | Y | Li-Poly battery cell, 3.7V, 400mAh |
-| [SparkFun PRT-12711](https://www.digikey.com/products/en?keywords=PRT-12711) | $15.95 | 1 | DigiKey | Y | Li-Poly battery charger board with in + output ports, 100mA or 500mA |
-| [SparkFun PRT-13777](https://www.digikey.com/products/en?keywords=PRT-13777) | $19.95 | 1 | DigiKey | Y | Li-Poly battery manager board with sensing for battery voltage & current (helpful for discharge cycle) |
-| [SkyRC iMAX B6AC V2](https://www.pololu.com/product/2588) | $59.95 | 1 | Pololu | Y | Battery balance charger/discharger, adjustable in & out current & voltage [mfg. link](https://www.skyrc.com/iMAX_B6AC_V2_Charger) \| [Amazon link](https://www.amazon.com/SKYRC-LiIon-Battery-Charger-Discharger/dp/B01MZ1ZZ7Z) |
-| [95947A004](https://www.mcmaster.com/95947a004) | $0.59 | 8 | McMaster-Carr | Y | Aluminum Female Threaded Standoff, M3, 8mm lg |
-| [91290A110](https://www.mcmaster.com/91290a110) | $8.92/100 | ? | McMaster-Carr | Y | Black-Oxide Alloy Steel Socket Head Screw, M3, 5mm lg |
-| [89015K171](https://www.mcmaster.com/89015k171) | $5.46 | 1? | McMaster-Carr | Y | 6061 Aluminum Sheet, .05" x 2" x 24" per AMS 4027 |
+| [AdaFruit 3898](https://www.digikey.com/short/pnr22v) | $6.95 | 5 | DigiKey | Y | Li-Poly battery cell, 3.7V, 400mAh |
+| [AdaFruit 2570](https://www.digikey.com/short/pnr2wb) | $6.95 | 5 | DigiKey | Y | Li-Poly battery cell, 3.7V, 350mAh |
+| [AdaFruit 1570](https://www.digikey.com/short/pnr20m) | $5.95 | 5 | DigiKey | Y | Li-Poly battery cell, 3.7V, 105mAh |
+| [AdaFruit 1317](https://www.digikey.com/short/pnrwcn) | $5.95 | 5 | DigiKey | Y | Li-Poly battery cell, 3.7V, 150mAh |
 | [Diligent 240-080](https://www.digikey.com/product-detail/en/digilent-inc/240-080/1286-1099-ND/5418219) | $9.99 | 1? | DigiKey | Y | K-Type Thermocouple, bare wire end, 1m leads |
+| [89015K171](https://www.mcmaster.com/89015k171) | $5.46 | 1? | McMaster-Carr | Y | 6061 Aluminum Sheet, .05" x 2" x 24" per AMS 4027 |
+| [93295A090](https://www.mcmaster.com/93295A090) | $0.51 | 8 | McMaster-Carr | Y | Zinc-Plated Brass Unthreaded Spacers, M3, 4mm lg (for 1570/1317 batt test) |
+| [93295A094](https://www.mcmaster.com/93295A094) | $0.53 | 8 | McMaster-Carr | Y | Zinc-Plated Brass Unthreaded Spacers, M3, 6mm lg (for 2750 batt test) |
+| [93295A096](https://www.mcmaster.com/93295A096) | $0.57 | 8 | McMaster-Carr | Y | Zinc-Plated Brass Unthreaded Spacers, M3, 8mm lg (for 3898 batt test) |
+| [92095A183](https://www.mcmaster.com/92095a183) | $4.00/100pk | 1pk | McMaster-Carr | Y | Button Head Hex Drive Screw 18-8 Stainless Steel, M3x0.50, 12mm lg |
+| [91828A211](https://www.mcmaster.com/91828a211) | $5.55/100pk | 1pk | McMaster-Carr | Y | 18-8 Stainless Steel Hex Nut, M3x0.50 |
+
+~~| [SparkFun PRT-12711](https://www.digikey.com/products/en?keywords=PRT-12711) | $15.95 | 1 | DigiKey | Y | Li-Poly battery charger board with in + output ports, 100mA or 500mA |~~
+
+~~| [SparkFun PRT-13777](https://www.digikey.com/products/en?keywords=PRT-13777) | $19.95 | 1 | DigiKey | Y | Li-Poly battery manager board with sensing for battery voltage & current (helpful for discharge cycle) |~~
+
+~~| [SkyRC iMAX B6AC V2](https://www.pololu.com/product/2588) | $59.95 | 1 | Pololu | Y | Battery balance charger/discharger, adjustable in & out current & voltage [mfg. link](https://www.skyrc.com/iMAX_B6AC_V2_Charger) \| [Amazon link](https://www.amazon.com/SKYRC-LiIon-Battery-Charger-Discharger/dp/B01MZ1ZZ7Z) |~~
 
 * batteries
 * battery charger/discharger
