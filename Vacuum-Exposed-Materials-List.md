@@ -1,7 +1,23 @@
 See the [NASA GSFC materials database](https://outgassing.nasa.gov/) for outgassing data.
 [Source Document for Offgassing Database](https://ntrs.nasa.gov/search.jsp?R=19970027853&hterms=19970027853&qs=N%3D0%26Ntk%3DAll%26Ntx%3Dmode%2Bmatchallany%26Ntt%3D19970027853)
 
+Standard: 
+"PQ-Gen-04: The PocketQube shall meet the out-gassing requirement in order to prevent contamination of any other
+spacecraft during integration, testing and launch:
+- TML ≤1.0%
+- CVCM ≤0.1%
+Rationale: This is a general requirement for space systems outgassing criteria as per ECSS-Q-70-02C [4]. "
+From PocketQube standard.
+
 |  Material  | Component/Location Description | Outgassing Data |
 |------------|--------------------------------|-----------------|
 |Loctite 222 | Threadlocker for all screws    | GSFC7742        |
 |Windform XT 2.0 | Chassis Material | [Windform Additional Test Results](http://www.windform.com/windform-additional-test-results.html) |
+
+|Material|Description|%TML | %CVCM  | Cure time| Cure at Temp|ATMOS|   % WVR|  DATA REF|  APPLICATION |MFR Code|
+|--------|-----------|-----|--------|----------|-------------|-----|--------|----------|--------------|--------|
+|LOCTITE 222| MILD STRENGTH ADH PURPLE|17.71 | 7.65| 24H ||   25 PSI | 0.43 |GSFC7742 |THREAD SEAL     | LTC    |
+|LOCTITE 222 |MILD STRENGTH ADH PURPLE FROM BOLTS |     26.84| 13.78| 48H||    25 PSI | 0.00| GSFC9668| ADHESIVE |        LTC|
+
+ 
+
