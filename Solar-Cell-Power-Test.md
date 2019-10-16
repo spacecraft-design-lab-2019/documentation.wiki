@@ -1,4 +1,4 @@
-# Sun Lamp Survey
+## Sun Lamp Survey
 
 | Name | Link | Spectrum | Power | Notes |
 | ---- | ---- | -------- | ----- | ----- |
@@ -7,3 +7,15 @@
 | CANAGROW 1000W | [link](https://www.amazon.com/CANAGROW-Spectrum-Growing-Function-Sunlike/dp/B07TYCF6DZ/ref=sr_1_17?keywords=full-spectrum+grow+light+uv%2Fir&qid=1570991665&sr=8-17) | 350-800 nm | 1000 W | increased proportion of UV/IR & red light|
 | 600W Advanced Full Spectrum LED Grow Light | [link](https://www.amazon.com/Advanced-LED-Generation-Greenhouse-Hydroponic/dp/B07QXJ8XQ7/ref=sr_1_31?keywords=full-spectrum+grow+light+uv%2Fir&qid=1570991665&sr=8-31) | 380-780 nm | 600 W | |
 | KOWEKAST LED Grow Light | [link](https://www.amazon.com/dp/B07MB4GND7/ref=sspa_dk_detail_2?psc=1&pd_rd_i=B07MB4GND7&pd_rd_w=kneoi&pf_rd_p=45a72588-80f7-4414-9851-786f6c16d42b&pd_rd_wg=jyTbi&pf_rd_r=09TT65EFS6Y9RC46Z3NJ&pd_rd_r=c934ccc1-8fa2-4829-a7e5-1e80412c1e44&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUE5MExUWUhCNVRXVzYmZW5jcnlwdGVkSWQ9QTAxODY3NTNZWkxDOUhPNk8wT08mZW5jcnlwdGVkQWRJZD1BMDAyNzk5Mks4Sk8zUE9UWTZHNyZ3aWRnZXROYW1lPXNwX2RldGFpbCZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU) | 380-800 nm | 1000 W | |
+
+Decision: Ankace Grow Light
+Rationale: Solar cells only use 380-750 nm light so IR/UV is unnecessary, most cost-effective option, closely mimics sunlight (no increased proportion of certain wavelengths to optimize plant growth)
+
+## Test procedure:
+* Place solar cell 2 feet beneath grow lamp
+* Connect solar cell to variable resistor, voltmeter, and ammeter as shown in Figure 1
+* Starting with zero resistance, gradually increase resistance, recording voltage and current at each data point until current is zero
+* Plot current vs. voltage & find maximum area under curve
+
+Figure 1:
+![](https://infinitypv.com/images/learn/test_cell.png)
