@@ -14,10 +14,24 @@ From PocketQube standard.
 |Loctite 222 | Threadlocker for all screws    | GSFC7742        |
 |Windform XT 2.0 | Chassis Material | [Windform Additional Test Results](http://www.windform.com/windform-additional-test-results.html) |
 
-|Material|Description|%TML | %CVCM  | Cure time| Cure at Temp|ATMOS|   % WVR|  DATA REF|  APPLICATION |MFR Code|
+|Material|Description|%TML | %CVCM  | Cure time| Cure at Temp|AT-MOS|   % WVR|  DATA REF|  APPLICATION |MFR Code|
 |--------|-----------|-----|--------|----------|-------------|-----|--------|----------|--------------|--------|
 |LOCTITE 222| MILD STRENGTH ADH PURPLE|17.71 | 7.65| 24H ||   25 PSI | 0.43 |GSFC7742 |THREAD SEAL     | LTC    |
 |LOCTITE 222 |MILD STRENGTH ADH PURPLE FROM BOLTS |     26.84| 13.78| 48H||    25 PSI | 0.00| GSFC9668| ADHESIVE |        LTC|
 
+Note: This is far in excess of the general standard, but it should be fine on the basis of small amounts not being exposed, as per ECSS-Q-ST-70-02C 
+http://esmat.esa.int/ecss-q-st-70-02c.pdf
+
+"5.5.3.2 Corrective actions for high outgassing materials
+a. In case the material outgassing is higher than the general requirements in
+5.5.3.1, corrective actions shall be taken.
+NOTE Corrective actions can be relaxed for the following
+conditions:
+• if very small mass is used;
+• if the location of the material is far away from
+the sensitive items;
+• if the high outgassing material is shielded;
+• if the outgassing species (e.g. water) are not
+seen as a critical containment."
  
 
