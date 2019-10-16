@@ -18,8 +18,10 @@ From PocketQube standard.
 |--------|-----------|-----|--------|----------|-------------|-----|--------|----------|--------------|--------|
 |LOCTITE 222| MILD STRENGTH ADH PURPLE|17.71 | 7.65| 24H ||   25 PSI | 0.43 |GSFC7742 |THREAD SEAL     | LTC    |
 |LOCTITE 222 |MILD STRENGTH ADH PURPLE FROM BOLTS |     26.84| 13.78| 48H||    25 PSI | 0.00| GSFC9668| ADHESIVE |        LTC|
+|WINDFORM SP  ||                                         0.50|  0.06||||                0.15| GSC33736 |STRUCTURAL PLASTIC| CRP 
+|WINDFORM XT 2.0||                                       0.53|  0.00 ||||               0.22 |GSC33739 |STRUCTURAL PLASTIC |CRP| 
 
-Note: This is far in excess of the general standard, but it should be fine on the basis of small amounts not being exposed, as per ECSS-Q-ST-70-02C 
+Note: Loctite is far in excess of the general standard, but it should be fine on the basis of small amounts not being exposed, as per ECSS-Q-ST-70-02C 
 http://esmat.esa.int/ecss-q-st-70-02c.pdf
 
 "5.5.3.2 Corrective actions for high outgassing materials
