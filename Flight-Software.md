@@ -326,3 +326,34 @@ Links for editing (must be logged into Stanford Google Drive account and willing
   - Sim
     - Choose and implement an atmospheric model
     - Begin/continue modeling perturbations in order of priority
+
+## 17 October 2019
+
+- Individual updates (what you worked on this week; what you should work on for next week):
+  - Hridu/Kevin:
+    - Aerodynamic drag implemented
+    - J2 implemented
+    - Zac: Don't need to calculate principal axes
+    - Sim should be done by Monday
+    - Fortran/MSISE atmosphere model works best on Ubuntu/Mac (not Windows)
+    - Make sure MSISE is in the proper frame (geocentric vs. geodetic)
+    - Zac: Verification?  Use SGP4 for sanity checks.  Doesn't have to be super accurate
+    - STK class in November, we should go through
+  - Walker:
+    - Adafruit state machine tutorial
+    - Began CircuitPython state machine architecture
+    - Will continue working the state machine over the weekend
+  - Allan:
+    - Worked on camera, photos, SPI, communication, etc ...
+    - Send Amazon/OpenMV lens PO to Zac
+    - Once SD cards are in, take new BMP, PNG, and JPEG photos from 4th floor during bright lighting
+    - Conduct JPEG trade study to determine compression level that optimizes image size w/o sacrificing too much quality
+      - 1 MB too big
+      - 20 KB too small
+      - Find compromise
+- Python speed optimization
+  - "Getter/Setter" Methods:
+    - Don't make the state a member of the class
+    - self.x to hold onto the state vector
+    - Make functions to call the individual components of the state vector when they're needed
+  - Optional; speed isn't necessary for our tasks
