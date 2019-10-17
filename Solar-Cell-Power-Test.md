@@ -19,3 +19,7 @@ Rationale: Solar cells only use 380-750 nm light so IR/UV is unnecessary, most c
 
 Figure 1:
 ![](https://infinitypv.com/images/learn/test_cell.png)
+
+Alternative:  
+* Build automatic system using microcontroller (see [link](https://www.researchgate.net/publication/321938294_Design_of_an_I-V_Characteristic_Tracer_For_Photovoltaic_Systems))  
+* IV_Swinger_2_ss_cell: open-source PCB design & python code for automatic IV-curve tracing (see [link](https://github.com/csatt/IV_Swinger))
