@@ -357,3 +357,29 @@ Links for editing (must be logged into Stanford Google Drive account and willing
     - self.x to hold onto the state vector
     - Make functions to call the individual components of the state vector when they're needed
   - Optional; speed isn't necessary for our tasks
+### Joint meeting with GNC
+- High level diagram that says what each state is, what it does and the conditions for transitioning
+- What we need from GNC is: in any state that says "determine attitude" and "control attitude" we need to wrap their functions
+- Attitude determination process constant in the background 
+- What are the sensor measurements that will take us into each sections
+- How will interfaces between GNC and FSW look?
+    - GNC consumes the current state and propagates
+    - Interfaces should be vanilla C functions that take in scalars, e.g. 9 scalars for a 3x3 matrix
+    - Can't use numpy on satellite
+    - We want to do all "pass by reference" in C (pointer)
+    - We can write our own Python matrix class
+- Algorithms
+    - Sat comes out and needs sun sensors and magnetometers
+    - For triad, need 4 vectors (2 that are unit vectors in body frame, mag sun) (2 vectors that are modeled inertial directions)
+- FSW gives GNC sensor data and time, GNC returns quaternion (attitude estimate) 
+- State machine takes biases
+- Once Kalman filter is running, then we keep running the filter
+- Once detumbling is done, switch from Bdot to Andrew's control algorithms
+- We need to be able to get back and forth between detumbling and other states
+- Detumbling is effectively a reset
+- How will we store values in between state machine updates while traj opt is solving (parallel vs series)?
+- Use interrupts to do "half ass" parallel processing
+- Need to get a handle on maximum slew rates
+- In the pas cube sats have come out tumbling faster than the Nyquist sampling rate and been broken
+- We might want a "data dump" state while flying over ground station
+- Pointer/reference passing
