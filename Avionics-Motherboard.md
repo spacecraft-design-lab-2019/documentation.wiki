@@ -3,7 +3,7 @@ The main flight computer shall comprise the components documented in: [Issue #13
 # Mainboard Connectors
 
 <table>
-<tr><th>Primary Flat Flex Connector <br/> PN: XF2M-2415-1A </th><th>OpenMV Flat Flex Connector</th><th>Battery Connector</th></tr>
+<tr><th>Primary Flat Flex Connector <br/> PN: XF2M-2415-1A </th><th>OpenMV Flat Flex Connector</th><th>Battery Connector</th><th>Micro USB Connector</th></tr>
 <tr><td>
 
 | Pin # | Signal Name |
@@ -55,5 +55,15 @@ The main flight computer shall comprise the components documented in: [Issue #13
 | 1     | BATT_P      |
 | 2     | BATT_N      |
 | 3❓   | TEMPERATURE❓|
+
+
+</td><td valign="top">
+
+| Pin # | Signal Name |
+|-------|-------------|
+| 1     | VUSB        |
+| 2     | D+          |
+| 3     | D-          |
+| 4     | GND         |
 
 </td></tr> </table>
