@@ -1,11 +1,12 @@
-The main flight computer shall comprise the following components:
+The main flight computer shall comprise the components documented in: [Issue #13](https://github.com/spacecraft-design-lab-2019/documentation/issues/13)
 
-1. [SAMD51 Microcontroller](http://ww1.microchip.com/downloads/en/DeviceDoc/60001507E.pdf)
-2. [Semtech SX1278](http://ww1.microchip.com/downloads/en/DeviceDoc/60001507E.pdf)
+# Mainboard Connectors
 
-# Mainboard Connections
+<table>
+<tr><th>Primary Flat Flex Connector </th><th>OpenMV Flat Flex Connector</th></tr>
+<tr><td>
 
-|    | Primary Flat Flex Connector |
+| Pin # | Signal Name |
 |----|-----------------------------|
 |  1 | 3V3                         |
 | 2  | GND                         |
@@ -31,3 +32,20 @@ The main flight computer shall comprise the following components:
 | 22 | KILL1_B                     |
 | 23 | KILL2_A                     |
 | 24 | KILL2_B                     |
+
+</td><td valign="top">
+
+| Pin # | Signal Name |
+|-------|-------------|
+| 1     | MISO        |
+| 2     | MOSI        |
+| 3     | SCK         |
+| 4     | CS_CAM      |
+| 5     | GND         |
+| 6     |  BATT_P     |
+| 7     | BATT_N      |
+| 8     | EN_CAM      |
+| 9     |             |
+| 10    |             |
+
+</td></tr> </table>
