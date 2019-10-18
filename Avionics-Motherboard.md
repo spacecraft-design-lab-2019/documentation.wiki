@@ -3,7 +3,7 @@ The main flight computer shall comprise the components documented in: [Issue #13
 # Mainboard Connectors
 
 <table>
-<tr><th>Primary Flat Flex Connector </th><th>OpenMV Flat Flex Connector</th></tr>
+<tr><th>Primary Flat Flex Connector </th><th>OpenMV Flat Flex Connector</th><th>Battery Connector</th></tr>
 <tr><td>
 
 | Pin # | Signal Name |
@@ -47,5 +47,12 @@ The main flight computer shall comprise the components documented in: [Issue #13
 | 8     | EN_CAM      |
 | 9     |             |
 | 10    |             |
+
+</td><td valign="top">
+
+| Pin # | Signal Name |
+|-------|-------------|
+| 1     | BATT_P      |
+| 2     | BATT_N      |
 
 </td></tr> </table>
