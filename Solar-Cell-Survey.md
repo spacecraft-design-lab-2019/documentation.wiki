@@ -2,6 +2,7 @@ Initially Chosen Solar Cell: [30.7mW, 2.07 Voc, 23mm x 8mm IXYS Solar Cell](http
 
 ## Refined Solar Cell Survey
 These cells are all made by IXYS, there may be others that we can use on Digikey
+
 | Part # | Cell Dimensions | V @ Pmpp | Max Power |
 |--------|-----------------|----------|-----------|
 |[KXOB25-14X1F-TR](https://www.digikey.com/product-detail/en/ixys/KXOB25-14X1F-TR/KXOB25-14X1FTR-ND/9990479)|23 x 8 x 1.8mm|560 mV|30.7 mW|
