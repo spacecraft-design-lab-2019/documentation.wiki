@@ -2,3 +2,32 @@ The main flight computer shall comprise the following components:
 
 1. [SAMD51 Microcontroller](http://ww1.microchip.com/downloads/en/DeviceDoc/60001507E.pdf)
 2. [Semtech SX1278](http://ww1.microchip.com/downloads/en/DeviceDoc/60001507E.pdf)
+
+# Mainboard Connections
+
+|    | Primary Flat Flex Connector |
+|----|-----------------------------|
+|  1 | 3V3                         |
+| 2  | GND                         |
+| 3  | BATT_P                      |
+| 4  | BATT_N                      |
+| 5  | BURN1                       |
+| 6  | BURN2                       |
+| 7  | SDA                         |
+| 8  | SCL                         |
+| 9  | COIL1_P                     |
+| 10 | COIL1_N                     |
+| 11 | COIL2_P                     |
+| 12 | COIL2_N                     |
+| 13 | COIL3_P                     |
+| 14 | COIL3_N                     |
+| 15 | COIL4_P                     |
+| 16 | COIL4_N                     |
+| 17 | COIL5_P                     |
+| 18 | COIL5_N                     |
+| 19 | COIL6_P                     |
+| 20 | COIL6_N                     |
+| 21 | KILL1_A                     |
+| 22 | KILL1_B                     |
+| 23 | KILL2_A                     |
+| 24 | KILL2_B                     |
