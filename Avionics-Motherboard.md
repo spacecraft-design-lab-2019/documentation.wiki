@@ -54,6 +54,6 @@ The main flight computer shall comprise the components documented in: [Issue #13
 |-------|-------------|
 | 1     | BATT_P      |
 | 2     | BATT_N      |
-| ❓3   | TEMPERATURE❓ |
+| 3❓   | TEMPERATURE❓|
 
 </td></tr> </table>
