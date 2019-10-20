@@ -14,8 +14,8 @@
 * Min. 2A current capability (update with total battery array capability)
 
 ## Green Location Options
-* [Lever of Wheel](https://media.digikey.com/pdf/Data%20Sheets/Omron%20PDFs/D2F_0318_DS.pdf)
-** Difficult finding lever or wheel switches that are small enough to fit in the 2mm space we have from the surface of the X-faces
-** Difficult finding lever or wheel switches that are small enough to fit in the 7mm space we have from the end of the backplate to the Z-face
+* [Lever or Wheel](https://media.digikey.com/pdf/Data%20Sheets/Omron%20PDFs/D2F_0318_DS.pdf)
+* Difficult finding lever or wheel switches that are small enough to fit in the 2mm space we have from the surface of the X-faces
+* Difficult finding lever or wheel switches that are small enough to fit in the 7mm space we have from the end of the backplate to the Z-face
 
 ## Blue Location Options
