@@ -79,3 +79,9 @@ Regulator:
 Radios:
 * [SX1280](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R000000HTI4/iC61OCzFMHKJg6nnANoLXiE4TSEwP4woESSy65A.mVg)
 * [RFM95W](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
+
+Connector:
+* [XF2M-2415-1A](https://www.mouser.com/datasheet/2/307/en-xf2m-1128327.pdf)
+
+Microcontroller:
+* [ATSAMD21G18A-MU](https://www.mouser.com/datasheet/2/268/60001507E-1660031.pdf)
