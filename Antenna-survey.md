@@ -2,8 +2,15 @@ Assumption:
 
 The antenna will be a tape-measure dipole, secured by burn wire until deployment. Mechanical retention via killswitch is not acceptable. Dipole antennas are mildly directional but perform best in a direction perpendicular to the antenna. Placing the antennas on the camera side plate of the satellite seems the best case for ground-seeing access and minimizing shadows. 
 
-TODO: Dipole antenna desired size/orientation. 
-TODO: Patch antenna requirement?
+Current plans:
+433mhz frequency: ~2x17mm antennas
+2.4ghz frequency: ~2x3mm antennas 
+
+TODO: Dipole antenna desired size/orientation.
+TODO: Antenna placement on top reason. 
+
+ 
+Patch antenna requirement? - Probably not
 
 Simple, standard option:
 https://static1.squarespace.com/static/5b3bd5a9266c077a5bdfcafd/t/5b649b406d2a73ddb1ddff1f/1533320001896/TUNA-CAN-ANTENNA-DESIGN-FOR-CUBESAT-MISSIONS.pdf
