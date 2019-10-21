@@ -67,3 +67,15 @@ The main flight computer shall comprise the components documented in: [Issue #13
 | 4     | GND         |
 
 </td></tr> </table>
+
+# Mainboard Components
+
+IMU:
+* [BMX 160](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX160-DS000.pdf)
+
+Regulator:
+* [TPS82740](http://www.ti.com/lit/ds/symlink/tps82740a.pdf)
+
+Radios:
+* [SX1280](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R000000HTI4/iC61OCzFMHKJg6nnANoLXiE4TSEwP4woESSy65A.mVg)
+* [RFM95W](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
