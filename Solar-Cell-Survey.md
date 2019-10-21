@@ -3,12 +3,12 @@ Initially Chosen Solar Cell: [30.7mW, 2.07 Voc, 23mm x 8mm IXYS Solar Cell](http
 ## Refined Solar Cell Survey
 These cells are all made by IXYS, there may be others that we can use on Digikey
 
-| Part # | Cell Dimensions | V @ Pmpp | Max Power |
-|--------|-----------------|----------|-----------|
-|[KXOB25-14X1F-TR](https://www.digikey.com/product-detail/en/ixys/KXOB25-14X1F-TR/KXOB25-14X1FTR-ND/9990479)|23 x 8 x 1.8mm|560 mV|30.7 mW|
-|[KXOB25-05X3F](https://www.digikey.com/product-detail/en/ixys/KXOB25-05X3F/KXOB25-05X3F-ND/9990459)|23 x 8 x 1.8mm|1.67 V|30.7 mW|
-|[SM111K04L](https://www.digikey.com/product-detail/en/ixys/SM111K04L/SM111K04L-ND/9990435)|43 x 14 x 2mm|2.23 V|98 mW|
-|[SM141K04LV](https://www.digikey.com/product-detail/en/ixys/SM141K04LV/SM141K04LV-ND/9990461)|45 x 15 x 2.1mm|2.23V|123 mW|
+| Part # | Cell Dimensions | V @ Pmpp | Max Power | DataSheet |
+|--------|-----------------|----------|-----------|-----------|
+|[KXOB25-14X1F-TR](https://www.digikey.com/product-detail/en/ixys/KXOB25-14X1F-TR/KXOB25-14X1FTR-ND/9990479)|23 x 8 x 1.8mm|560 mV|30.7 mW|[DataSheet](http://ixapps.ixys.com/DataSheet/KXOB25_14X1F.pdf)
+|[KXOB25-05X3F](https://www.digikey.com/product-detail/en/ixys/KXOB25-05X3F/KXOB25-05X3F-ND/9990459)|23 x 8 x 1.8mm|1.67 V|30.7 mW|[DataSheet](http://ixapps.ixys.com/DataSheet/KXOB25_05X3F.pdf)
+|[SM111K04L](https://www.digikey.com/product-detail/en/ixys/SM111K04L/SM111K04L-ND/9990435)|43 x 14 x 2mm|2.23 V|98 mW| |
+|[SM141K04LV](https://www.digikey.com/product-detail/en/ixys/SM141K04LV/SM141K04LV-ND/9990461)|45 x 15 x 2.1mm|2.23V|123 mW| |
 
 
 ## Initial Solar Cell Survey
