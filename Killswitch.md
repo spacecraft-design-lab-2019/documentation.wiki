@@ -15,12 +15,14 @@
 * [DigiKey Search](https://www.digikey.com/short/pd8tw2)
 
 ## Green Location Options
-* [Lever or Wheel](https://media.digikey.com/pdf/Data%20Sheets/Omron%20PDFs/D2F_0318_DS.pdf)
-  * Difficult finding lever or wheel switches that are small enough to fit in the 2mm space we have from the surface of the X-faces
-  * Difficult finding lever or wheel switches that are small enough to fit in the 7mm space we have from the end of the backplate to the Z-face
-
-* https://www.digikey.com/short/pd8t2c
-* https://www.digikey.com/short/pd8t2b
+* Difficult finding lever or wheel switches that are small enough to fit in the 2mm space we have from the surface of the X-faces
+* Difficult finding lever or wheel switches that are small enough to fit in the 7mm space we have from the end of the backplate to the Z-face
+* Would need sliding switches, but these could get caught
 
 ## Blue Location Options
 * https://www.digikey.com/short/pd8t2d
+|Style |Part No.|Dimensions (mm)|Capacity Rating|Voltage Rating|
+|---|---|---|---|---|
+|Switch|[ESE-18R63D](https://www.digikey.com/short/pd8t2c)|4.8 x 4.0 x 1.2|10mA|5V|
+|Switch|[JJDVDUJ314NCPMRTR](https://www.digikey.com/short/pd8t2b)|4.2 x 3.6 x 1.2|1mA|5V|
+|Push|[JJMH0UG200NCNMRTR](https://www.digikey.com/short/pd8t2d)|5.7 x 4 x 2|100mA|12V|
