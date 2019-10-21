@@ -73,12 +73,12 @@ The main flight computer shall comprise the components documented in: [Issue #13
 IMU:
 * [BMX 160](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX160-DS000.pdf)
 
-Regulator:
+Regulator (Used for USB power ONLY):
 * [TPS82740](http://www.ti.com/lit/ds/symlink/tps82740a.pdf)
 
 Radios:
 * [SX1280](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R000000HTI4/iC61OCzFMHKJg6nnANoLXiE4TSEwP4woESSy65A.mVg)
-* [RFM95W](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
+* [RFM98W](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)
 
 Connector:
 * [XF2M-2415-1A](https://www.mouser.com/datasheet/2/307/en-xf2m-1128327.pdf)
