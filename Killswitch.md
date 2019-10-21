@@ -20,8 +20,7 @@
 * Would need sliding switches, but these could get caught
 
 ## Blue Location Options
-* https://www.digikey.com/short/pd8t2d
-|Style |Part No.|Dimensions (mm)|Capacity Rating|Voltage Rating|
+|Style|Part No.|Dimensions (mm)|Capacity Rating|Voltage Rating|
 |---|---|---|---|---|
 |Switch|[ESE-18R63D](https://www.digikey.com/short/pd8t2c)|4.8 x 4.0 x 1.2|10mA|5V|
 |Switch|[JJDVDUJ314NCPMRTR](https://www.digikey.com/short/pd8t2b)|4.2 x 3.6 x 1.2|1mA|5V|
