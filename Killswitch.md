@@ -12,7 +12,7 @@
 * Suggestions: Lever or wheel type if on sides of rails, pin type if on forward or rearward ends?
 * Min. 4.2V voltage capability (battery max)
 * Min. 2A current capability (update with total battery array capability)
-* [DigiKey Search](https://www.digikey.com/short/pd8tw2)
+* [DigiKey Search](https://www.digikey.com/short/pd8rmf)
 
 ## Green Location Options
 * Difficult finding lever or wheel switches that are small enough to fit in the 2mm space we have from the surface of the X-faces
