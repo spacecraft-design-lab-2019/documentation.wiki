@@ -6,14 +6,14 @@
 | [AdaFruit 1570](https://www.digikey.com/short/pnr20m) | $5.95 | 5 | DigiKey | Y | Li-Poly battery cell, 3.7V, 105mAh |
 | [AdaFruit 1317](https://www.digikey.com/short/pnrwcn) | $5.95 | 5 | DigiKey | Y | Li-Poly battery cell, 3.7V, 150mAh |
 | ~~[Diligent 240-080](https://www.digikey.com/product-detail/en/digilent-inc/240-080/1286-1099-ND/5418219)~~ | ~~$9.99~~ | ~~1?~~ | ~~DigiKey~~ | ~~Y~~ | ~~K-Type Thermocouple, bare wire end, 1m leads~~ |
-| [Ametherm PANR 103395-408](https://www.digikey.com/product-detail/en/ametherm/PANR-103395-408/570-1066-ND/1765765) | $2.68 | 1? | DigiKey | Y | NTC Thermistor, 10kOhm, 6" leads |
+| [Ametherm PANR 103395-408](https://www.digikey.com/product-detail/en/ametherm/PANR-103395-408/570-1066-ND/1765765) | $2.68 | 2 | DigiKey | Y | NTC Thermistor, 10kOhm, 6" leads |
 | [89015K171](https://www.mcmaster.com/89015k171) | $5.46 | 1 | McMaster-Carr | Y | 6061 Aluminum Sheet, .05" x 2" x 24" per AMS 4027 |
 | [93295A090](https://www.mcmaster.com/93295A090) | $0.51 | 8 | McMaster-Carr | Y | Zinc-Plated Brass Unthreaded Spacers, M3, 4mm lg (for 1570/1317 batt test) |
 | [93295A094](https://www.mcmaster.com/93295A094) | $0.53 | 8 | McMaster-Carr | Y | Zinc-Plated Brass Unthreaded Spacers, M3, 6mm lg (for 2750 batt test) |
 | [93295A096](https://www.mcmaster.com/93295A096) | $0.57 | 8 | McMaster-Carr | Y | Zinc-Plated Brass Unthreaded Spacers, M3, 8mm lg (for 3898 batt test) |
-| [92095A183](https://www.mcmaster.com/92095a183) | $4.00/100pk | 1pk | McMaster-Carr | Y | Button Head Hex Drive Screw 18-8 Stainless Steel, M3x0.50, 12mm lg |
-| [91828A211](https://www.mcmaster.com/91828a211) | $5.55/100pk | 1pk | McMaster-Carr | Y | 18-8 Stainless Steel Hex Nut, M3x0.50 |
-| [SparkFun PRT-10474](https://www.digikey.com/short/pn0d1h) | $1.50/pr | 6pr | DigiKey | Y | XT60 Connectors - Male/Female Pair |
+| [92095A183](https://www.mcmaster.com/92095a183) | $4.00/100pk | 1 | McMaster-Carr | Y | Button Head Hex Drive Screw 18-8 Stainless Steel, M3x0.50, 12mm lg |
+| [91828A211](https://www.mcmaster.com/91828a211) | $5.55/100pk | 1 | McMaster-Carr | Y | 18-8 Stainless Steel Hex Nut, M3x0.50 |
+| [SparkFun PRT-10474](https://www.digikey.com/short/pn0d1h) | $1.50 | 6 | DigiKey | Y | XT60 Connectors - Male/Female Pair |
 | [Qualtek 3021056-01M](https://www.digikey.com/short/pn00zq) | $2.57 | 2 | DigiKey | Y | USB 2.0 A cable, M-F, 1m |
 | [PHR-2](https://www.digikey.com/products/en?mpart=PHR-2&v=455) | $0.10 | 20 | DigiKey | Y | JST-PH 2mm battery connector |
 | TOTAL | $178.39 | | | |
