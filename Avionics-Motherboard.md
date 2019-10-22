@@ -3,7 +3,7 @@ The main flight computer shall comprise the components documented in: [Issue #13
 # Mainboard Connectors
 
 <table>
-<tr><th>Primary Flat Flex Connector <br/> PN: XF2M-2415-1A </th><th>OpenMV Flat Flex Connector</th><th>Micro USB Connector</th></tr>
+<tr><th>Primary Flat Flex Connector <br/> PN: XF2M-2415-1A </th><th>OpenMV Flat Flex Connector <br/> PN: XF2M-1015-1A </th><th>Micro USB Connector</th></tr>
 <tr><td>
 
 | Pin # | Signal Name |
