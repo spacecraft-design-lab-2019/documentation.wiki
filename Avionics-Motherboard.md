@@ -14,8 +14,8 @@ The main flight computer shall comprise the components documented in: [Issue #13
 | 4  | BATT_N                      |
 | 5  | BURN1                       |
 | 6  | BURN2                       |
-| 7  | SDA                         |
-| 8  | SCL                         |
+| 7  | SDA1                         |
+| 8  | SCL1                        |
 | 9  | COIL1_P                     |
 | 10 | COIL1_N                     |
 | 11 | COIL2_P                     |
@@ -29,8 +29,8 @@ The main flight computer shall comprise the components documented in: [Issue #13
 | 19 | COIL6_P                     |
 | 20 | COIL6_N                     |
 | 21 | BATT_NTC                    |
-| 22 |                             |
-| 23 |                             |
+| 22 | SDA2                        |
+| 23 | SCL2                        |
 | 24 |                             |
 
 </td><td valign="top">
@@ -42,7 +42,7 @@ The main flight computer shall comprise the components documented in: [Issue #13
 | 3     | SCK         |
 | 4     | CS_CAM      |
 | 5     | GND         |
-| 6     |  BATT_P     |
+| 6     | BATT_P      |
 | 7     | BATT_N      |
 | 8     | EN_CAM      |
 | 9     |             |
