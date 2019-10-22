@@ -25,4 +25,4 @@
 |Lever|[ESE-18R63D](https://www.digikey.com/short/pd8t2c)|4.8 x 4.0 x 1.2|10mA|5V|
 |Lever|[JJDVDUJ314NCPMRTR](https://www.digikey.com/short/pd8t2b)|4.2 x 3.6 x 1.2|1mA|5V|
 |Push|[JJMH0UG200NCNMRTR](https://www.digikey.com/short/pd8t2d)|5.7 x 4 x 2|100mA|12V|
-|[Roller](https://www.digikey.com/short/pd8ncq) | 12.8*5.8*13 (16.5) | 3A | 125V |
+|Roller|[OMRON D2F-l2](https://www.digikey.com/short/pd8ncq) | 12.8*5.8*13 (16.5) | 3A | 125V |
