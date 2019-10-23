@@ -26,3 +26,7 @@
 |Lever|[JJDVDUJ314NCPMRTR](https://www.digikey.com/short/pd8t2b)|4.2 x 3.6 x 1.2|1mA|5V|
 |Push|[JJMH0UG200NCNMRTR](https://www.digikey.com/short/pd8t2d)|5.7 x 4 x 2|100mA|12V|
 |Roller|[OMRON D2F-l2](https://www.digikey.com/short/pd8ncq) | 12.8*5.8*13 (16.5) | 3A | 125V |
+
+
+## Current Choice
+The plan is to use the roller option listed in the table above. These kill switches will lie on top of the bottom board below the battery compartment. The rollers will slide along the rails of the pod. This will prevent the kill switches from taking up surface area space from solar cells on the bottom board.
