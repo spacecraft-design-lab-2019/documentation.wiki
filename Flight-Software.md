@@ -357,7 +357,9 @@ Links for editing (must be logged into Stanford Google Drive account and willing
     - self.x to hold onto the state vector
     - Make functions to call the individual components of the state vector when they're needed
   - Optional; speed isn't necessary for our tasks
-### Joint meeting with GNC
+
+### 17 October 2019: Joint meeting with GNC
+
 - High level diagram that says what each state is, what it does and the conditions for transitioning
 - What we need from GNC is: in any state that says "determine attitude" and "control attitude" we need to wrap their functions
 - Attitude determination process constant in the background 
@@ -383,3 +385,57 @@ Links for editing (must be logged into Stanford Google Drive account and willing
 - In the pas cube sats have come out tumbling faster than the Nyquist sampling rate and been broken
 - We might want a "data dump" state while flying over ground station
 - Pointer/reference passing
+
+### 24 October 2019
+
+- We're at the point where we should probably set up separate branches
+- Look into "Travis" for running test suites after pushes
+- PyTest recommended by Andrew as alternative
+- New task: Set up test suite
+- Learn unit testing practices
+- **STK is November 13th (Wed of Week 8) during normal class period**
+- As a first cut, come up with a handful of sanity check (drag on vs. drag off)
+- Ten check against SGP4
+- Need to coordinate states with GNC team (do after today's meeting)
+- Consider using closed-form approximate equations to model position of Sun in ECI in sim
+  - pip (Python horizons) to ask for Sun's position in ECI and interpolate
+- Need to incorporate solar flux to spoof sun sensor readings
+  - We have 6 individual sun sensors
+  - Spoof numbers for each sensor individually
+  - Just dot products
+- Desirable to model "irradiance" from Earth and Earth glow on the night side
+  - Hard to figure out
+  - Most likely stochastic and noisy and not just a simple factor of the solar flux (though roughly 20%)
+- TODO: Implement IGRF
+  - Kanban task already made
+  - Special attention to coordinate frames
+    - Takes in lat-long-alt (position)
+    - Spits out north-east-down (rotation)
+    - Rotate into/change to ECI
+    - Rotate into/change to body frame
+- Modeling magnetometer noise:
+  - Not quite a random walk
+  - "Soft iron" errors
+    - Function of electricity and metal effects in the Qube
+  - Can't use magnetometer when torque coils are on
+- TODO: Get sensor models fleshed out
+  - Gyros basically done
+  - Look at datasheets by next week
+  - 6 sun sensors
+  - Timeline: TBD
+    - Desirable to get it done by next couple of weeks
+- State Machine:
+  - Abstraction layer: Choose between real hardware readings and spoofed sensor readings
+  - Add Kanban task: Define abstraction layer (see above)
+  - Problem with serial USB communication
+    - Use PySerial
+    - Only one program can grab a serial port at a time
+    - Can't use terminal and run sensor-spoofing code at the time
+    - Figure out a way to "serialize" the numbers
+      - Base64 would be desirable
+      - But it doesn't work, so you basically have to convert them to strings using sprintf()
+      - Look into ubin_ascii.Base64
+        - Has encode() and decode()
+    - Task for Walker and Allan: Get state machine talking to sim to grab sensor measurements
+      - Ensure communication in both directions
+      - Add Kanban task
