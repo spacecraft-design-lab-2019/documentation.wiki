@@ -35,6 +35,10 @@ https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 * H7: 620mA max current draw from VDD (140mA max drawn by I/O's)
 * F7: 420mA max current draw from VDD (120mA max drawn by I/O's)
 
+**Power Regulator**
+MV4 uses two regulators: PAM2305 (+/- 3%) for VCC and TPSZ31 for VDDA (camera connected to both VCC and VDDA)
+MV3 just uses one: BD33IA (+/- 1%) for VCC (Camera is only connected to VCC)
+
 
 
 
