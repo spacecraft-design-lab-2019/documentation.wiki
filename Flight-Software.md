@@ -406,7 +406,7 @@ Links for editing (must be logged into Stanford Google Drive account and willing
 - Desirable to model "irradiance" from Earth and Earth glow on the night side
   - Hard to figure out
   - Most likely stochastic and noisy and not just a simple factor of the solar flux (though roughly 20%)
-- TODO: Implement IGRF
+- TODO: Implement IGRF (already on Kanban)
   - Kanban task already made
   - Special attention to coordinate frames
     - Takes in lat-long-alt (position)
@@ -418,7 +418,7 @@ Links for editing (must be logged into Stanford Google Drive account and willing
   - "Soft iron" errors
     - Function of electricity and metal effects in the Qube
   - Can't use magnetometer when torque coils are on
-- TODO: Get sensor models fleshed out
+- TODO: Get sensor models fleshed out (already on Kanban)
   - Gyros basically done
   - Look at datasheets by next week
   - 6 sun sensors
@@ -426,7 +426,7 @@ Links for editing (must be logged into Stanford Google Drive account and willing
     - Desirable to get it done by next couple of weeks
 - State Machine:
   - Abstraction layer: Choose between real hardware readings and spoofed sensor readings
-  - Add Kanban task: Define abstraction layer (see above)
+  - Added Kanban task: Define abstraction layer (see above)
   - Problem with serial USB communication
     - Use PySerial
     - Only one program can grab a serial port at a time
@@ -436,6 +436,6 @@ Links for editing (must be logged into Stanford Google Drive account and willing
       - But it doesn't work, so you basically have to convert them to strings using sprintf()
       - Look into ubin_ascii.Base64
         - Has encode() and decode()
-    - Task for Walker and Allan: Get state machine talking to sim to grab sensor measurements
+    - TODO: Get state machine talking to sim to grab sensor measurements
       - Ensure communication in both directions
-      - Add Kanban task
+      - Added Kanban task
