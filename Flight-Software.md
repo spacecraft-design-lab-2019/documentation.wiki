@@ -394,8 +394,8 @@ Links for editing (must be logged into Stanford Google Drive account and willing
 - New task: Set up test suite
 - Learn unit testing practices
 - **STK is November 13th (Wed of Week 8) during normal class period**
-- As a first cut, come up with a handful of sanity check (drag on vs. drag off)
-- Ten check against SGP4
+- As a first cut, come up with a handful of sanity checks (like drag on vs. drag off)
+- Then check against SGP4
 - Need to coordinate states with GNC team (do after today's meeting)
 - Consider using closed-form approximate equations to model position of Sun in ECI in sim
   - pip (Python horizons) to ask for Sun's position in ECI and interpolate
