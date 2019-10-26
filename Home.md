@@ -9,6 +9,8 @@
 
 <details>
 <summary> Interactive Bill-of-Materials ⚙: </summary>
+
+Webpages that help you assemble your circuit boards
    * [Mainboard v00](https://spacecraft-design-lab-2019.github.io/documentation/mainboardv00)
    * [+/- X Panels v00](https://spacecraft-design-lab-2019.github.io/documentation/xpanelv00)
    * [-Y Panel v00](https://spacecraft-design-lab-2019.github.io/documentation/y-panelv00)
@@ -16,7 +18,7 @@
    * [OpenMV v00](https://spacecraft-design-lab-2019.github.io/documentation/camerav00)
 </details>
 
-Each team has core spacecraft capabilities they are responsible for:
+# Each team has core spacecraft capabilities they are responsible for:
 
 ## Team 1: Flight Software
 <details>
