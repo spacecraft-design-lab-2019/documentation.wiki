@@ -18,7 +18,7 @@ Webpages that help you assemble your circuit boards
    * [OpenMV v00](https://spacecraft-design-lab-2019.github.io/documentation/camerav00)
 </details>
 
-# Each team has core spacecraft capabilities they are responsible for:
+## Each team has core spacecraft capabilities they are responsible for:
 
 ## Team 1: Flight Software
 <details>
