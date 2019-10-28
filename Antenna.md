@@ -6,15 +6,15 @@ Current plans:
 433mhz frequency: ~2x17mm antennas
 2.4ghz frequency: ~~ ~2x3mm antennas ~~ Patch antenna on camera side of satellite. 
 
-TODO: Patch antenna size/position on board -> board design question
-TODO: Antenna tape selection
-TODO: Antenna folding method
-TODO: Test Antenna burn wire
-TODO: make mockup (using 3d printed prototype or scratch build)
-TODO: Start testing (in bell jar? Need to figure out gravity concerns)
+* TODO: Patch antenna size/position on board -> board design question
+* TODO: Antenna tape selection
+* TODO: Antenna folding method
+* TODO: Test Antenna burn wire
+* TODO: make mockup (using 3d printed prototype or scratch build)
+* TODO: Start testing (in bell jar? Need to figure out gravity concerns)
 
  
-Patch antenna requirement? - Probably not
+Patch antenna requirement - current plan for s-band. 
 
 Simple, standard option:
 https://static1.squarespace.com/static/5b3bd5a9266c077a5bdfcafd/t/5b649b406d2a73ddb1ddff1f/1533320001896/TUNA-CAN-ANTENNA-DESIGN-FOR-CUBESAT-MISSIONS.pdf
