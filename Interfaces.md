@@ -113,7 +113,6 @@ This wiki page is for documenting and listing interfaces between different sub-t
 #### Deliver:
 1. Solar cell area & position, need to decide:
    - Pointing requirements
-   - Whether to use deployable panels? 
 2. Expected solar performance including eclipse period (after interacted with GNC team)
 3. Antenna design, need to decide:
    - Size of the antenna
@@ -142,6 +141,7 @@ This wiki page is for documenting and listing interfaces between different sub-t
 2. Power requirements
 #### Deliver:
 1. Expected solar performance (i.e., pointing requirements & eclipse period)
+2. Force generated from magnetic torques.
 
 
 ### Flight Computer/Sensors
