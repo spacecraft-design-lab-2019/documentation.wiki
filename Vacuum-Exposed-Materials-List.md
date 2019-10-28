@@ -13,6 +13,7 @@ From PocketQube standard.
 |------------|--------------------------------|-----------------|
 |Loctite 222 | Threadlocker for all screws    | GSFC7742        |
 |Windform XT 2.0 | Chassis Material | [Windform Additional Test Results](http://www.windform.com/windform-additional-test-results.html) |
+|Brass | [Heat-set Inserts for screws](https://www.mcmaster.com/94459a110)    | - (zinc-alloy brass can be dangerous)|
 
 |Material|Description|%TML | %CVCM  | Cure time| Cure at Temp|AT-MOS|   % WVR|  DATA REF|  APPLICATION |MFR Code|
 |--------|-----------|-----|--------|----------|-------------|-----|--------|----------|--------------|--------|
