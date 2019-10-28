@@ -4,10 +4,14 @@ The antenna will be a tape-measure dipole, secured by burn wire until deployment
 
 Current plans:
 433mhz frequency: ~2x17mm antennas
-2.4ghz frequency: ~2x3mm antennas 
+2.4ghz frequency: ~~ ~2x3mm antennas ~~ Patch antenna on camera side of satellite. 
 
-TODO: Dipole antenna desired size/orientation.
-TODO: Antenna placement on top reason. 
+TODO: Patch antenna size/position on board -> board design question
+TODO: Antenna tape selection
+TODO: Antenna folding method
+TODO: Test Antenna burn wire
+TODO: make mockup (using 3d printed prototype or scratch build)
+TODO: Start testing (in bell jar? Need to figure out gravity concerns)
 
  
 Patch antenna requirement? - Probably not
