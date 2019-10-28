@@ -1,3 +1,71 @@
+## Test Plan:
+#### Wear-In
+* Cycle batteries at ambient pressure 10x, at rated charge & discharge currents
+* Monitor temperature throughout, abort if T > 40C
+* Check battery capacity after wear-in
+
+### Cycle Testing
+#### Vacuum Cycle
+* Secure cells in "shielding"/clamp/restraint
+* Cycle once in vacuum (discharge -> charge) at rated current
+* Monitor temperature throughout, abort if T > 40C
+* Recheck capacity, look for any bulging, visible damage, etc.
+#### Ambient Cycle
+* Cycle once at ambient pressure at rated current
+* Monitor temperature throughout, abort if T > 40C
+* Recheck capacity, look for any bulging, visible damage, etc.
+#### Vacuum Multi-Cycle
+* Cycle 10x in vacuum at rated current and recheck capacity
+* Monitor temperature throughout, abort if T > 40C
+* Recheck capacity, look for any bulging, visible damage, etc.
+#### Ambient Cycle
+* Cycle once at ambient pressure at rated current
+* Monitor temperature throughout, abort if T > 40C
+* Recheck capacity, look for any bulging, visible damage, etc.
+
+### Destructive Testing
+#### Vacuum Unrestrained Cycle
+* Wear-in at ambient pressure
+* Cycle once in vacuum without shielding/restraint
+  * Monitor temperature throughout, abort if T > 40C
+* Recheck capacity, look for any bulging, visible damage, etc.
+#### Overcharge
+* Wear-in at ambient pressure
+* Start with nominal charge current, nominal discharge current
+* Increase charge current by 0.1C each cycle until failure
+* Repeat in vacuum with/without restraint
+#### Fast Discharge
+* Wear-in at ambient pressure
+* Start with nominal charge current, nominal discharge current
+* Increase discharge current by 0.1C each cycle until failure
+* Repeat in vacuum with/without restraint
+
+### Retention Testing
+* Wear-in at ambient pressure
+* Charge nominally, allow to rest for 1 week
+  * Ambient
+  * Vacuum
+* Check retained capacity
+* Recharge nominally and check total capacity
+
+### Thermal Measurement Comparison
+* Use both thermocouple and thermistor for temp. measurement wherever possible
+* Cross-check output of each transducer
+* Compare thermistor/thermocouple placement in different locations on battery "sandwich" during wear-in testing
+
+## Test Result Analysis
+* Battery Temperature readings
+  * Use battery temp. readings and approximate values for emissivity/absorptivity of bell jar and battery to estimate battery thermal efficiency during charge/discharge
+  * Compare wear-in cycles to vacuum cycles, etc.
+* Estimated total life and capacity loss with use
+* Visible/obvious physical damage
+
+
+## References:
+* [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
+* [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
+* [Vacuum Chamber](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Chamber)
+
 ## BOM
 | Item | Price | Qty | Vendor | In Stock? | Description |
 | - | - | - | - | - | - |
@@ -23,31 +91,3 @@
 ~~| [SparkFun PRT-13777](https://www.digikey.com/products/en?keywords=PRT-13777) | $19.95 | 1 | DigiKey | Y | Li-Poly battery manager board with sensing for battery voltage & current (helpful for discharge cycle) |~~
 
 ~~| [SkyRC iMAX B6AC V2](https://www.pololu.com/product/2588) | $59.95 | 1 | Pololu | Y | Battery balance charger/discharger, adjustable in & out current & voltage [mfg. link](https://www.skyrc.com/iMAX_B6AC_V2_Charger) \| [Amazon link](https://www.amazon.com/SKYRC-LiIon-Battery-Charger-Discharger/dp/B01MZ1ZZ7Z) |~~
-
-* batteries
-* battery charger/discharger
-  * balancing circuit?
-  * combined charge/discharge would be nice
-* thermocouple / thermistor / RTD / some sensor for battery packs
-  * fit between sandwiched cells
-* battery "shielding"/clamp/restraint
-  * Al6061 sheet (any Al sheet will do), 1-1.5mm thickness (battery shielding calcs show FS 1 at .63 mm with t<sup>2</sup> scaling) - https://www.mcmaster.com/9015t191
-    * ends of battery stack - 4 holes for screws
-    * middle of battery stack - no holes? tabs for heat conduction to heatsink?
-  * standoffs to set spacing of end plates
-    * alternatively, spacers to use with long screws?
-    * for 4x AdaFruit 3898 (37x17.5x8.2mm), assuming battery pack of 4x2, will need ~33mm standoffs (or ~37mm with plates between each battery for heat transfer
-  * screws
-    * M2? M3?
-    * socket head cap screws or rounded head screws - socket head has bigger hex, easier to work with
-    * McMaster-Carr
-
-## Test Plan:
-* Secure cells in "shielding"/clamp/restraint
-* Place battery pack in [vacuum chamber](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Chamber)
-* Cycle at rated current capability & observe performance after __ cycles
-  * use battery charger "out" port to connect to resistive load / discharge tester
-
-## References:
-* [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
-* [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
