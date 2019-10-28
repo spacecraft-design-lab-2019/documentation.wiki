@@ -15,9 +15,9 @@
 
 ## Green Location Options
 |Style|Part No.|Dimensions (mm)|Current Rating (DC)|Voltage Rating (DC)|Price|
-|---|---|---|---|---|
-|Roller|[OMRON D2F-L2-A](https://www.components.omron.com/web/en/product-detail?partNumber=D2F) | 12.8*5.8*13 (16.5) | 2A | 30V | [$4.02](https://www.digikey.com/short/pdffb9) |
-|Roller|[OMRON D2F-L2-A1](https://www.components.omron.com/web/en/product-detail?partNumber=D2F) | 12.8*5.8*13 (16.5) | 2A | 30V | [$4.02](https://www.digikey.com/short/pdffbw) |
+|---|---|---|---|---|---|
+|Roller|[OMRON D2F-L2-A](https://www.components.omron.com/web/en/product-detail?partNumber=D2F) | 12.8 x 5.8 x 13 (16.5) | 2A | 30V | [$4.02](https://www.digikey.com/short/pdffb9) |
+|Roller|[OMRON D2F-L2-A1](https://www.components.omron.com/web/en/product-detail?partNumber=D2F) | 12.8 x 5.8 x 13 (16.5) | 2A | 30V | [$4.02](https://www.digikey.com/short/pdffbw) |
 * Smallest roller switch option capable of needed power throughput found so far
 * A & A1 are left- and right-angled terminal versions of same switch, to make mounting to either side of satellite easier
 * Need to test or get more info on vacuum compatibility, offgassing
