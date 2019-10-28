@@ -7,6 +7,12 @@ https://gomspace.com/shop/subsystems/attitude-orbit-control-systems/nanosense-fs
 http://bradford-space.com/products-aocs-cosine-sun-sensors.php|24g|30x30x14.5mm|Unlisted|3 deg|Unlisted|Analog voltage|Unlisted|
 https://www.cubesatshop.com/wp-content/uploads/2016/06/Sun-Sensor-Spec-20151002.pdf|Unlisted|5.08x1.905x0.20cm|Unlisted|Unlisted|Unlisted|250mV output|$5940 for 6|
 
+## New list with I2C requirement
+| Name | Mass | Works at 3.3 V? | Dynamic Range | I2C Addresses | Dimensions | Link | 
+|------|------|-----------------|---------------|---------------|----------- | ---- |
+|APDS-9306-065|Unlisted|Y|18,000,000:1|I can't find|2x2x.65mm|https://www.digikey.com/product-detail/en/APDS-9306-065/516-3578-1-ND/6685435/?itemSeq=307826687
+
+
 ## Takeaways and Questions
 - How many do we really need here? 1 for each face? Is 1 2 axis sensor adequate?
 - If we only need coarse sensing, can we just use the solar panel voltages? See [this](https://ufdc.ufl.edu/AA00062245/00001) paper. 
