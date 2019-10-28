@@ -30,3 +30,5 @@
 
 ## Current Choice
 The plan is to use the roller option listed in the table above. These kill switches will lie on top of the bottom board below the battery compartment. The rollers will slide along the rails of the pod. This will prevent the kill switches from taking up surface area space from solar cells on the bottom board.
+
+UPDATE [10/28]: Alba Orbital suggests we use kill switches on the bottom of the bottom board instead of the top. This would reduce area for the Solar Panels on the bottom surface of the pocket cube. Decide where we want to put these.
