@@ -6,6 +6,8 @@
 
 * 10/29/19 9:53: Vertical rails - looks like the bed may need to be leveled. Continuing to test to see where filament lifts up on first layer.
 
+* 10/29/19 10:13: reset the z offset to -0.88
+
 ### Table of Prints
 |Print File Name|Date/Time Started|Date/Time Finished| Who|
 |---|---|---|---|
