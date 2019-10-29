@@ -4,6 +4,7 @@
 
 * 10/28/19 17:52: Battery Donut - changed Z offset -0.95 to -0.91
 
+* 10/29/19 9:53: Vertical rails - looks like the bed may need to be leveled. Continuing to test to see where filament lifts up on first layer.
 
 ### Table of Prints
 |Print File Name|Date/Time Started|Date/Time Finished| Who|
