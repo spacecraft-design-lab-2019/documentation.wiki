@@ -3,3 +3,11 @@
 * 10/28/19 17:48: Battery Donut - added brim, dropped Z offset from -0.88 to -0.95 - stopped after partial brim due to tip dragging (too low Z offset)
 
 * 10/28/19 17:52: Battery Donut - changed Z offset -0.95 to -0.91
+
+
+### Table of Prints
+|Print File Name|Date/Time Started|Date/Time Finished| Who|
+|---|---|---|---|
+|Battery Donut with Brim|10/28 6:30PM|10/28 8:30| Matthew, Jeff, Keiko|
+|[Vertical Rails with Brim](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/10-28-19_Vertical%20Rails%20v24_Brim.gcode)|10/20 9:30AM|In Progress|Keiko|
+
