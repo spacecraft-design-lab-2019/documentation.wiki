@@ -39,10 +39,11 @@ Webpages that help you assemble your circuit boards
 * [Battery Survey](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey)
 * [Killswitch](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Killswitch)
 * [Battery Shielding](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Shielding)
-* [Bell Jar Consideration](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Bell-Jar-Consideration)
+* [Vacuum Chamber](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Chamber)
 * [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
 * [Battery Testing](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Testing)
 * [Thermal Control](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Thermal-Control)
+* [3D Printing Log](https://github.com/spacecraft-design-lab-2019/documentation/wiki/3D-Printing-Log)
 
 ### Repositories:
 * [Mechanical CAD Models](https://github.com/spacecraft-design-lab-2019/mechanical_CAD)
