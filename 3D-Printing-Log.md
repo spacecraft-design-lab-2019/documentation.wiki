@@ -15,4 +15,5 @@
 |---|---|---|---|
 |Battery Donut with Brim|10/28 6:30PM|10/28 8:30| Matthew, Jeff, Keiko|
 |[Vertical Rails with Brim](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/10-28-19_Vertical%20Rails%20v24_Brim.gcode)|10/29 9:30AM|10/29 10:48AM|Keiko|
+|6mm diameter dowel|10/29 11:30|10/29 11:45| Matthew|
 
