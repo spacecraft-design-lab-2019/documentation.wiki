@@ -8,6 +8,8 @@
 
 * 10/29/19 10:13: reset the z offset to -0.88
 
+* 10/29/19 10:21: set the z offset back to -0.91. It looks like making this value more negative is bringing the nozzle further up from the bed which is the opposite of what we thought it was doing.
+
 ### Table of Prints
 |Print File Name|Date/Time Started|Date/Time Finished| Who|
 |---|---|---|---|
