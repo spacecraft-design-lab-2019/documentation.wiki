@@ -35,6 +35,7 @@ MPPT Circuit - [Fill in with link to circuit]
 
 ## Components on Select PCBs
 +Y Panel:
+- Uses plated holes to connect to UFL connector. 
 
 -Y Panel:
 
@@ -42,7 +43,7 @@ MPPT Circuit - [Fill in with link to circuit]
 ## Magnetorquers
 Place the torquers on the center 4 layers of the 6-layer PCB
 Make 5 mil (0.005 inch) traces with a 5 mil separation from the next trace
-Ensure that the current is always moving in the same direction! (CW vs CCW)
+Ensure that the current is always moving in the same direction! (CW vs CCW). Expected current direction is CCW when looking directly at the panel. 
 Connect both ends to the Flat Flex Connector
 
 
