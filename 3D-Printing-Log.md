@@ -10,6 +10,8 @@
 
 * 10/29/19 10:21: set the z offset back to -0.91. It looks like making this value more negative is bringing the nozzle further up from the bed which is the opposite of what we thought it was doing.
 
+* 10/30/19 1:30PM: One of the corners of the STL file is being filled when the STL is sliced in Cura. When the model is scaled up by 1.5X it disappears. There may be a problem in the creation of the fillets in this corner in the CAD model. 
+
 ### Table of Prints
 |Print File Name|Date/Time Started|Date/Time Finished| Who|
 |---|---|---|---|
