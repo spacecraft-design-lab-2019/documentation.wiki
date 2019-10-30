@@ -10,7 +10,10 @@
 
 * 10/29/19 10:21: set the z offset back to -0.91. It looks like making this value more negative is bringing the nozzle further up from the bed which is the opposite of what we thought it was doing.
 
-* 10/30/19 1:30PM: One of the corners of the STL file is being filled when the STL is sliced in Cura. When the model is scaled up by 1.5X it disappears. There may be a problem in the creation of the fillets in this corner in the CAD model. 
+* 10/30/19 1:00PM Attempt to print 6mm diameter cylinders that were 20mm tall resulted in some 8mm brims becoming unstuck to the build bed. Trying to print tall, skinny things will likely want either larger brim or printed along another axis.
+
+* 10/30/19 1:30PM: One of the corners of the STL file is being filled when the STL is sliced in Cura. When the model is scaled up by 1.5X it disappears. There may be a problem in the creation of the fillets in this corner in the CAD model.
+ 
 
 ### Table of Prints
 |Print File Name|Date/Time Started|Date/Time Finished| Who|
@@ -18,4 +21,5 @@
 |Battery Donut with Brim|10/28 6:30PM|10/28 8:30| Matthew, Jeff, Keiko|
 |[Vertical Rails with Brim](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/10-28-19_Vertical%20Rails%20v24_Brim.gcode)|10/29 9:30AM|10/29 10:48AM|Keiko|
 |6mm diameter dowel|10/29 11:30|10/29 11:45| Matthew|
+|6mm diameter tall dowel set|10/30 1:00PM|10/30 1:30PM| Matthew|
 |Battery Donut with Brim scaled 1.5 X|10/30 1:30PM|In Progress| Matthew, Ellise, Keiko|
