@@ -439,3 +439,24 @@ Links for editing (must be logged into Stanford Google Drive account and willing
     - TODO: Get state machine talking to sim to grab sensor measurements
       - Ensure communication in both directions
       - Added Kanban task
+
+### 31 October 2019
+
+- MSISE module is buggy; year 2019 isn't working on Hridu's computer or Tomer's computer
+  - Needs to be much faster
+  - Debugging needs to be done, but problem may be inherent to MSISE
+  - Timing issue may just be a function of which timing function we're using
+    - Andrew's timer yielded a much faster result than Tomer's
+  - Keep it >=10Hz
+- Sensors
+  - Interpreting datasheets and getting sun models are the current priority
+  - Involves library of sun position in ECI
+  - Don't call JPL Horizons every simulation
+  - Meet with Zac?  He wants to look over the sensor stuff to make sure it's right
+    - Probably meet tomorrow or Monday
+  - Make sure to add datasheet information to the wiki documentation
+- Hardware-in-the-Loop Testing
+  - System is now in the state where you press a button, the camera takes a picture and sends it to the MCU, and the MCU saves it to the SD card
+  - Great progress; complete the mini HITL test over the next couple of weeks
+- STK tutorial on the 10th
+- Use a non-ISS TLE
