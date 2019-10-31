@@ -13,6 +13,8 @@
 * 10/30/19 1:00PM Attempt to print 6mm diameter cylinders that were 20mm tall resulted in some 8mm brims becoming unstuck to the build bed. Trying to print tall, skinny things will likely want either larger brim or printed along another axis.
 
 * 10/30/19 1:30PM: One of the corners of the STL file is being filled when the STL is sliced in Cura. When the model is scaled up by 1.5X it disappears. There may be a problem in the creation of the fillets in this corner in the CAD model.
+
+*10/31 Attempt to print battery donut came unadheared. Going to increase brim width, count of slow initial layers (from 3 to 5) and print on high detail. Also confirmed that the print bed is on the roughest side. 
  
 
 ### Table of Prints
@@ -24,4 +26,5 @@
 |6mm diameter tall dowel set|10/30 1:00PM|10/30 1:30PM| Matthew|
 |Battery Donut with Brim scaled 1.5 X|10/30 1:30PM|Complete| Matthew, Ellise, Keiko|
 |+Y Top plate|10/31 1:30PM|10/31 2:20PM| Matthew|
-|[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl)|10/31 3:30PM|In Progress Est 6:30PM| Keiko|
+|[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl)|10/31 3:30PM|10/31 4:15| Keiko|
+|[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl10-31 4:30|In Progress, est 7:50PM|Matthew|
