@@ -23,4 +23,5 @@
 |6mm diameter dowel|10/29 11:30|10/29 11:45| Matthew|
 |6mm diameter tall dowel set|10/30 1:00PM|10/30 1:30PM| Matthew|
 |Battery Donut with Brim scaled 1.5 X|10/30 1:30PM|Complete| Matthew, Ellise, Keiko|
-|+Y Top plate|10/31 1:30PM|In progress est 2:20PM| Matthew|
+|+Y Top plate|10/31 1:30PM|10/31 2:20PM| Matthew|
+|Battery Donut with Brim no corner error|10/31 3:30PM|In Progress Est 6:30PM| Keiko|
