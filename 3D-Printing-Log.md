@@ -27,4 +27,4 @@
 |Battery Donut with Brim scaled 1.5 X|10/30 1:30PM|Complete| Matthew, Ellise, Keiko|
 |+Y Top plate|10/31 1:30PM|10/31 2:20PM| Matthew|
 |[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl)|10/31 3:30PM|10/31 4:15| Keiko|
-|[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl10-31 4:30|In Progress, est 7:50PM|Matthew|
+|[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl | 10-31 4:30|In Progress, est 7:50PM|Matthew|
