@@ -38,3 +38,26 @@ DESIGN THOUGHTS: (10/21/2019 Meeting)
 Possible Option: Put S-band on bottom. 
 
 
+### Nitinol Ideas:
+* Use nitinol superelastic strip/wire as antenna or antenna support
+  * Long term storage under tight packaging constraints might permanently deform steel tape - test both materials
+* Might be worthwhile to use copper as actual conductor?
+  * Electrical Resistivity
+    * [Nitinol](https://confluentmedical.com/tech-center/nitinol-facts/) 82μOhm-cm
+    * Copper 110 (ASTM B3) 1.72μOhm-cm
+  * Use nitinol to pull high-gauge copper wire taut
+* Nitinol.com (supplier)
+  * [Round Superelastic Wire](https://shop.confluentmedical.com/collections/wire/condition_straight+surface_chem-pickled) min. order 50ft at $2.3/ft -> $115
+  * [Flat Strip](https://shop.confluentmedical.com/collections/strip/alloy_superelastic+condition_straight) 0.12"x.0195" (3x0.5mm) min. order 30ft at $9.86/ft -> $296
+
+### Size of coiled antenna
+* http://mathworld.wolfram.com/ArchimedesSpiral.html
+  * r = aθ
+* http://tutorial.math.lamar.edu/Classes/CalcII/PolarArcLength.aspx
+
+#### Matlab code for antenna length in given coil i/o radii:
+```
+syms r a r0 rf
+ds = sqrt(r^2/a^2 + 1)
+L = int(ds, r, r0, rf)
+```
