@@ -58,7 +58,7 @@ Possible Option: Put S-band on bottom.
 
 #### Matlab code for antenna length in given coil i/o radii:
 ```
-syms r a r0 rf
+syms r a r0 rf real
 ds = sqrt(r^2/a^2 + 1)
 L = int(ds, r, r0, rf)
 ```
