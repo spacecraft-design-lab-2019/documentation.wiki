@@ -14,6 +14,7 @@ Webpages that help you assemble your circuit boards
    * [Mainboard v00](https://spacecraft-design-lab-2019.github.io/documentation/mainboardv00)
    * [+/- X Panels v00](https://spacecraft-design-lab-2019.github.io/documentation/xpanelv00)
    * [-Y Panel v00](https://spacecraft-design-lab-2019.github.io/documentation/y-panelv00)
+   * [+Y Panel v00](https://spacecraft-design-lab-2019.github.io/documentation/y+panelv00)
    * [+/- Z Panels v00](https://spacecraft-design-lab-2019.github.io/documentation/zpanelv00)
    * [OpenMV v00](https://spacecraft-design-lab-2019.github.io/documentation/camerav00)
 </details>
