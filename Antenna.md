@@ -54,6 +54,7 @@ Possible Option: Put S-band on bottom.
 * http://mathworld.wolfram.com/ArchimedesSpiral.html
   * r = aθ
 * http://tutorial.math.lamar.edu/Classes/CalcII/PolarArcLength.aspx
+  * ds = sqrt(r^2 + (dr/dth)^2) dth = sqrt(r^2 + a^2) dr/a
 
 #### Matlab code for antenna length in given coil i/o radii:
 ```
