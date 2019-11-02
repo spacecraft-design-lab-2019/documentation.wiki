@@ -17,6 +17,7 @@ Webpages that help you assemble your circuit boards
    * [+Y Panel v00](https://spacecraft-design-lab-2019.github.io/documentation/y+panelv00)
    * [+/- Z Panels v00](https://spacecraft-design-lab-2019.github.io/documentation/zpanelv00)
    * [OpenMV v00](https://spacecraft-design-lab-2019.github.io/documentation/camerav00)
+   * [sx1280 breakout](https://spacecraft-design-lab-2019.github.io/documentation/sx1280)
 </details>
 
 ## Each team has core spacecraft capabilities they are responsible for:
