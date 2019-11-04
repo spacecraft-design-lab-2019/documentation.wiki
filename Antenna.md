@@ -61,4 +61,6 @@ Possible Option: Put S-band on bottom.
 syms r a r0 rf real
 ds = sqrt(r^2/a^2 + 1)
 L = int(ds, r, r0, rf)
+rf = vpasolve(subs(L, [a, r0], [0.5/(2*pi), 1]) == 170, rf)
 ```
+* For 170mm antenna length, 0.5mm antenna thickness (nitinol strip), 2mm coil ID, coil OD is 5.3mm
