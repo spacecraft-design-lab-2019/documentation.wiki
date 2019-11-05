@@ -1,6 +1,7 @@
 ## Chosen Sun Sensor
 [TSL2561](https://cdn-shop.adafruit.com/datasheets/TSL2561.pdf)
 
+## Preliminary Survey
 | Link | Mass | Dimensions | Voltage | Accuracy | Power | Interface | Price|
 |------|------|------------|---------|----------|-------|-----------|------|
 |https://www.adcolemai.com/wp-content/uploads/2019/02/AMA-MAI-Sun-Sensor.pdf|5.5g|80.80x19.05x2.03mm|3.3 or 5V|Unlisted|Unlisted|Analog Voltage range 3.3 or 5V|Unlisted
