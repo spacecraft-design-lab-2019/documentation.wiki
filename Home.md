@@ -1,7 +1,7 @@
 # Welcome to the documentation wiki!
 
 **PyCubed - 1 Mission**: Demonstrate smallest-ever spacecraft with full 3-axis attitude determination and control
-* [About This Project]()
+* [Project Overview](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Project-Overview)
 * [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
 * [Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Requirements)
 * [Licensing](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Licensing-requirements)
