@@ -29,3 +29,4 @@
 |[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl)|10/31 3:30PM|10/31 4:15| Keiko|
 |[Battery Donut with Brim no corner error](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/blob/master/Camera%20Donut%20Battery%20Box%20v23.stl) | 10-31 4:30|10/31 7:50PM|Matthew|
 |Vertical Rails| 11/4 1:00PM|11/4 5PM|Matthew|
+|Battery Donut updated for better fit | 11/4 6:09PM|In Progress estimated 10:00PM|Matthew|
