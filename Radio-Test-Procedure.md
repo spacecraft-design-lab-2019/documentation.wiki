@@ -4,8 +4,8 @@ Test Goals: for both radios
 -Measure output power  
 -Measure output power change with temperature  
 
-Info Needed:
-How cold do I need to simulate?
+Info Needed:  
+How cold do I need to simulate?  
 
 
 
