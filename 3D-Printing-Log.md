@@ -31,3 +31,4 @@
 |Vertical Rails| 11/4 1:00PM|11/4 5PM|Matthew|
 |Battery Donut updated for better fit | 11/4 6:09PM|Complete|Matthew|
 |Full Structure print| 11/5 1600|Est: 11/6 0400| Matthew|
+|Battery Donut updated for better fit try 2 + antenna base|11/8 2:10PM|Est: 11/8 6PM| Keiko |
