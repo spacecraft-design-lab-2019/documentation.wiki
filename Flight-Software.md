@@ -460,3 +460,33 @@ Links for editing (must be logged into Stanford Google Drive account and willing
   - Great progress; complete the mini HITL test over the next couple of weeks
 - STK tutorial on the 10th
 - Use a non-ISS TLE
+
+### 7 November 2019
+
+- Software-in-the-Loop
+  - Python wrapper should be designed as if it was CircuitPython
+  - Wrapper includes GNC code inside
+  - Simulation written in vanilla Python (no restrictions)
+  - Simulation will spit out sensor measurements (gyro, magnetic field, sun vector, etc.)
+  - Wrapper will convert this into a state and feed state to GNC algorithm
+  - Wrapper takes GNC output and passes it to Sim (no processing necessary)
+  - **Challenge:** Convert sun sensor readings to a vector the GNC algorithm can take
+    - Andrew: Math shouldn't be that complicated.  Just subtract opposite face readings and multiply by normal vector.  It will be discontinuous because of the albedo effects.  Our albedo models don't need to be that detailed, so it should be possible.
+  - Just pass in the state vector in list format.
+  - No need for state machine; just use wrapper
+  - No MCU
+  - Sim is revived and killed on every function call, so we need to write to and read from text file every time.  Alternatively, just pass in the same data you would write to the text file to the software-in-the-loop, do nothing with it, and pass it back to the sim when it revives.  Hridu prefers the latter, so we'll probably do that.
+ - Hardware-in-the-Loop
+   - Pretty much the same thing, with slight differences
+   - SIM acts a black box and has understanding of quaternions and state vector
+   - SGP4 and IGRF will be on flight computer
+   - MCU needs to receive sensor measurements (angular velocities, magnetometer readings, sun sensor readings)
+   - MCU needs to pass m-dot (magnetic field information) and state vector back to sim
+   - Sim writes to text file so we can see the history if we need to
+   - In MCU: from sim => state machine => wrapper => C++ => back to sim
+   - What are we testing with HITL?  Mainly GNC, but payload too.
+- Combined meeting with GNC
+  - Recap: HITL & SITL in parallel
+  - Massive struggle with pass-by-reference
+  - Possible solution: build up parts of numpy (e.g., numpy array) by hand
+  - See if there's another solution in CircuitPython that doesn't involve numpy
