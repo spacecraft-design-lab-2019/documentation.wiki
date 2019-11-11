@@ -5,6 +5,9 @@
   * Want to charge at "quick charge" rate, 30mA, but min. charger output for [iSDT D2](https://www.getfpv.com/isdt-d2-smart-balance-charger.html) is 100mA
     * AdaFruit says to charge at 100mA on their website, and does not sell a charger capable of the rated charge current on the cell datasheets
     * Will charge at 100mA for "wear-in" cycles since we have no alternative, and follow test plan otherwise
+  * Charged 70mAh in 47min
+  * Wait 30min before discharge according to datasheet
+  * Discharge at 100mA, lowest charger can do (max rated discharge for batteries is 1C5)
 
 ## Test Plan:
 #### Wear-In
