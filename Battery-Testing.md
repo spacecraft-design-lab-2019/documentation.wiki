@@ -1,5 +1,10 @@
 ## Log:
-* 11/11/19 13:00 - Soldered XT60 connector to AdaFruit 1317; measured voltage 3.78 V; started charging at "quick charge" conditions from LP402025 datasheet, 4.2V, 1C5A (30mA)
+* 11/11/19 13:00
+  * Soldered XT60 connector to AdaFruit 1317
+  * measured voltage 3.78 V
+  * Want to charge at "quick charge" rate, 30mA, but min. charger output for [iSDT D2](https://www.getfpv.com/isdt-d2-smart-balance-charger.html) is 100mA
+    * AdaFruit says to charge at 100mA on their website, and does not sell a charger capable of the rated charge current on the cell datasheets
+    * Will charge at 100mA for "wear-in" cycles since we have no alternative, and follow test plan otherwise
 
 ## Test Plan:
 #### Wear-In
