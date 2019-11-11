@@ -2,13 +2,14 @@ Objective: Have a bell jar available for testing at vacuum that all teams can us
 
 Desired: sub 2 Torr = 2000 Microns Of Mercury (µmHg)
 
-### Bulkhead Connections
+### Bulkhead Connections (embed wires, leave connectors free either side)
 * 2x XT60 M-F
   * For individual battery test
   * Need to make 2x (1x) JST-PH Male - (1x) XT60 Female jumpers to connect batteries to bulkhead
 * 2x JST-XH 6S balance connectors
   * For grouping and balancing batteries under test
   * Need to make 2x (6x) JST-PH Male - (1x) JST-XH 6S Female jumpers to connect multiple batteries in series
+* 1x Thermocouple M-F (yellow connectors)
 
 
 ### BOM
