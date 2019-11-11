@@ -33,5 +33,7 @@
 |Full Structure print| 11/5 1600|Est: 11/6 0400| Matthew|
 |[Battery Donut updated for better fit try 2 + antenna base](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_110819)|11/8 2:10PM|11/8 6PM| Keiko |
 |[Vertical Rails x2](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_110819-2)|11/8 6:10PM|EST 11/8 9PM| Keiko |
-|[Antenna bracket v6 (raised offset)](https://a360.co/2QaWJPZ) & [Winding mandrel cap V2](https://a360.co/2O12UDR)|11/1 1
-1350|EST 11/11 1420|Matthew|
+|[Antenna bracket v6 (raised offset)](https://a360.co/2QaWJPZ) & [Winding mandrel cap V2](https://a360.co/2O12UDR)|11/11/2019 1350|EST 11/11 1420|Matthew|
+
+
+
