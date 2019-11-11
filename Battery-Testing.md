@@ -1,3 +1,6 @@
+## Log:
+* 11/11/19 13:00 - Soldered XT60 connector to AdaFruit 1317; measured voltage 3.78 V; started charging at "quick charge" conditions from LP402025 datasheet, 4.2V, 1C5A (30mA)
+
 ## Test Plan:
 #### Wear-In
 * Cycle batteries at ambient pressure 10x, at rated charge & discharge currents
