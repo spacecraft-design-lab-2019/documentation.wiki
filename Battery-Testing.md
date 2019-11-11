@@ -8,6 +8,7 @@
   * Charged 70mAh in 47min
   * Wait 30min before discharge according to datasheet
   * Discharge at 100mA, lowest charger can do (max rated discharge for batteries is 1C5)
+    * Charger only allows discharge between 3.2V and 3.4V, picking 3.3V
 
 ## Test Plan:
 #### Wear-In
