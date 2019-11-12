@@ -1,0 +1,16 @@
+|Test Number|Objective|Battery|Parameters|Notes|
+|-|-|-|-|-|
+|1|Wear-In|1317-1|Charge: 4.2V, 100mAh; Break 30min; Discharge 3.3V, 100mAh|Charge 47min 70mAh; Discharge 1h40min 128mAh; Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C)|
+
+## Notes
+### 11/11/19 13:00 - Wear-In 1
+* Soldered XT60 connector to AdaFruit 1317
+* measured voltage 3.78 V
+* Want to charge at "quick charge" rate, 30mA, but min. charger output for [iSDT D2](https://www.getfpv.com/isdt-d2-smart-balance-charger.html) is 100mA
+  * AdaFruit says to charge at 100mA on their website, and does not sell a charger capable of the rated charge current on the cell datasheets
+  * Will charge at 100mA for "wear-in" cycles since we have no alternative, and follow test plan otherwise
+* Charged 70mAh in 47min
+* Wait 30min before discharge according to datasheet
+* Discharge at 100mA, lowest charger can do (max rated discharge for batteries is 1C5)
+  * Charger only allows discharge between 3.2V and 3.4V, picking 3.3V
+* Discharged 128mAh in 1h40min
