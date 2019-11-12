@@ -1,6 +1,6 @@
 |Test Number|Objective|Battery|Parameters|Notes|
 |-|-|-|-|-|
-|1|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mA </li><li> Break 30min </li><li> Discharge 3.3V, 100mA </li></ul>|<ul><li> Charge 47min 70mAh </li><li> Discharge 1h40min 128mAh </li><li> Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C) </li></ul>|
+|1|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mA </li><li> Break 30min </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 47min 70mAh </li><li> Discharge: 1h40min 128mAh </li><li> Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C) </li></ul>|
 
 ## Notes
 ### 11/11/19 13:00 - Wear-In 1
@@ -14,3 +14,4 @@
 * Discharge at 100mA, lowest charger can do (max rated discharge for batteries is 1C5)
   * Charger only allows discharge between 3.2V and 3.4V, picking 3.3V
 * Discharged 128mAh in 1h40min
+* Capacity well below minimum rated on datasheet - probably artifact of much higher charge and discharge rates than rated
