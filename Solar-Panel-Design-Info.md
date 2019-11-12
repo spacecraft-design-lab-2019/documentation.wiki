@@ -46,4 +46,6 @@ Make 5 mil (0.005 inch) traces with a 5 mil separation from the next trace
 Ensure that the current is always moving in the same direction! (CW vs CCW). Expected current direction is CCW when looking directly at the panel. 
 Connect both ends to the Flat Flex Connector
 
+## Notes for Next Redesign
+- Add test pads throughout the board, especially for one or a few solar cells. 
 
