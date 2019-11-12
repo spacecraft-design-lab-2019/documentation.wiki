@@ -47,6 +47,7 @@ Webpages that help you assemble your circuit boards
 * [Battery Testing](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Testing)
 * [Thermal Control](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Thermal-Control)
 * [3D Printing Log](https://github.com/spacecraft-design-lab-2019/documentation/wiki/3D-Printing-Log)
+* [Battery Test Log](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Test-Log)
 
 ### Repositories:
 * [Mechanical CAD Models](https://github.com/spacecraft-design-lab-2019/mechanical_CAD)
