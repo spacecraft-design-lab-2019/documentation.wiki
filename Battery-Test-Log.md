@@ -1,6 +1,6 @@
 |Test Number|Objective|Battery|Parameters|Notes|
 |-|-|-|-|-|
-|1|Wear-In|1317-1|Charge: 4.2V, 100mAh; Break 30min; Discharge 3.3V, 100mAh|Charge 47min 70mAh; Discharge 1h40min 128mAh; Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C)|
+|1|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mAh </li><li> Break 30min </li><li> Discharge 3.3V, 100mAh </li></ul>|<ul><li> Charge 47min 70mAh </li><li> Discharge 1h40min 128mAh </li><li> Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C) </li></ul>|
 
 ## Notes
 ### 11/11/19 13:00 - Wear-In 1
