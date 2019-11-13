@@ -36,5 +36,5 @@
 |[Antenna bracket v6 (raised offset)](https://a360.co/2QaWJPZ) & [Winding mandrel cap V2](https://a360.co/2O12UDR)|11/11/2019 1350|11/11 1420|Matthew|
 |[Battery fit tester updated antenna bracket](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111119)|11/11/2019 2:50PM|EST 11/11/2019 9:00PM|Keiko|
 |[Mandrel for antenna](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111219)|11/12/2019 3:27PM|11/12/2019 3:47PM|Keiko|
-|[Battery Donut x3](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111219)|11/12/2019 4:00PM|EST 11/13/2019 1:00AM|Keiko|
+|[Vertical Rails x6 (3 sets)](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111219-2)|11/12/2019 4:00PM|EST 11/13/2019 1:00AM|Keiko|
 
