@@ -37,4 +37,6 @@
 |[Battery fit tester updated antenna bracket](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111119)|11/11/2019 2:50PM|11/11/2019 9:00PM|Keiko|
 |[Mandrel for antenna](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111219)|11/12/2019 3:27PM|11/12/2019 3:47PM|Keiko|
 |[Vertical Rails x6 (3 sets)](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111219-2)|11/12/2019 4:00PM|EST 11/12/2019 11:30PM|Keiko|
-
+|[Winding guide v0](https://a360.co/33Ooz8S)|11/13/2019 1PM|11/13/2019 3PM|Matthew|
+|[Plus Y free space guide]()|11/13/2019 4PM|11/13/2019 11/13/2019 8PM|Matthew|
+|[WInding guide v1 with slot](https://a360.co/33Ooz8S)|11/14/2019 1220|11/14/2019 EST 1300|Matthew|
