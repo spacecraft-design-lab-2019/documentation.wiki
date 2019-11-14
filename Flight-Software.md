@@ -490,3 +490,15 @@ Links for editing (must be logged into Stanford Google Drive account and willing
   - Massive struggle with pass-by-reference
   - Possible solution: build up parts of numpy (e.g., numpy array) by hand
   - See if there's another solution in CircuitPython that doesn't involve numpy
+
+### 14 November 2019
+
+- HITL Testing
+  - Behavior is *very* strange
+  - First try hardware debugging with FTDI to see if the problem is with serial
+  - If not, it's a software issue; need to debug code
+- Simulation
+  - Fix NED to ECI rotation matrices, especially magnetic stuff
+  - **Add gyro bias to state vector**
+  - Getting gyro model fully-equipped (currently missing random walk)
+  - Finalize sun sensor model
