@@ -3,7 +3,7 @@
 |1|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mA </li><li> Break 30min </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 47min 70mAh </li><li> Discharge: 1h40min 128mAh </li><li> Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C) </li></ul>|
 |2|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mA </li><li> Break overnight </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h21min 118mAh </li><li> Discharge: 1h38min 124mAh </li></ul>|
 |3|Wear-In|1317-1|<ul><li> break overnight then Charge: 4.2V, 100mA </li><li> break overnight then Discharge: 4.2V, 100mA </li></ul>|<ul><li> Charge: 1h25min 124mAh </li><li> Discharge: 1h59min 152mAh </li></ul>|
-|4|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li></ul>|
+|4|Wear-In|1317-1|<ul><li> Charge: 4.2V, 100mA </li></ul>|<ul><li> Charge: 1h21min 121mAh </li><li> Discharge: min mAh </li></ul>|
 
 ## Notes
 ### 11/11/19 13:00 - Wear-In 1
