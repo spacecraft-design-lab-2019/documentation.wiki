@@ -12,3 +12,24 @@ Below is information from gyroscope for determining sensor noise model
 # Sun Sensor
 We have created a sun model based on code found here:
 This calculates the geocentric position of the sun. We'll use this to spoof the sun sensors, using this position and the modeled spacecraft position and attitude to determine values from the sun sensors. 
+
+## Sun Sensor Specs
+Sensor Datasheet Link:https://cdn-shop.adafruit.com/datasheets/TSL2561.pdf. We will be using the **TSL2561CS** model PN.
+
+Main Specs: 
+
+![](https://i.imgur.com/nM4wlTO.png)
+
+### Responsivity
+Reponsivity information pulled from same datasheet above. 
+![](https://i.imgur.com/x26zzu2.png)
+![](https://i.imgur.com/V3Au8E6.png)
+
+The sensor we have chosen has a normalized reponsivity of 0.8 to 0 in infrared (ir begins at 800 nm). 
+### Nightglow
+Measuring Nightglow from the Earth with our sun sensors could allow for attitude determination while in eclipse. These are some values for nightglow irradiance pulled from a photonics website: https://www.photonics.com/Articles/The_Night_Glows_Brighter_in_the_Near-IR/a50540
+
+![](https://i.imgur.com/uPSttW1.png)
+
+From this plot, as well as the response spectrum for the sensor and the count information from the sensor datasheet, it seems like we will not have enough resolution for the sun sensor to accurately keep track of Nightglow. 
+
