@@ -39,5 +39,5 @@
 |[Vertical Rails x6 (3 sets)](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111219-2)|11/12/2019 4:00PM|11/12/2019 11:30PM|Keiko|
 |[Winding guide v0](https://a360.co/33Ooz8S)|11/13/2019 1PM|11/13/2019 3PM|Matthew|
 |[Plus Y free space guide]()|11/13/2019 4PM|11/13/2019 11/13/2019 8PM|Matthew|
-|[WInding guide v1 with slot](https://a360.co/33Ooz8S)|11/14/2019 1220|11/14/2019 EST 1300|Matthew|
-|[Battery Donut with Adjusted Tolerances](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111419)|11/14/2019 6:00PM|EST 11/14/2019 9:30PM|Keiko|
+|[WInding guide v1 with slot](https://a360.co/33Ooz8S)|11/14/2019 1220|Complete|Matthew|
+|[Battery Donut with Adjusted Tolerances](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111419)|11/14/2019 6:00PM|Complete|Keiko|
