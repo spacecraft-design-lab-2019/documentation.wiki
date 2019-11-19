@@ -41,4 +41,5 @@
 |[Plus Y free space guide]()|11/13/2019 4PM|11/13/2019 11/13/2019 8PM|Matthew|
 |[WInding guide v1 with slot](https://a360.co/33Ooz8S)|11/14/2019 1220|Complete|Matthew|
 |[Battery Donut with Adjusted Tolerances](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111419)|11/14/2019 6:00PM|Complete|Keiko|
-|[Testing Insert Hole Sizes](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111819)|11/18/2019 5:33PM|In Progress|Keiko|
+|[Testing Insert Hole Sizes](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111819)|11/18/2019 5:33PM|Complete|Keiko|
+|[Testing Insert Hole Sizes - Larger Diameters](https://github.com/spacecraft-design-lab-2019/mechanical_CAD/tree/master/print_job_111919)|11/19/2019 11:21AM|In Progress|Keiko|
