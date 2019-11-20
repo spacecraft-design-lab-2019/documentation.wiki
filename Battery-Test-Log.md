@@ -28,5 +28,6 @@
 * Capacity well below minimum rated on datasheet - probably artifact of much higher charge and discharge rates than rated
 
 ### 11/19/19 16:30 - Vacuum Cycle 1
-* Vacuum chamber does not hold vacuum unless valve at chamber is closed, relief leaks
+* Vacuum chamber does not hold vacuum unless valve at chamber is closed, pump loses suction after a few minutes
 * First vacuum cycles constrained in battery donut, measured 7.85mm slot width and 8.00mm combined battery width
+* "vacuum" achieved is approximately -30inHg, but pressure gauge is sticky and does not have sufficient resolution to show asymptotic vacuum strength
