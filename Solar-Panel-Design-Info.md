@@ -33,13 +33,6 @@ Flat Flex Connector - [Fill in with link to flat flex connector]
 MPPT Circuit - [Fill in with link to circuit]
 * Also called the Energy Harvester circuit
 
-## Components on Select PCBs
-+Y Panel:
-- Uses plated holes to connect to UFL connector. 
-
--Y Panel:
-
-
 ## Magnetorquers
 Place the torquers on the center 4 layers of the 6-layer PCB
 Make 5 mil (0.005 inch) traces with a 5 mil separation from the next trace
@@ -48,4 +41,7 @@ Connect both ends to the Flat Flex Connector
 
 ## Notes for Next Redesign
 - Add test pads throughout the board, especially for one or a few solar cells. 
-
+- Make the solar cell pads larger than the cell (for testing & de-soldering)
+- Add silkscreen markings for pin-layout of FFC
+- Z board blocking diode is not connected to the solar cells -> Fix!
+- -Y board cells are not connected to ground -> Fix!
