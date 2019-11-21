@@ -1,17 +1,21 @@
 ## Battery 1317-1
-|Test Number|Objective|Parameters|Notes|
-|-|-|-|-|
-|1|Wear-In|<ul><li> Charge: 4.2V, 100mA </li><li> Break 30min </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 47min 70mAh </li><li> Discharge: 1h40min 128mAh </li><li> Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C) </li></ul>|
-|2|Wear-In|<ul><li> Charge: 4.2V, 100mA </li><li> Break overnight </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h21min 118mAh </li><li> Discharge: 1h38min 124mAh </li></ul>|
-|3|Wear-In|<ul><li> break overnight then Charge: 4.2V, 100mA </li><li> break overnight then Discharge: 4.2V, 100mA </li></ul>|<ul><li> Charge: 1h25min 124mAh </li><li> Discharge: 1h59min 152mAh </li></ul>|
-|4|Wear-In|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h21min 121mAh </li><li> Discharge: 1h46min 130mAh </li></ul>|
-|5|Wear-In|<ul><li> break overnight then Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li></ul>|
-|6|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h32min 138mAh </li><li> Discharge: min mAh </li></ul>|
+|Test Number|Date|Objective|Parameters|Notes|
+|-|-|-|-|-|
+|1|19/11/11|Wear-In|<ul><li> Charge: 4.2V, 100mA </li><li> Break 30min </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 47min 70mAh </li><li> Discharge: 1h40min 128mAh </li><li> Temperature negligible or undetectable by thermistor throughout charge and discharge (max ~28C) </li></ul>|
+|2|19/11/12-13|Wear-In|<ul><li> Charge: 4.2V, 100mA </li><li> Break overnight </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h21min 118mAh </li><li> Discharge: 1h38min 124mAh </li></ul>|
+|3|19/11/14-15|Wear-In|<ul><li> break overnight then Charge: 4.2V, 100mA </li><li> break overnight then Discharge: 4.2V, 100mA </li></ul>|<ul><li> Charge: 1h25min 124mAh </li><li> Discharge: 1h59min 152mAh </li></ul>|
+|4|19/11/15|Wear-In|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h21min 121mAh </li><li> Discharge: 1h46min 130mAh </li></ul>|
+|5|19/11/18|Wear-In|<ul><li> break overnight then Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li></ul>|
+|6|19/11/19|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h32min 138mAh </li><li> Discharge: 2h05min 145mAh </li></ul>|
+|7|19/11/20|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h19min 119mAh </li><li> Discharge: 2h10min 147mAh </li></ul>|
+|8|19/11/21|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li></ul>|
 
 ## Battery 1317-2
-|Test Number|Objective|Parameters|Notes|
-|-|-|-|-|
-|1|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 48min 70mAh </li><li> Discharge: min mAh </li></ul>|
+|Test Number|Date|Objective|Parameters|Notes|
+|-|-|-|-|-|
+|1|19/11/19|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 48min 70mAh </li><li> Discharge: 2h38min 144mAh </li></ul>|
+|2|19/11/20|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h18min 116mAh </li><li> Discharge: 2h42min 147mAh </li></ul>|
+|3|19/11/21|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li></ul>|
 
 ## Notes
 ### 11/11/19 13:00 - Wear-In 1
