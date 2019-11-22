@@ -502,3 +502,32 @@ Links for editing (must be logged into Stanford Google Drive account and willing
   - **Add gyro bias to state vector**
   - Getting gyro model fully-equipped (currently missing random walk)
   - Finalize sun sensor model
+
+### 21 November 2019
+
+- Sun sensor
+  - You don't get voltages—you get counts, like with PWM on microcontrollers
+- Next quarter
+  - Writing GNC code for the satellite
+  - Ideally, no more simulator stuff
+  - Lots of hardware testing
+- Runtime issues
+  - Still better than 10 Hz; just annoying for simulating and debugging
+  - Spend next couple of weeks improving performance
+  - Run on Stanford's FarmShare servers?  Consider using flight simulator computers in Skilling
+- HITL
+  - Mostly done
+  - Might be interesting to model battery charge/discharge, solar panel currents, and current draw
+- Documentation
+  - Highest priority for the next two weeks
+- AstroPy
+  - May need to write our own functions to replace AstroPy
+  - Could write data to text file and spline
+- Joint Meeting with GNC
+  - Replacing pyIGRF with custom code is expected to yield massive speedup
+  - Need mini pybind test (+1) to test pybind in CPython
+  - Attempt a "hello world" wrapper of a C function in CPython
+  - Next quarter
+    - HITL
+    - Trajopt
+    - Might get an air bearing for hardware testing
