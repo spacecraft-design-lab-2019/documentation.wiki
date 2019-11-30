@@ -32,6 +32,15 @@ Measuring Nightglow from the Earth with our sun sensors could allow for attitude
 ![](https://i.imgur.com/uPSttW1.png)
 
 From this plot, as well as the response spectrum for the sensor and the count information from the sensor datasheet, it seems like we will not have enough resolution for the sun sensor to accurately keep track of Nightglow. 
+## Eclipse
+Based on the nightglow information, it seems unlikely we will be able to use this for attitude determination. We will determine whether we are in eclipse by taking the nominal daylight value that the sensor reads and if all sensors are underneath half of this value, then we will say be are in eclipse. 
+
+## Sun Sensor Math
+Compared to the other sensors, a bit more work needed to be put into modeling for sun sensors, both from the standpoint of providing code to run on CircuitPython to take sensor count values and turn it into a vector, as well as simulating sensor values from a vector generated from the simulator. The file sun_sensor_math.py includes all these functionalities combined on one place (it could be wise to redistribute later on based on functionality).  
+
+![](https://i.imgur.com/pyqBJmx.png)      
+
+![](https://i.imgur.com/JtYZOUe.png)
 
 # Code Architecture
 ## General Sensor Modeling
@@ -46,7 +55,3 @@ returns
 
 `array([0.99649388, 0.9849549 , 1.04930531])`
  
-## Sun Sensor Math
-Compared to the other sensors, a bit more work needed to be put into modeling for sun sensors, both from the standpoint of providing code to run on CircuitPython to take sensor count values and turn it into a vector, as well as simulating sensor values from a vector generated from the simulator. The file sun_sensor_math.py includes all these functionalities combined on one place (it could be wise to redistribute later on based on functionality).  
-
-![](https://i.imgur.com/pyqBJmx.png)      
