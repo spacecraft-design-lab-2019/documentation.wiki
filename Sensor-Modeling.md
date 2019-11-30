@@ -38,9 +38,27 @@ Based on the nightglow information, it seems unlikely we will be able to use thi
 ## Sun Sensor Math
 Compared to the other sensors, a bit more work needed to be put into modeling for sun sensors, both from the standpoint of providing code to run on CircuitPython to take sensor count values and turn it into a vector, as well as simulating sensor values from a vector generated from the simulator. The file sun_sensor_math.py includes all these functionalities combined on one place (it could be wise to redistribute later on based on functionality).  
 
+### Math without NumPy
+In order to run on circuit python, a number of generic functions needed to be rewritten for lists. All of these are included in the sun_sensor_math.py file. For example, a new normalize function needed to be created:
+
+```
+def normalize(vec):
+ """
+    Inputs: vector
+    Outputs: normalized vector
+    """
+    mag = norm(vec)
+    return [x/mag for x in vec]
+```
+Below is a drawing illustrating how the sun vector is compiled. First, the sensor count values are compared from the positive an negative faces for the X, Y, and Z faces on the satellite. A difference is taken for each face. The X,Y, and Z values are then compiled into a vector and normalized in order to get a total light/illuminance vector. Sun sensors are digital sensors and provide their output in counts. The higher the counts, the more sunlight. 
+
+![](https://i.imgur.com/Jl5W8Ng.png)
+
+This is NOT the sun vector, as it includes the effect of albedo, the sunlight reflecting off of Earth. The below image illustrates this. We estimate what the albedo vector would be and subtract this off of the total light vector we get from the sensor outputs.  
+
 ![](https://i.imgur.com/pyqBJmx.png)      
 
-![](https://i.imgur.com/JtYZOUe.png)
+
 
 # Code Architecture
 ## General Sensor Modeling
@@ -48,8 +66,10 @@ General sensor modeling happens in sensormodels.py, where sensors get defined as
 
 Example Usage:
 
-`S = Sensor(errormodel = LinearErrorModel.withDim(3, b = np.ones(3), cov = 0.0005))
-        S.measure(np.zeros(3))`
+```
+S = Sensor(errormodel = LinearErrorModel.withDim(3, b = np.ones(3), cov = 0.0005))
+S.measure(np.zeros(3))
+```
 
 returns
 
