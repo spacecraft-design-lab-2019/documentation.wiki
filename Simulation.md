@@ -1,6 +1,6 @@
 # Details on the simulation used for hardware in the loop
 ## Numerical Integration
-Numerical integration is accomplished via Runge-Kutta-4 (rk4). Background information on rk4 can be found  [here](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods). 
+Numerical integration is accomplished via Runge-Kutta 4 (rk4). Background information on rk4 can be found  [here](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods). 
 ## Sensors 
 - Antenna
 - Battery charge
@@ -20,6 +20,9 @@ This allows for quick evaluation of density value for drag calculation, lowering
 Other Notes: 
 * NumPy cross products take a long time to compute, so to reduce program runtime we have written our own for drag calculation.
 * MSISE-00 seems to have a bug where calls for 2019 do not work. This probably won't be an issue, since our mission is not during this period and a lot of testing can happen in 2020, and we have elected to go with an equation driven model instead 
+
+Face information (vector direction, surface area, center of pressure) is stored in a face class in the constants.py file. The moment arm is taken to be the distance from the center of mass to the center of pressure of a face. This moment arm is crossed with the vectorized drag force to compute the moment due to drag. 
+
 #### Magnetic field drag
 Magnetic field information is obtained through calls to pyIGRF. pyIGRF is a package of IGRF-12 (International geomagnetic Reference Field) for Python. Details can be found [here](https://pypi.org/project/pyIGRF/).
 #### Solar wind drag and micrometeoroids
@@ -33,4 +36,3 @@ This will not be a part of the simulation as effects are small
 ### Nonspherical Mass Distributions
 - Earth's oblateness (we will incorporate J2 perturbations
 ### Relativistic Mechanics (ignore)
-
