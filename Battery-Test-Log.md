@@ -10,6 +10,8 @@
 |7|19/11/20|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h19min 119mAh </li><li> Discharge: 2h10min 147mAh </li></ul>|
 |8|19/11/21|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: 2h12min 150mAh </li></ul>|
 |9|19/11/22|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h18min 112mAh </li><li> Discharge: min mAh </li></ul>|
+|10|19/11/25-27|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h13min 110mAh </li><li> Discharge: 2h16min 145mAh </li></ul>|
+|10|19/11/28-30|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h25min 120mAh </li><li> Discharge: min mAh </li></ul>|
 
 ## Battery 1317-2
 |Test Number|Date|Objective|Parameters|Notes|
@@ -17,7 +19,9 @@
 |1|19/11/19|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 48min 70mAh </li><li> Discharge: 2h38min 144mAh </li></ul>|
 |2|19/11/20|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h18min 116mAh </li><li> Discharge: 2h42min 147mAh </li></ul>|
 |3|19/11/21|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: 2h39min 147mAh </li></ul>|
-|4|19/11/22|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h17min 109mAh </li><li> Discharge: min mAh </li></ul>|
+|4|19/11/22|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h17min 109mAh </li><li> Discharge: 2h06min 130mAh </li></ul>|
+|5|19/11/25-27|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h15min 111mAh </li><li> Discharge: 2h01min 142mAh </li></ul>|
+|6|19/11/28-30|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h24min 118mAh </li><li> Discharge: 2h11min 128mAh </li></ul>|
 
 ## Notes
 ### 11/11/19 13:00 - Wear-In 1
