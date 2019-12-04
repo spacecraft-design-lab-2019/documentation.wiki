@@ -1,8 +1,12 @@
 **Detumble Algorithms**
 * **Location:** detumble_algorithms.cpp
 * detumble_B_cross
-  * Inputs: Angular rate, omega, 3x1 vector giving the rotation rate of the spacecraft in body coordinates [radians/second].  Magnetic field, B, 3x1 vector giving the best estimate of the Earth's magnetic field, in body coordinates [nanoTesla]. B_cross gain, k, scalar giving gain relating angular rate to the appropriate torque, units work out to [kg-m^2].
+  * Inputs: 
+    * Angular rate, omega, 3x1 vector giving the rotation rate of the spacecraft in body coordinates [radians/second].  
+    * Magnetic field, B, 3x1 vector giving the best estimate of the Earth's magnetic field, in body coordinates [nanoTesla]. 
+    * B_cross gain, k, scalar giving gain relating angular rate to the appropriate torque, units work out to [kg-m^2].
   * Outputs:
+    * Torque, M, in body frame [N-m]. This torque opposes the angular rate vector given as an input.
   * Test Script/Function:
   * TODO: 
     * Implement dipole saturation effects on output torque. 
