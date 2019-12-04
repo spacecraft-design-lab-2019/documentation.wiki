@@ -22,6 +22,7 @@
   * Test Script/Function:
 
 **Orbit Propagation**
+* **Location:** detumble_algorithms.cpp
 * get_orbit_pos
   * Inputs:
   * Outputs:
@@ -35,6 +36,41 @@
   * Outputs:
   * Test Script/Function:
 * get_B_field_at_point
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+
+** Attitude Dynamics & Kinematics **
+* **Location:** euler_cpp.cpp
+* get_w_dot
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* get_q_dot
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* get_attitude_derivative
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* Lq
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* Rq
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* hat
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* rotate_vec
+  * Inputs:
+  * Outputs:
+  * Test Script/Function:
+* get_inverse_quaternion
   * Inputs:
   * Outputs:
   * Test Script/Function:
