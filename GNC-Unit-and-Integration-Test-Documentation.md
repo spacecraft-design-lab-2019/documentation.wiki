@@ -27,15 +27,34 @@
   * ___Test Script/Function:___
   * ___References:___ Wertz, Fundamentals of Spacecraft Attitude Determination and Control, Equation 7.54
 
-* get_bias_estimate
-  * Inputs:
-  * Outputs:
-  * Test Script/Function:
+* get_bias_estimate( B_mat)
+  * ___Description:___ Takes in a time history of the measured magnetic field and returns an estimate of the magnetometer bias.
+  * ___Types:___ _Vector3d get_bias_estimate(MatrixXd B_mat)_
+  * ___Inputs:___ 
+    * B_mat, and m by 3 matrix of the time history of the magnetic field. Each row (1x3) should represent a measurement of the magnetic field as measure in the body frame [nanoTesla]. It should be noted that while nanoTesla are the units specified here, any units can be entered and the bias will be returned in the same units.
+  * ___Outputs:___
+    * bias, 3x1 vector of the estimate of the magnetometer bias.
+  * ___Method:___ This function uses a least square fit of the parameters of an ellipsoid. The bias is estimated as the coordinates of the center of that ellipsoid. For more details, please see the references.
+  * ___Test Script/Function:___
+  * ___References:___ 
+    * Ellipsoid fit, MATLAB stack exchange: https://www.mathworks.com/matlabcentral/fileexchange/24693-ellipsoid-fit
+    * LEAST SQUARES FITTING OF ELLIPSOID USING ORTHOGONAL DISTANCES: http://dx.doi.org/10.1590/S1982-21702015000200019 (Note, this function uses the non-iterative method described in section 4 of the listed paper).
+  * ___TODO:___ Add ability to optionally return orientation and dimensions of ellipsoid for estimation of T matrix (combined scaling and misallignment errors). This was left out as it is assumed that T matrix estimation can be performed before launch and will not change on orbit. (Paul DeTrempe 12/4/2019).
+    
 
-* get_B_dot
-  * Inputs:
-  * Outputs:
-  * Test Script/Function:
+* get_B_dot( B<sub>1</sub>, B<sub>2</sub>, &delta;t)
+  * ___Description:___ Estimates the time rate of change of the magnetic field.
+  * ___Types:___ _Vector3d get_B_dot(Vector3d B1, Vector3d B2, double dt)_
+  * ___Inputs:___ 
+    * B<sub>1</sub>, 3x1 vector of the magnetic field in the spacecraft body frame [nanoTesla]. This is the first measurement sequentially (i.e. comes before B<sub>2</sub>). Units are noted as nanoTesla here, but the function will return a rate of change with dimensions given by those of the magnetic field measurements divided by the units of the time interval [B]/[&delta;t]
+    * B<sub>1</sub>, 3x1 vector of the magnetic field in the spacecraft body frame [nanoTesla]. This is the second measurement sequentially (i.e. comes after B<sub>1</sub>). 
+    * &delta;t, scalar giving the time interval between the two measurements [seconds].
+  * ___Outputs:___
+    * B_dot, 3x1 vector of the time rate of change of the magnetic field, in spacecraft body coordinates.
+  * ___Method:___ Backwards difference.
+  * ___Test Script/Function:___
+  * ___References:___ 
+  * ___TODO:___
 
 **Orbit Propagation**
 * **Location:** detumble_algorithms.cpp
