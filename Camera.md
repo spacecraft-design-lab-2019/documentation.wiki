@@ -5,7 +5,20 @@
 - Mission requires at least VGA (640x480) resolution
 - Camera compatible with VGA, but experiences FPS slowdown on the order of 5x
 - Probably not a problem for a once-per-orbit picture, but don't use it as a webcam
+- JPEG is the only file format supported for VGA resolution
 - MV3 has camera chip mounted directly to PCB, MV4/H7 uses a connector to an auxiliary chip. This wastes a lot of space so the new layout should incorporate the V3 direct mount design
+
+## Tribal Knowledge
+- If the red LED blinks three times quickly, that means an error has occurred.  If the active program involves some sort of communication protocol (e.g., SPI), it may just mean that a read() function has timed out.  Either way, try again, or try debugging.
+- The [OpenMV IDE](https://openmv.io/pages/download) is not necessary for operating the camera but is very helpful.  It contains many example codes to help you get started, as well as a terminal for viewing code outputs and a visual display to view pictures as soon as they are taken.  In addition, if a camera ever "bricks," the IDE will automatically detect this and allow you to re-flash the firmware with a click of a button.  However, if you are willing to forego these benefits, you can simply edit the camera's main.py in some sort of text editor.
+- Please make sure that the camera is connected to ground whenever it is connected to any other hardware (besides a computer).  This is an easy way to avoid bugs in your electrical configuration.
+- If the camera appears to be sending/receiving garbage over SPI, check the electrical configuration.  It is *highly* likely that one of the jumper cables is loose or that there is an issue with the ground connection.  You may just have to hold the jumper cables tight——this has worked more often than you'd ever expect.
+- spi.send_recv() tends to be more robust than spi.recv().  Use the former if you're having issues with the latter——just make sure you're sending and receiving the same number of bytes on both ends.
+- Send and receive a string like 'hello' by preceding the string with a "b" à la b'hello'
+- If the camera does not have a mSD card attached, it will run the main.py saved in its internal storage, by default.  If the camera *does* have a mSD card attached, it will run the main.py saved to the mSD card, by default.  In effect, the mSD card completely replaces the internal storage when it is present.
+- However, if the camera is connected to the IDE and is running a code directly from the IDE, it will run the code as a de facto main.py.  Moreover, this main.py will act as an internal storage main.py, meaning that any files saved during the operation of this code will be saved directly to the internal storage, not to the computer or a mSD card.
+- The internal storage of the camera has maybe only 100 kb of storage for saving files and 66 kb of RAM for processing files.  Higher-quality VGA JPEG files will exceed these capacities, causing the camera to throw an error and, often times, preventing the camera from operating normally until it is reset or power-cycled. 
+- The default image quality is "quality=50."  This typically yields 20 kb images, on average.  Images acquired directly from the IDE are of this quality.  The maximum quality that can be expected for VGA JPEG images is "quality=90."  This typically yields 90 kb images, on average.  The IDE display does not generate images of this quality.  To view "quality=90" images, you must first save the photo to a mSD card and then read the mSD card.  Quality levels beyond that tend to result in failed images.
 
 ## Camera Survey Discussion
 
