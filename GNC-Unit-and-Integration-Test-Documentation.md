@@ -114,3 +114,24 @@
   * Inputs:
   * Outputs:
   * Test Script/Function:
+
+** Magnetic Field Models **
+* **Location:** magnetic_field.cpp
+* get_magnetic_field
+  * Inputs:latitude (east), longitude, altitude (in km), year (must be at least 2015 and can use decimals), and order (degree of model)
+  * Outputs: Magnetic field vector in NED (North, East, Down) coordinate frame
+  * Test Script/Function: test_mag_field.py
+  * ___References:___ 
+    * MATLAB inspiration for model: https://www.mathworks.com/matlabcentral/fileexchange/34388-international-geomagnetic-reference-field-igrf-model?s_tid=mwa_osa_a
+* get_P_coefficients
+  * Inputs: cos(co-latitude), order
+  * Outputs: legendre polynomials
+* get_Pd_coefficients
+  * Inputs: legengre polynomials, cos(co-latitude), order
+  * Outputs: derivative of legendre polynomials
+* get_g_coefficients, get_h_coefficients, get_g_sv_coefficients, get_h_sv_coefficients
+  * Inputs: None
+  * Outputs: igrf coefficients up to order 10
+    * ___References:___ 
+    * Can download excel spreadsheet here: https://www.ngdc.noaa.gov/IAGA/vmod/igrf.html
+
