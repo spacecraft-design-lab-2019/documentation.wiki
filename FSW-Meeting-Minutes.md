@@ -1,6 +1,6 @@
 # Active Questions
 
-- **What is the intended architecture of the flight software?**  Infinite loop?
+- What is the intended architecture of the flight software?  Infinite loop?
   - Could be loop-run or interrupt-run
   - Interrupts are technically better, but start with loops to be sure it'll work
 - Which sensors should be running in Low-Power mode?  Which functions?
