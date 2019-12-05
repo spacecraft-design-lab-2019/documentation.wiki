@@ -1,8 +1,8 @@
 **Detumble Algorithms**
 * **Location:** detumble_algorithms.cpp
 * detumble_B_cross( omega, B, k)
-  * __Description:__ This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
-  * Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)
+  * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
+  * __Function Call:__ Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)
   * __Inputs:__ 
     * Angular rate, omega, 3x1 vector giving the rotation rate of the spacecraft in body coordinates [radians/second].  
     * Magnetic field, B, 3x1 vector giving the best estimate of the Earth's magnetic field, in body coordinates [nanoTesla]. 
