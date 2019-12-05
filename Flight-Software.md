@@ -20,8 +20,15 @@
   - Week #7: 
   - Week #11: A working hardware-in-the-loop simulation
 
-# Index
+# How to Run A HITL Simulation
+The simulator propagates an orbit on the computer, each time step of which is passed over serial as a list to the MCU. The MCU receives the list, processes it and then sends a list back to the simulator over serial. The MCU processing does not currently involve any of the GNC algorithms written in C++.
+1. You will need code from the flight-software and groundtruth-simulator repositories
+2. Move the .py scripts in `flight-software/board-side` to the MCU.
+3. Change line 127 in `computer-side.py` to your serial port device
+4. Reset the MCU (it has a 6 second delay before it starts running after a reset)
+5. Run `computer-side.py`
 
+# Index
 ## Outline of States
 1. Idle (Default State)
 2. Deployment/Post-Launch Delay
