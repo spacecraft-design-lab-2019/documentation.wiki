@@ -2,7 +2,7 @@
 * **Location:** detumble_algorithms.cpp
 * detumble_B_cross( omega, B, k)
   * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
-  * ___Input/Output Types:____ Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)
+  * ___Types:___ _Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)_
   * ___Inputs:___ 
     * Angular rate, omega, 3x1 vector giving the rotation rate of the spacecraft in body coordinates [radians/second].  
     * Magnetic field, B, 3x1 vector giving the best estimate of the Earth's magnetic field, in body coordinates [nanoTesla]. 
@@ -18,7 +18,7 @@
 
 * detumble_B_dot_bang_bang( B_dot, max_dipoles)
   * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_dot algorithm.
-  * ___Input/Output Types:____ Vector3d detumble_B_dot_bang_bang(Vector3d B_dot, Vector3d max_dipoles)
+  * ___Types:___ _Vector3d detumble_B_dot_bang_bang(Vector3d B_dot, Vector3d max_dipoles)_
   * ___Inputs:___ 
     * B_dot, 3x1 vector giving the time rate of change of the magnetic field, in spacecraft body coordinates, [nanoTesla/second]. It should be noted that nanoTesla/second are listed as the units here, but units of the measured magnetic field don't matter, as only the sign of the rate of change of the magnetic field is used in the bang-bang control law.
     * max_dipoles, 3x1 vector giving the maximum possible value of the magnetorquer dipole moments in each body coordinate direction [Amp-meters^2]
