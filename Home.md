@@ -26,6 +26,20 @@ Webpages that help you assemble your circuit boards
 ## Team 1: Flight Software
 <details>
 <summary> Flight Software </summary>
+<br>
+
+### Wiki Links:
+* [Active Questions](https://github.com/spacecraft-design-lab-2019/documentation/wiki/FSW-Meeting-Minutes#Active-Questions)
+* [Meeting Minutes](https://github.com/spacecraft-design-lab-2019/documentation/wiki/FSW-Meeting-Minutes#Meeting-Minutes)
+* [Flight Software](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Flight-Software)
+* [OpenMV Software](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Camera#OpenMV-Software-Hack)
+* [GNC Unit and Integration Test Documentation](https://github.com/spacecraft-design-lab-2019/documentation/wiki/GNC-Unit-and-Integration-Test-Documentation)
+
+### Repositories:
+* [Flight Software](https://github.com/spacecraft-design-lab-2019/flight-software)
+* [Groundtruth Simulator](https://github.com/spacecraft-design-lab-2019/groundtruth-simulator)
+* [OpenMV Camera Software](https://github.com/spacecraft-design-lab-2019/OpenMV_Camera/tree/master/Software)
+
 </details>
 
 ## Team 2: Structure & Mechanisms
