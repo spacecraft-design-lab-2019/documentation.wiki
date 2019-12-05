@@ -27,15 +27,26 @@
 <br>
 
 ![Image 1](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_142940.jpg)
-<br>
 
 <br>
 
-<br>
+![Image 2](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_142945.jpg)
 
 <br>
 
+![Image 3](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143001.jpg)
+
 <br>
+
+![Image 4](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143034.jpg)
+
+<br>
+
+![Image 5](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143103.jpg)
+
+<br>
+
+![Image 6](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143112.jpg)
 
 <br>
 
