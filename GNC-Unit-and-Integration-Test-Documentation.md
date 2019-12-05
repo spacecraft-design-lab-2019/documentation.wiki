@@ -1,17 +1,17 @@
 **Detumble Algorithms**
 * **Location:** detumble_algorithms.cpp
 * detumble_B_cross( omega, B, k)
-  * Description: This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
+  * __Description:__ This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
   * Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)
-  * Inputs: 
+  * __Inputs:__ 
     * Angular rate, omega, 3x1 vector giving the rotation rate of the spacecraft in body coordinates [radians/second].  
     * Magnetic field, B, 3x1 vector giving the best estimate of the Earth's magnetic field, in body coordinates [nanoTesla]. 
     * B_cross gain, k, scalar giving gain relating angular rate to the appropriate torque, units work out to [kg-m^2].
-  * Outputs:
+  * __Outputs:__
     * Torque, M, 3x1 vector in the body frame [N-m]. This torque opposes the angular rate vector given as an input.
-  * Test Script/Function:
-  * References: Avanzini and Giulietti
-  * TODO: 
+  * __Test Script/Function:__
+  * __References:__ Avanzini and Giulietti
+  * __TODO:__ 
     * Implement dipole saturation effects on output torque. (Paul DeTrempe, 12/4/2019).
     * Find the optimal gain, k, for our system. This may end up being a bang-bang control law (i.e. maximally actuate the dipoles in the direction given by the output torque). (Paul DeTrempe, 12/4/2019).
     * Create and use matrix describing dipole arrangement in torque calculation. (Paul DeTrempe, 12/4/2019).
