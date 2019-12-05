@@ -28,6 +28,13 @@ Webpages that help you assemble your circuit boards
 <summary> Flight Software </summary>
 <br>
 
+### Core Responsibilities:
+* Main flight software state machine
+* Spacecraft simulation (i.e., groundtruth simulator)
+* Sensor modeling & spoofing
+* Software-in-the-loop testing
+* Hardware-in-the-loop testing
+
 ### Wiki Links:
 * [Active Questions](https://github.com/spacecraft-design-lab-2019/documentation/wiki/FSW-Meeting-Minutes#Active-Questions)
 * [Meeting Minutes](https://github.com/spacecraft-design-lab-2019/documentation/wiki/FSW-Meeting-Minutes#Meeting-Minutes)
