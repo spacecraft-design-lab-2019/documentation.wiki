@@ -20,6 +20,10 @@
 - The internal storage of the camera has maybe only 100 kb of storage for saving files and 66 kb of RAM for processing files.  Higher-quality VGA JPEG files will exceed these capacities, causing the camera to throw an error and, often times, preventing the camera from operating normally until it is reset or power-cycled. 
 - The default image quality is "quality=50."  This typically yields 20 kb images, on average.  Images acquired directly from the IDE are of this quality.  The maximum quality that can be expected for VGA JPEG images is "quality=90."  This typically yields 90 kb images, on average.  The IDE display does not generate images of this quality.  To view "quality=90" images, you must first save the photo to a mSD card and then read the mSD card.  Quality levels beyond that tend to result in failed images.
 
+## Electrical Configuration
+
+- Photos will be added soon
+
 ## Camera Survey Discussion
 
 **Decision made to use OpenMV module**
