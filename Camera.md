@@ -48,8 +48,6 @@
 
 ![Image 6](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143112.jpg)
 
-<br>
-
 ## Camera Survey Discussion
 
 **Decision made to use OpenMV module**
