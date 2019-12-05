@@ -22,7 +22,22 @@
 
 ## Electrical Configuration
 
-- Photos will be added soon
+- Use these images to replicate the electrical configuration used to connect the OpenMV camera, the Feather M4 Express MCU, and the mSD card breakout board.
+
+<br>
+
+![Image 1](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_142940.jpg)
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
 
 ## Camera Survey Discussion
 
