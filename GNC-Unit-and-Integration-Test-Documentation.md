@@ -2,30 +2,30 @@
 * **Location:** detumble_algorithms.cpp
 * detumble_B_cross( omega, B, k)
   * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
-  * __Function Call:__ Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)
-  * __Inputs:__ 
+  * ___Input/Output Types:____ Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)
+  * ___Inputs:___ 
     * Angular rate, omega, 3x1 vector giving the rotation rate of the spacecraft in body coordinates [radians/second].  
     * Magnetic field, B, 3x1 vector giving the best estimate of the Earth's magnetic field, in body coordinates [nanoTesla]. 
     * B_cross gain, k, scalar giving gain relating angular rate to the appropriate torque, units work out to [kg-m^2].
-  * __Outputs:__
+  * ___Outputs:___
     * Torque, M, 3x1 vector in the body frame [N-m]. This torque opposes the angular rate vector given as an input.
-  * __Test Script/Function:__
-  * __References:__ Avanzini and Giulietti
-  * __TODO:__ 
+  * ___Test Script/Function:___
+  * ___References:___ Avanzini and Giulietti
+  * ___TODO:___ 
     * Implement dipole saturation effects on output torque. (Paul DeTrempe, 12/4/2019).
     * Find the optimal gain, k, for our system. This may end up being a bang-bang control law (i.e. maximally actuate the dipoles in the direction given by the output torque). (Paul DeTrempe, 12/4/2019).
     * Create and use matrix describing dipole arrangement in torque calculation. (Paul DeTrempe, 12/4/2019).
 
 * detumble_B_dot_bang_bang( B_dot, max_dipoles)
-* Description: This function calculates torque for detumbling a spacecraft based on the B_dot algorithm.
-  * Vector3d detumble_B_dot_bang_bang(Vector3d B_dot, Vector3d max_dipoles)
-  * Inputs: 
+  * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_dot algorithm.
+  * ___Input/Output Types:____ Vector3d detumble_B_dot_bang_bang(Vector3d B_dot, Vector3d max_dipoles)
+  * ___Inputs:___ 
     * B_dot, 3x1 vector giving the time rate of change of the magnetic field, in spacecraft body coordinates, [nanoTesla/second]. It should be noted that nanoTesla/second are listed as the units here, but units of the measured magnetic field don't matter, as only the sign of the rate of change of the magnetic field is used in the bang-bang control law.
     * max_dipoles, 3x1 vector giving the maximum possible value of the magnetorquer dipole moments in each body coordinate direction [Amp-meters^2]
-  * Outputs:
+  * ___Outputs:___
     * M, 3x1 vector in the body frame giving the commaned magnetic dipole moment [Amp-meters^2].
-  * Test Script/Function:
-  * References: Wertz, Fundamentals of Spacecraft Attitude Determination and Control, Equation 7.54
+  * ___Test Script/Function:___
+  * ___References:___ Wertz, Fundamentals of Spacecraft Attitude Determination and Control, Equation 7.54
 
 * get_bias_estimate
   * Inputs:
