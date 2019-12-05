@@ -116,7 +116,7 @@
   * Test Script/Function:
 
 **Magnetic Field Models**
-* **Location:** magnetic_field.cpp
+* **Location:** [magnetic_field.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/magnetic_field_models/cpp/magnetic_field.cpp)
 * get_magnetic_field(lat, lon, alt, year, order)
   * Inputs:latitude (east), longitude, altitude (in km), year (must be at least 2015 and can use decimals), and order (degree of model)
   * Outputs: Magnetic field vector in NED (North, East, Down) coordinate frame
