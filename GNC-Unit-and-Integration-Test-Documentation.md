@@ -1,5 +1,5 @@
 **Detumble Algorithms**
-* **Location:** detumble_algorithms.cpp
+* **Location:** [detumble_algorithms.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/detumble/cpp/detumble_algorithms.cpp)
 * detumble_B_cross( omega, B, k)
   * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_cross algorithm.
   * ___Types:___ _Vector3d detumble_B_cross(Vector3d omega, Vector3d B, double k)_
