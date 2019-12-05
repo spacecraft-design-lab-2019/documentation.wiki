@@ -79,13 +79,18 @@
   * Outputs:
   * Test Script/Function:
 
-** Attitude Dynamics & Kinematics **
+**Attitude Dynamics & Kinematics**
 
-* **Location:** euler_cpp.cpp
-* get_w_dot
-  * Inputs:
-  * Outputs:
-  * Test Script/Function:
+* **Location:** [euler_cpp.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/euler/cpp/euler_cpp.cpp)
+* [get_w_dot](https://github.com/spacecraft-design-lab-2019/GNC/blob/b0521d31c3d07047a0d82aeae50cd295ddcd8aa3/euler/cpp/euler_cpp.cpp#L25)
+  * ___Description:___ This function takes in applied torque, inertia matrix, and the current angular velocity to find the angular acceleration.
+  * ___Types:___ _Vector3d get_w_dot(Vector3d w, Vector3d M, MatrixXd I)_
+  * ___Inputs:___ 
+     * Angular velocity, &omega;, of the spacecraft in the BODY frame (rad/s)
+     * Applied Torques, M, about the spacecraft in the BODY frame (Nm)
+     * Inertia Matrix, I, about the rotation point (if the CM I should be diagonal) (kg*m^2)
+  * ___Outputs:___
+  * ___Test Script/Function:___
 * get_q_dot
   * Inputs:
   * Outputs:
