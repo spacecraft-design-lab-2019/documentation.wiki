@@ -1,6 +1,6 @@
 # Active Questions
 
-- Moved here.
+- Moved [here](https://github.com/spacecraft-design-lab-2019/documentation/wiki/FSW-Meeting-Minutes#Active-Questions).
 
 # Timeline
 
@@ -239,4 +239,4 @@ Links for editing (must be logged into Stanford Google Drive account and willing
 
 # Meeting Minutes
 
-- Moved here.
+- Moved [here](https://github.com/spacecraft-design-lab-2019/documentation/wiki/FSW-Meeting-Minutes#Meeting-Minutes).
