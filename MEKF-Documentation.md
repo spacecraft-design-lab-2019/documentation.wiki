@@ -2,8 +2,8 @@
 
 Different versions of the MEKF residing in 3 folders - (1) is the relevant code for the sim
 1.  **GNC/MEKF/MEKF_cpp** - C++ MEKF, wrapped in pybind, to be implemented within the Simulator. Note: build this with CMake to access necessary C++ modules for sim. 
-2.  **GNC/MEKF/MEKF_py** - python implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code
-3.  **GNC/MEKF/MEKF_C** - C++ implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code.
+2.  **GNC/MEKF/MEKF_py** - python implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code. Can easily compare against MEKF_truth.mat from MEKF Starter Code in GNC/
+3.  **GNC/MEKF/MEKF_C** - C++ implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code. Can easily compare against MEKF_truth.mat from MEKF Starter Code in GNC/
 
 MEKF is initialized with two unit vectors (sun & magnetometer) using TRIAD
 
