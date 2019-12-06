@@ -94,7 +94,7 @@
   * ___Method:___ Euler Equations with an applied torque.
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L106)
   * ___References:___ Wertz
-* get_q_dot
+* [get_q_dot](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L49)
   * ___Description:___ This function takes in a quaternion and the current angular velocity to return the derivative of the quaternion.
   * ___Types:___ _Vector4d get_q_dot(Vector4d q, Vector3d w)_
   * ___Inputs:___ 
@@ -105,7 +105,7 @@
   * __Method:__ Kinematic equations for the quaternion
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L116)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf)
-* get_attitude_derivative
+* [get_attitude_derivative](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L70)
   * ___Description:___ This function takes in the current state, applied torques, and inertia matrix to return the derivative of the state.
   * ___Types:___ _VectorXd get_attitude_derivative(VectorXd x, Vector3d M, MatrixXd I)_
   * ___Inputs:___ 
@@ -117,7 +117,7 @@
   * __Method:__ Kinematic equations for the quaternion and Euler equations for the angular velocity. Uses the two functions above.
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L125)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf) and Wertz
-* Lq
+* [Lq](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L99)
   * ___Description:___ This function takes in a quaternion and returns the left multiply matrix for quaternion multiplication
   * ___Types:___ _MatrixXd Lq(Vector4d q)_
   * ___Inputs:___ 
@@ -127,7 +127,7 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L116)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf)
-* Rq
+* [Rq](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L121)
   * ___Description:___ This function takes in a quaternion and returns the right multiply matrix for quaternion multiplication
   * ___Types:___ _MatrixXd Rq(Vector4d q)_
   * ___Inputs:___ 
@@ -137,7 +137,7 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L116)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf)
-* hat
+* [hat](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L143)
   * ___Description:___ Takes in vector (3x1) and returns the skew symmetric matrix
   * ___Types:___ _MatrixXd hat(Vector3d w)_
   * ___Inputs:___ 
@@ -147,7 +147,7 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L20)
   * __References:__ Linear Algebra
-* rotate_vec
+* [rotate_vec](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L164)
   * ___Description:___ This function takes in a quaternion and a vector (3x1) in the BODY frame and rotates it to the INERTIAL frame
   * ___Types:___ _Vector3d rotate_vec(Vector3d xb, Vector4d q)_
   * ___Inputs:___ 
@@ -158,7 +158,7 @@
   * __Method:__ Quaternion rotation using Left and Right matrices
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L20)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf)
-* get_inverse_quaternion
+* [get_inverse_quaternion](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L176)
   * ___Description:___ This function takes in a quaternion and returns the inverse quaternion
   * ___Types:___ _Vector4d get_inverse_quaternion(Vector4d q)_
   * ___Inputs:___ 
@@ -168,7 +168,7 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L79)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf)
-  
+
 **Magnetic Field Models**
 * **Location:** [magnetic_field.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/magnetic_field_models/cpp/magnetic_field.cpp)
 * get_magnetic_field(lat, lon, alt, year, order)
