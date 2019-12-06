@@ -136,5 +136,9 @@ Collaborate with the Mechanics Team on...
 </details>
 
 ## Team 5: GNC
+<details>
 *  [Documentation Wiki](https://github.com/spacecraft-design-lab-2019/documentation/wiki/GNC-Unit-and-Integration-Test-Documentation)
 
+## MEKF Documentation
+* [MEKF Wiki](https://github.com/spacecraft-design-lab-2019/documentation/wiki/MEKF-Documentation)
+</details>
