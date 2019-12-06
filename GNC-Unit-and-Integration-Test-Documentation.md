@@ -24,7 +24,7 @@
     * max_dipoles, 3x1 vector giving the maximum possible value of the magnetorquer dipole moments in each body coordinate direction [Amp-meters^2]
   * ___Outputs:___
     * M, 3x1 vector in the body frame giving the commaned magnetic dipole moment [Amp-meters^2].
-  * ___Test Script/Function:___ example_orbit_prop_detumble.py
+  * ___Test Script/Function:___ [example_orbit_prop_detumble.py](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/example_orbit_prop_detumble.py)
   * ___References:___ Wertz, Fundamentals of Spacecraft Attitude Determination and Control, Equation 7.54
 
 * [get_bias_estimate](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/detumble/cpp/detumble_algorithms.cpp#L117)( B_mat)
