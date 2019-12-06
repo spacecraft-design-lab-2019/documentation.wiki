@@ -7,7 +7,7 @@ Different versions of the MEKF residing in 3 folders - (1) is the relevant code 
 
 MEKF is initialized with two unit vectors (sun & magnetometer) using TRIAD
 
-**MEKF Variables:** (all are of type Eigen::MatrixXd)
+**MEKF Variables:** (all are of type Eigen::MatrixXd if C++ or numpy.array if Python)
 
          xn - predicted state (mu_k+1|k)
 
