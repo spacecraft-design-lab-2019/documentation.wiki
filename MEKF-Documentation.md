@@ -5,6 +5,8 @@ Different versions of the MEKF residing in 3 folders - (1) is the relevant code 
 2.  **GNC/MEKF/MEKF_py** - python implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code
 3.  **GNC/MEKF/MEKF_C** - C++ implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code.
 
+MEKF is initialized with two unit vectors (sun & magnetometer) using TRIAD
+
 **MEKF Variables:** (all are of type Eigen::MatrixXd)
 
          xn - predicted state (mu_k+1|k)
@@ -22,5 +24,16 @@ Different versions of the MEKF residing in 3 folders - (1) is the relevant code 
          rB - vector measurement in body frame
 
 **MEKF Methods:**
-        * predict(xk,w,dt,xn,A);
+
+        predict(xk,w,dt,xn,A): xk - state at current time, w - measured body rate, rest - above. 
+
+        measurement(xn,rN,rB,R,C): R - ECI2Body DCM, C - MEKF C Matrix (see notes for more detail)
+
+        Innovation(R, rN, rB, Pn, V, C, z, S): z - innovation, S - MEKF S Matrix (see notes for more detail)
+
+        L: Kalman Gain
+
+        update(L,z,xn,Pn,V,C,xk,Pk): returns estimated state and covariance at next step
+
+
 
