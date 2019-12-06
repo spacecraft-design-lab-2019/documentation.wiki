@@ -6,12 +6,19 @@ Different versions of the MEKF residing in 3 folders - (1) is the relevant code 
 3.  **GNC/MEKF/MEKF_C** - C++ implementation of MEKF that can be ran independent of sim. Runs on test data from MEKF starter code.
 
 **MEKF Variables:** (all are of type Eigen::MatrixXd)
+
          * xn - predicted state (mu_k+1|k)
+
          * Pn - predicted covariance (sigma_k+1|k)
+
          * A - linearized state transition matrix
+
          * W - process noise covariance
+
          * V - measurement noise covariance
+
          * rN - vector measurement in newtonian frame
+
          * rB - vector measurement in body frame
 
 **MEKF Methods:**
