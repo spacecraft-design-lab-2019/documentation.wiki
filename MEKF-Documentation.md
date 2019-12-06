@@ -1,1 +1,1 @@
-[Zac's MEKF Notes](github.com/spacecraft-design-lab-2019/notes/MEKF notes)
+[Zac's MEKF Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/MEKF%20Notes.pdf)
