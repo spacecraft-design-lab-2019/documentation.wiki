@@ -9,7 +9,7 @@
     * B_cross gain, k, scalar giving gain relating angular rate to the appropriate torque, units work out to [kg-m^2].
   * ___Outputs:___
     * Torque, M, 3x1 vector in the body frame [N-m]. This torque opposes the angular rate vector given as an input.
-  * ___Test Script/Function:___
+  * ___Test Script/Function:___ [verify_B_cross.py](https://github.com/spacecraft-design-lab-2019/groundtruth-simulator/blob/master/Simulator/verify_B_cross.py)
   * ___References:___ Avanzini and Giulietti
   * ___TODO:___ 
     * Implement dipole saturation effects on output torque. (Paul DeTrempe, 12/4/2019).
