@@ -86,15 +86,24 @@
   * ___Description:___ This function takes in applied torque, inertia matrix, and the current angular velocity to find the angular acceleration.
   * ___Types:___ _Vector3d get_w_dot(Vector3d w, Vector3d M, MatrixXd I)_
   * ___Inputs:___ 
-     * Angular velocity, &omega;, of the spacecraft in the BODY frame (rad/s)
-     * Applied Torques, M, about the spacecraft in the BODY frame (Nm)
-     * Inertia Matrix, I, about the rotation point (if the CM I should be diagonal) (kg*m^2)
+    * Angular velocity, &omega;, of the spacecraft in the BODY frame (rad/s)
+    * Applied Torques, M, about the spacecraft in the BODY frame (Nm)
+    * Inertia Matrix, I, about the rotation point (if the CM I should be diagonal) (kg*m^2)
   * ___Outputs:___
-  * ___Test Script/Function:___
+    * Angular Acceleration, &alpha;, of the spacecraft in the BODY frame (rad/s^2)
+  * ___Method:___ Euler Equations with an applied torque.
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L106)
+  * ___References:___ Wertz
 * get_q_dot
-  * Inputs:
-  * Outputs:
-  * Test Script/Function:
+  * ___Description:___ This function takes in a quaternion and the current angular velocity to return the derivative of the quaternion.
+  * ___Types:___ _Vector4d get_q_dot(Vector4d q, Vector3d w)_
+  * ___Inputs:___ 
+    * Quaternion, q, scalar first, representing a rotation from BODY to INERTIAL
+    * Angular velocity, &omega;, of the spacecraft in the BODY frame (rad/s)
+  * ___Outputs:___
+    * qdot, derivative of the quaternion state
+  * __Method:__ 
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L116)
 * get_attitude_derivative
   * Inputs:
   * Outputs:
@@ -119,7 +128,6 @@
   * Inputs:
   * Outputs:
   * Test Script/Function:
-
 **Magnetic Field Models**
 * **Location:** [magnetic_field.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/magnetic_field_models/cpp/magnetic_field.cpp)
 * get_magnetic_field(lat, lon, alt, year, order)
@@ -139,4 +147,3 @@
   * Outputs: igrf coefficients up to order 10
     * ___References:___ 
      * Can download excel spreadsheet here: https://www.ngdc.noaa.gov/IAGA/vmod/igrf.html
-
