@@ -115,7 +115,7 @@
   * ___Outputs:___
     * xdot, derivative of the state
   * __Method:__ Kinematic equations for the quaternion and Euler equations for the angular velocity. Uses the two functions above.
-  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L125)
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/test/test_euler_quat.py#L125)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf) and Wertz
 * Lq
   * ___Description:___ This function takes in a quaternion and returns the left multiply matrix for quaternion multiplication
