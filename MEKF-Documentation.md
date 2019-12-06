@@ -31,9 +31,7 @@ MEKF is initialized with two unit vectors (sun & magnetometer) using TRIAD
 
         Innovation(R, rN, rB, Pn, V, C, z, S): z - innovation, S - MEKF S Matrix (see notes for more detail)
 
-        L: Kalman Gain
-
-        update(L,z,xn,Pn,V,C,xk,Pk): returns estimated state and covariance at next step
+        update(L,z,xn,Pn,V,C,xk,Pk): L - Kalman Gain. Returns estimated state and covariance at next step
 
 
 
