@@ -16,7 +16,7 @@
     * Find the optimal gain, k, for our system. This may end up being a bang-bang control law (i.e. maximally actuate the dipoles in the direction given by the output torque). (Paul DeTrempe, 12/4/2019).
     * Create and use matrix describing dipole arrangement in torque calculation. (Paul DeTrempe, 12/4/2019).
 
-* detumble_B_dot_bang_bang( B_dot, max_dipoles)
+* [detumble_B_dot_bang_bang](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/detumble/cpp/detumble_algorithms.cpp#L70)( B_dot, max_dipoles)
   * ___Description:___ This function calculates torque for detumbling a spacecraft based on the B_dot algorithm.
   * ___Types:___ _Vector3d detumble_B_dot_bang_bang(Vector3d B_dot, Vector3d max_dipoles)_
   * ___Inputs:___ 
@@ -27,7 +27,7 @@
   * ___Test Script/Function:___
   * ___References:___ Wertz, Fundamentals of Spacecraft Attitude Determination and Control, Equation 7.54
 
-* get_bias_estimate( B_mat)
+* [get_bias_estimate](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/detumble/cpp/detumble_algorithms.cpp#L117)( B_mat)
   * ___Description:___ Takes in a time history of the measured magnetic field and returns an estimate of the magnetometer bias.
   * ___Types:___ _Vector3d get_bias_estimate(MatrixXd B_mat)_
   * ___Inputs:___ 
@@ -42,7 +42,7 @@
   * ___TODO:___ Add ability to optionally return orientation and dimensions of ellipsoid for estimation of T matrix (combined scaling and misallignment errors). This was left out as it is assumed that T matrix estimation can be performed before launch and will not change on orbit. (Paul DeTrempe 12/4/2019).
     
 
-* get_B_dot( B<sub>1</sub>, B<sub>2</sub>, &delta;t)
+* [get_B_dot](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/detumble/cpp/detumble_algorithms.cpp#L197)( B<sub>1</sub>, B<sub>2</sub>, &delta;t)
   * ___Description:___ Estimates the time rate of change of the magnetic field.
   * ___Types:___ _Vector3d get_B_dot(Vector3d B1, Vector3d B2, double dt)_
   * ___Inputs:___ 
