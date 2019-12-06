@@ -35,7 +35,7 @@
   * ___Outputs:___
     * bias, 3x1 vector of the estimate of the magnetometer bias.
   * ___Method:___ This function uses a least square fit of the parameters of an ellipsoid. The bias is estimated as the coordinates of the center of that ellipsoid. For more details, please see the references.
-  * ___Test Script/Function:___
+  * ___Test Script/Function:___ [test_detumble_algorithms.py](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/detumble/test/test_detumble_algorithms.py), verify_magnetometer_bias_estimation.py
   * ___References:___ 
     * Ellipsoid fit, MATLAB stack exchange: https://www.mathworks.com/matlabcentral/fileexchange/24693-ellipsoid-fit
     * LEAST SQUARES FITTING OF ELLIPSOID USING ORTHOGONAL DISTANCES: http://dx.doi.org/10.1590/S1982-21702015000200019 (Note, this function uses the non-iterative method described in section 4 of the listed paper).
