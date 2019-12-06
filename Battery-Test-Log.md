@@ -13,6 +13,9 @@
 |10|19/11/25-27|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h13min 110mAh </li><li> Discharge: 2h16min 145mAh </li></ul>|
 |11|19/11/28-30|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h25min 120mAh </li><li> Discharge: min mAh </li></ul>|
 
+* Balanced with 1317-2 for parallel testing
+* Battery punctured somehow between 12/4 and 12/5/19, removed from testing
+
 ## Battery 1317-2
 |Test Number|Date|Objective|Parameters|Notes|
 |-|-|-|-|-|
@@ -22,6 +25,22 @@
 |4|19/11/22|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h17min 109mAh </li><li> Discharge: 2h06min 130mAh </li></ul>|
 |5|19/11/25-27|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h15min 111mAh </li><li> Discharge: 2h01min 142mAh </li></ul>|
 |6|19/11/28-30|Vacuum Cycle|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Charge: 1h24min 118mAh </li><li> Discharge: 2h11min 128mAh </li></ul>|
+
+* Balanced with 1317-1 for parallel testing
+
+## Batteries 1317-3/4
+|Test Number|Date|Objective|Parameters|Notes|
+|-|-|-|-|-|
+
+* Balancing passively with 10kOhm resistor as of 12/5/19
+* Mounted in battery test box with thermistor cutouts on 12/5/19
+
+## Batteries 1570-1/2
+|Test Number|Date|Objective|Parameters|Notes|
+|-|-|-|-|-|
+* Soldered in parallel to common XT60 connector on 12/4/19
+* Mounted in battery test box with thermistor cutouts on 12/4/19
+* Awaiting vacuum testing while 1317-3/4 balance
 
 ## Notes
 ### 11/11/19 13:00 - Wear-In 1
