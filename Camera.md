@@ -51,6 +51,8 @@
 ![Image 6](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143112.jpg)
 
 ## Camera Survey Discussion
+* Issue can be found here:
+https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 
 **Decision made to base the design on the OpenMV4 board**
 * Uses OV7725-28 VGA IC (meets image quality requirements)
@@ -61,14 +63,11 @@
 * Camera mounting system takes up more space than older MV3 board (full comparison below)
 * Has headers for peripherals which are un-needed.
 
-* All camera info including eagle CAD files and datasheets are here:
+* All OpenMV4 camera info including eagle CAD files and datasheets are here:
 https://openmv.io/collections/cams/products/openmv-cam-h7
 
-* GitHub here:
+* OpenMV GitHub is here:
 https://github.com/openmv
-
-* Issue can be found here:
-https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 
 **Comparison between new OpenMV4 (OpenMV H7) & previous model OpenMV3 (OpenMV F7):**
 * OpenMV4 is more readily available.
