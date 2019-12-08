@@ -1,5 +1,5 @@
 ## Camera Module
-* Based on OpenMV4 board
+* Based on OpenMV4 board https://openmv.io/collections/products/products/openmv-cam-h7
 * OpenMV's run micro-python
 * The standard boards are too large. Had to rearrange the PCB aiming for a smaller footprint specified by the mechanical team.
 * Uses STM32 Cortex-M7 (216MHz) MCU
@@ -52,8 +52,14 @@
 
 ## Camera Survey Discussion
 
-**Decision made to use OpenMV module**
-* OpenMV4 with OV7725-28 IC
+**Decision made to base the design on the OpenMV4 board**
+* Uses OV7725-28 VGA IC (meets image quality requirements)
+* Runs micro-python (similar to circuit python used for the flight software)
+* Has firmware which includes ANN machine learning functionalities
+
+* Standard layout is unsuitable for the Satellite.
+* Camera mounting system takes up more space than older MV3 board (full comparison below)
+* Has headers for peripherals which are un-needed.
 
 * All camera info including eagle CAD files and datasheets are here:
 https://openmv.io/collections/cams/products/openmv-cam-h7
@@ -64,8 +70,7 @@ https://github.com/openmv
 * Issue can be found here:
 https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 
-
-**Comaprison between new OpenMV4 (OpenMV H7) & previous model OpenMV3 (OpenMV F7):**
+**Comparison between new OpenMV4 (OpenMV H7) & previous model OpenMV3 (OpenMV F7):**
 * OpenMV4 is more readily available.
 * MV3 has camera chip mounted directly to main PCB, MV4 uses a connector to an auxiliary chip with the camera mounted on it (google images explains this better). This wastes a lot of space but the OV7725 IC's are hard to find by themselves (Eventually managed to source through Arrow but had already scrapped the design). 
 Easier to just pull the auxiliary camera chip off MV4 and design our camera board with connector.
@@ -77,7 +82,7 @@ Easier to just pull the auxiliary camera chip off MV4 and design our camera boar
 * H7: 620mA max current draw from VDD (140mA max drawn by I/O's)
 * F7: 420mA max current draw from VDD (120mA max drawn by I/O's)
 
-**Power Regulator**
+* Power Regulator setup is different
 * MV4 uses two regulators:
 * PAM2305 (+/- 3%) for VCC
 * TPSZ31 (+/- 1%) for VDDA (camera connected to both VCC and VDDA)  
