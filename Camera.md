@@ -1,12 +1,18 @@
-# OpenMV Software Hack
+## Camera Module
+* Based on OpenMV4 board
+* OpenMV's run micro-python
+* The standard boards are too large. Had to rearrange the PCB aiming for a smaller footprint specified by the mechanical team.
+* Uses STM32 Cortex-M7 (216MHz) MCU
+* Interfaces with the main board through SPI and a 10 pin flat flex connector
 
-## Some Notes
+## Resolution and File type
 - Camera runs QVGA (320x240) by default
 - Mission requires at least VGA (640x480) resolution
 - Camera compatible with VGA, but experiences FPS slowdown on the order of 5x
 - Probably not a problem for a once-per-orbit picture, but don't use it as a webcam
 - JPEG is the only file format supported for VGA resolution
-- MV3 has camera chip mounted directly to PCB, MV4/H7 uses a connector to an auxiliary chip. This wastes a lot of space so the new layout should incorporate the V3 direct mount design
+
+
 
 ## Tribal Knowledge
 - If the red LED blinks three times quickly, that means an error has occurred.  If the active program involves some sort of communication protocol (e.g., SPI), it may just mean that a read() function has timed out.  Either way, try again, or try debugging.
@@ -62,13 +68,14 @@ https://github.com/openmv
 Issue can be found here:
 https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 
-* Already compatible with circuit python
-* Need to rearrange pcb, aiming for smaller (35mm x 35mm) footprint
-* Has STM32 Cortex-M7 (216MHz) MCU on chip, will need to be interfaced with main MCU
+
 
 **OpenMV4 vs MV3:**
-* OpenMV4 is more readily available. 
-* Primary difference is MV4 uses STM32H7 MCU vs SM32F7 for MV3
+* OpenMV4 is more readily available.
+* MV3 has camera chip mounted directly to PCB, MV4 uses a connector to an auxiliary chip with the camera mounted on it (google images explains this better). This wastes a lot of space but the OV7725 IC's are hard to find by themselves (Eventually managed to source through Arrow but had already scrapped the design). 
+Easier to just pull the auxiliary camera chip off MV4 and design our camera board with connector.
+* Another difference is MV4 uses STM32H7 MCU vs SM32F7 for MV3
+* MV4 also mounts camera on auxiliary chip which attaches to the main board with a connector (MV3 camera is directly mounted)
 * H7 is a higher performance chip (400MHz)
 * Power consumption for H7 appears to be higher according to datasheet
 * [F7 datasheet](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwjeyMeK1YXlAhWDhJ4KHRj0DZkQFjAAegQIABAC&url=https%3A%2F%2Fwww.st.com%2Fresource%2Fen%2Fdatasheet%2Fstm32f765bg.pdf&usg=AOvVaw2PAmlO8FtcsSJfFrdQJxoj)
@@ -82,6 +89,8 @@ https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 * TPSZ31 (+/- 1%) for VDDA (camera connected to both VCC and VDDA)  
 * MV3 just uses one: BD33IA (+/- 1%) for VCC (Camera is only connected to VCC)
 
+
+## OpenMV3 vs MV4
 
 
 
