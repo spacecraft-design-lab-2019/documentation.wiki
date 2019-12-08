@@ -3,7 +3,8 @@
 * OpenMV's run micro-python
 * The standard boards are too large. Had to rearrange the PCB aiming for a smaller footprint specified by the mechanical team.
 * Uses STM32 Cortex-M7 (216MHz) MCU
-* Interfaces with the main board through SPI and a 10 pin flat flex connector
+* Interfaces with the satellite's main board through SPI and a 10 pin flat flex connector
+* The primary voltage regulator's enable pin is also hooked up to the main board through the flat flex. Allows the main board to turn the camera board on and off
 * Image sensor is OV7725-28 (these are hard to source, we decided to harvest from OpenMV boards)
 
 ## Resolution and File type
@@ -51,9 +52,6 @@
 ![Image 6](https://raw.githubusercontent.com/spacecraft-design-lab-2019/OpenMV_Camera/master/Software/Electrical%20Configuration/20191205_143112.jpg)
 
 ## Camera Survey Discussion
-* Issue can be found here:
-https://github.com/spacecraft-design-lab-2019/documentation/issues/12
-
 **Decision made to base the design on the OpenMV4 board**
 * Uses OV7725-28 VGA IC (meets image quality requirements)
 * Runs micro-python (similar to circuit python used for the flight software)
@@ -68,6 +66,9 @@ https://openmv.io/collections/cams/products/openmv-cam-h7
 
 * OpenMV GitHub is here:
 https://github.com/openmv
+
+* First prototype GitHub issue can be found here:
+https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 
 **Comparison between new OpenMV4 (OpenMV H7) & previous model OpenMV3 (OpenMV F7):**
 * OpenMV4 is more readily available.
