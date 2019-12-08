@@ -3,7 +3,7 @@
 * Repo for design is here https://github.com/spacecraft-design-lab-2019/OpenMV_Camera
 * Based on OpenMV4 board design https://openmv.io/collections/products/products/openmv-cam-h7
 * Uses the OpenMV4 firmware
-* The standard designs of these boards are too large. Had to rearrange the PCB aiming for a smaller footprint specified by the mechanical team.
+* The standard design of these boards is too large. Had to rearrange the PCB aiming for a smaller footprint specified by the mechanical team.
 * Runs micro-python
 * Uses STM32 Cortex-M7 (216MHz) MCU
 * Interfaces with the satellite's main board through SPI and a 10 pin flat flex connector
