@@ -4,17 +4,13 @@
 * The standard boards are too large. Had to rearrange the PCB aiming for a smaller footprint specified by the mechanical team.
 * Uses STM32 Cortex-M7 (216MHz) MCU
 * Interfaces with the main board through SPI and a 10 pin flat flex connector
+* Image sensor is OV7725-28 (these are hard to source, we decided to harvest from OpenMV boards)
 
 ## Resolution and File type
-- Camera runs QVGA (320x240) by default
-- Mission requires at least VGA (640x480) resolution
-- Camera compatible with VGA, but experiences FPS slowdown on the order of 5x
-- Probably not a problem for a once-per-orbit picture, but don't use it as a webcam
+- Camera can take VGA (640x480) 16-bit RGB565 images at 60 FPS
 - JPEG is the only file format supported for VGA resolution
 
-
-
-## Tribal Knowledge
+## Tribal Knowledge (Running the camera)
 - If the red LED blinks three times quickly, that means an error has occurred.  If the active program involves some sort of communication protocol (e.g., SPI), it may just mean that a read() function has timed out.  Either way, try again, or try debugging.
 - The [OpenMV IDE](https://openmv.io/pages/download) is not necessary for operating the camera but is very helpful.  It contains many example codes to help you get started, as well as a terminal for viewing code outputs and a visual display to view pictures as soon as they are taken.  In addition, if a camera ever "bricks," the IDE will automatically detect this and allow you to re-flash the firmware with a click of a button.  However, if you are willing to forego these benefits, you can simply edit the camera's main.py in some sort of text editor.
 - Please make sure that the camera is connected to ground whenever it is connected to any other hardware (besides a computer).  This is an easy way to avoid bugs in your electrical configuration.
@@ -57,25 +53,23 @@
 ## Camera Survey Discussion
 
 **Decision made to use OpenMV module**
-* OpenMV4 with camera module OV7715-M7
+* OpenMV4 with OV7725-28 IC
 
-All camera info including eagle CAD files and datasheets are here:
+* All camera info including eagle CAD files and datasheets are here:
 https://openmv.io/collections/cams/products/openmv-cam-h7
 
-GitHub here:
+* GitHub here:
 https://github.com/openmv
 
-Issue can be found here:
+* Issue can be found here:
 https://github.com/spacecraft-design-lab-2019/documentation/issues/12
 
 
-
-**OpenMV4 vs MV3:**
+**Comaprison between new OpenMV4 (OpenMV H7) & previous model OpenMV3 (OpenMV F7):**
 * OpenMV4 is more readily available.
-* MV3 has camera chip mounted directly to PCB, MV4 uses a connector to an auxiliary chip with the camera mounted on it (google images explains this better). This wastes a lot of space but the OV7725 IC's are hard to find by themselves (Eventually managed to source through Arrow but had already scrapped the design). 
+* MV3 has camera chip mounted directly to main PCB, MV4 uses a connector to an auxiliary chip with the camera mounted on it (google images explains this better). This wastes a lot of space but the OV7725 IC's are hard to find by themselves (Eventually managed to source through Arrow but had already scrapped the design). 
 Easier to just pull the auxiliary camera chip off MV4 and design our camera board with connector.
 * Another difference is MV4 uses STM32H7 MCU vs SM32F7 for MV3
-* MV4 also mounts camera on auxiliary chip which attaches to the main board with a connector (MV3 camera is directly mounted)
 * H7 is a higher performance chip (400MHz)
 * Power consumption for H7 appears to be higher according to datasheet
 * [F7 datasheet](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwjeyMeK1YXlAhWDhJ4KHRj0DZkQFjAAegQIABAC&url=https%3A%2F%2Fwww.st.com%2Fresource%2Fen%2Fdatasheet%2Fstm32f765bg.pdf&usg=AOvVaw2PAmlO8FtcsSJfFrdQJxoj)
@@ -88,9 +82,6 @@ Easier to just pull the auxiliary camera chip off MV4 and design our camera boar
 * PAM2305 (+/- 3%) for VCC
 * TPSZ31 (+/- 1%) for VDDA (camera connected to both VCC and VDDA)  
 * MV3 just uses one: BD33IA (+/- 1%) for VCC (Camera is only connected to VCC)
-
-
-## OpenMV3 vs MV4
 
 
 
