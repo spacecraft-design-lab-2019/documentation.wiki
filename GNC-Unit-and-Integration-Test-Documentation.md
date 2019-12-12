@@ -174,7 +174,7 @@
 * get_magnetic_field(lat, lon, alt, year, order)
   * Inputs:latitude (east), longitude, altitude (in km), year (must be at least 2015 and can use decimals), and order (degree of model)
   * Outputs: Magnetic field vector in NED (North, East, Down) coordinate frame
-  * Test Script/Function: test_mag_field.py
+  * Test Script/Function: [test_mag_field.py](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/magnetic_field_models/test/test_mag_field.py)
   * ___References:___ 
     * MATLAB inspiration for model: https://www.mathworks.com/matlabcentral/fileexchange/34388-international-geomagnetic-reference-field-igrf-model?s_tid=mwa_osa_a
 * get_P_coefficients(x, order)
