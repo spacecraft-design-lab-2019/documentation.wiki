@@ -140,6 +140,8 @@ Collaborate with the Mechanics Team on...
 <summary>GNC</summary>
 <br>
 
+### VM and Pybind
+* [VM and Pybind Help](https://github.com/spacecraft-design-lab-2019/documentation/wiki/GNC-VM-Overview)
 ### GitHub Actions
 * [GitHub actions introduction for our repositories](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Github-Actions-Introduction)
 ### Code Documentation
