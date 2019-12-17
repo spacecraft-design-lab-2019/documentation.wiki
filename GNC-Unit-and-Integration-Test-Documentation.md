@@ -346,7 +346,23 @@
 ---
 ---
 
+**TRIAD - [deterministic_ad.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/TRIAD/cpp/deterministic_ad.cpp)**
 
+  * ```cpp 
+    triad_ad(MatrixXd M, MatrixXd V) -> MatrixXd
+    ```
+  
+    * From 3xn measurements matrix (in BODY frame), `M`, and 3xn modelled vectors matrix (in INERTIAL frame), `V`, computes the rotation matrix from INERTIAL to BODY. 
+    * Vectors in `M` and `V` should be unit vectors and columns should correspond.
+      * Example: Column 1 in `M` is the unit vector to the Sun given by the Sun Sensor in the BODY frame and Column 1 in `V` should be the predicted unit vector to the Sun in the INERTIAL frame.
+  
+    * ##### Test: [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/TRIAD/test/test_triad.py)
+    * ##### References: 
+      * 279C Notes
+
+
+---
+---
 
 
 
