@@ -193,7 +193,7 @@
 * **Location:** [sun_utils.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/util_funcs/cpp/sun_utils.cpp)
 * [sun_position](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/sun_utils.cpp#L25)(MJD)
   * ___Description:___ This function takes in a MJD and returns the position of the Sun in ECI
-  * ___Types:___ VectorXd sun_position(double MJD)_
+  * ___Types:___ _VectorXd sun_position(double MJD)_
   * ___Inputs:___ 
     * MJD, mean Julian date
   * ___Outputs:___
@@ -203,7 +203,7 @@
   * __References:__ Montenbruck and Gill
 * [sat_sun_vect](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/sun_utils.cpp#L25)(r, MJD)
   * ___Description:___ This function takes in the position of the satellite in ECI and a MJD to return the unit vector from the satellite to the Sun in ECI.
-  * ___Types:___ VectorXd sun_position(double MJD)_
+  * ___Types:___ _VectorXd sat_sun_vect(VectorXd r, double MJD)_
   * ___Inputs:___ 
     * r, position of the satellite in ECI
     * MJD, mean Julian date
@@ -212,3 +212,39 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_sun_functions.py#L32)
   * __References:__ Montenbruck and Gill
+
+**Frame Conversion Functions**
+* **Location:** [frame_conversions.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/util_funcs/cpp/frame_conversions.cpp)
+* [eci2ecef](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/frame_conversions.cpp#L22)(GMST)
+  * ___Description:___ Rotation matrix from ECI to ECEF coordinates given the GMST
+  * ___Types:___ _MatrixXd eci2ecef(double GMST)_
+  * ___Inputs:___ 
+    * GMST, Greenwich Mean Sidereal Time, (rad) (0, 2&pi;)
+  * ___Outputs:___
+    * R, rotation matrix from ECI to ECEF
+  * __Method:__ N/A
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_frame_conversions.py#L17)
+  * __References:__ Rotation matrix about z-axis
+* [ecef2enu](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/frame_conversions.cpp#L38)(lat, lon)
+  * ___Description:___ Rotation matrix from ECEF to ENU coordinates given the lat and long of the satellite
+  * ___Types:___ _MatrixXd ecef2enu(double lat, double lon)_
+  * ___Inputs:___ 
+    * lat, geocentric latitude, in radians
+    * lon, longitude, in radians
+  * ___Outputs:___
+    * R, rotation matrix from ECEF to ENU frame
+  * __Method:__ N/A
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_frame_conversions.py#L37)
+  * __References:__ Derived
+* [ecef2lla](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/frame_conversions.cpp#L60)(r)
+  * ___Description:___ Gives longitude, latitude, and altitude from ECEF position vector
+  * ___Types:___ _(double, double, double) ecef2lla(Vector3d r)_
+  * ___Inputs:___ 
+    * r, position vector in ECEF
+  * ___Outputs:___
+    * lat, geocentric latitude, (rad)
+    * lon, longitude, (rad)
+    * alt, altitude (km)
+  * __Method:__ N/A
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_frame_conversions.py#L55)
+  * __References:__ Derived
