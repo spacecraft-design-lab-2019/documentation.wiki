@@ -97,7 +97,7 @@ The last thing the action does is comment on the pull request reminding the crea
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-**Expected Results for FSW Folder**
+## **Pull Request on groundtruth-simulator repo instructions**
 All the push behavior is the same as the GNC folder. 
 
 For pull requests when the action runs it will create artifacts you need to upload for the reviewer. To do this:
