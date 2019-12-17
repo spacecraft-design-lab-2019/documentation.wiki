@@ -140,7 +140,8 @@ Collaborate with the Mechanics Team on...
 <summary>GNC</summary>
 <br>
 
-
+### GitHub Actions
+* [GitHub actions introduction for our repositories](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Github-Actions-Introduction)
 ### Code Documentation
 *  [Unit and Integration Test Wiki](https://github.com/spacecraft-design-lab-2019/documentation/wiki/GNC-Unit-and-Integration-Test-Documentation)
 * [MEKF Wiki](https://github.com/spacecraft-design-lab-2019/documentation/wiki/MEKF-Documentation)
