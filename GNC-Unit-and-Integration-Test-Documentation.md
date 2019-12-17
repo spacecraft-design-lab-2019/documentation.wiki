@@ -127,7 +127,7 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L116)
   * __References:__ [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf)
-* [Rq](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L121)
+* [Rq](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/cpp/euler_cpp.cpp#L121)(q)
   * ___Description:___ This function takes in a quaternion and returns the right multiply matrix for quaternion multiplication
   * ___Types:___ _MatrixXd Rq(Vector4d q)_
   * ___Inputs:___ 
@@ -248,3 +248,47 @@
   * __Method:__ N/A
   * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_frame_conversions.py#L55)
   * __References:__ Derived
+
+**Time Functions**
+* **Location:** [time_functions.cpp](https://github.com/spacecraft-design-lab-2019/GNC/blob/master/util_funcs/cpp/time_functions.cpp)
+* [MJD2GMST](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/time_functions.cpp#L42)(MJD)
+  * ___Description:___ Gives the GMST from the MJD
+  * ___Types:___ _double MJD2GMST(double MJD)_
+  * ___Inputs:___ 
+    * MJD, mean Julian date
+  * ___Outputs:___
+    * GMST, Greenwich Mean Sidereal Time (rad)
+  * __Method:__ N/A
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_time_functions.py#L58)
+  * __References:__ Monetenbruck and Gill
+* [date2MJD](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/time_functions.cpp#L65)(M, D, Y, HH, MM, SS)
+  * ___Description:___ Takes in the current date and time and returns the MJD
+  * ___Types:___ _double date2MJD(int M, int D, int Y, int HH, int MM, double SS)_
+  * ___Inputs:___ 
+    * M, month
+    * D, day
+    * Y, year
+    * HH, hour
+    * MM, minute
+    * SS, second (can be fractional)
+  * ___Outputs:___
+    * MJD, mean Julian date
+  * __Method:__ N/A
+  * ___Test Script/Function:___ [Test](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/test/test_time_functions.py#L17)
+  * __References:__ Monetenbruck and Gill
+* [valid_date](https://github.com/spacecraft-design-lab-2019/GNC/blob/717d801eb564b06f1053e6f65b56352924d5cbb6/util_funcs/cpp/time_functions.cpp#L108)(M, D, Y, HH, MM, SS)
+  * ___Description:___ Takes in the current date and time and returns whether it is valid or not
+  * ___Types:___ _bool valid_date(int M, int D, int Y, int HH, int MM, double SS)_
+  * ___Inputs:___ 
+    * M, month
+    * D, day
+    * Y, year
+    * HH, hour
+    * MM, minute
+    * SS, second (can be fractional)
+  * ___Outputs:___
+    * flag, whether it is valid (1) or invalid (0) date
+  * __Method:__ N/A
+  * ___Test Script/Function:___ Not currently testedd due to how asserts work in C++. It just ends the program so a different use will need to be implemented
+  * __References:__ N/A
+
