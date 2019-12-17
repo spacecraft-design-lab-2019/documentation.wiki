@@ -61,7 +61,7 @@
         * Ellipsoid fit, MATLAB stack exchange: https://www.mathworks.com/matlabcentral/fileexchange/24693-ellipsoid-fit
         * LEAST SQUARES FITTING OF ELLIPSOID USING ORTHOGONAL DISTANCES: http://dx.doi.org/10.1590/S1982-21702015000200019 (Note, this function uses the non-iterative method described in section 4 of the listed paper). 
     * ##### TODO: 
-      *Add ability to optionally return orientation and dimensions of ellipsoid for estimation of T matrix (combined scaling and misallignment errors). This was left out as it is assumed that T matrix estimation can be performed before launch and will not change on orbit. (Paul DeTrempe 12/4/2019).   
+      * Add ability to optionally return orientation and dimensions of ellipsoid for estimation of T matrix (combined scaling and misallignment errors). This was left out as it is assumed that T matrix estimation can be performed before launch and will not change on orbit. (Paul DeTrempe 12/4/2019).   
 
 ---
 
@@ -72,7 +72,7 @@
     * Estimates the time rate of change of the magnetic field in body coordinates.
   
     * ##### Inputs:
-      * `B1` - magnetic field in the spacecraft body frame [nanoTesla]. This is the first measurement sequentially (i.e. comes before B<sub>2</sub>). Units are noted as nanoTesla here, but the function will return a rate of change with dimensions given by those of the magnetic field measurements divided by the units of the time interval `[B]/[dt]`
+      * `B1` - magnetic field in the spacecraft body frame [nanoTesla]. This is the first measurement sequentially (i.e. comes before `B2`). Units are noted as nanoTesla here, but the function will return a rate of change with dimensions given by those of the magnetic field measurements divided by the units of the time interval `[B]/[dt]`
       * `B2` - The second measurement sequentially (i.e. comes after `B1`). 
       * `dt` - scalar giving the time interval between the two measurements [seconds].
 
@@ -146,7 +146,7 @@
     get_w_dot(Vector3d w, Vector3d M, MatrixXd I) -> Vector3d
     ```
   
-    * Takes in applied torque `M` [Nm], inertia matrix `I` [kg*m^2], and the current angular velocity `w` [rad/s] to find the angular acceleration in **body frame** [rad/s^2].
+    * Takes in applied torque `M` [Nm], inertia matrix `I` [kg\*m^2], and the current angular velocity `w` [rad/s] to find the angular acceleration in **body frame** [rad/s^2].
   
     * ##### Test: [test_euler_quat.py](https://github.com/spacecraft-design-lab-2019/GNC/blob/45639c6aa208850711f67800e499f6ac55704c5f/euler/test/test_euler_quat.py#L106)
 
@@ -172,7 +172,7 @@
     * ##### Inputs:
       * `x` - `[q; w]`. `q` is body to ECI, `w` in the body frame.
       * `M` - applied torques about the spacecraft in the body frame (Nm)
-      * `I` - inertia matrix about the rotation point (if the CM, `I` should be diagonal) (kg*m^2)
+      * `I` - inertia matrix about the rotation point (if the CM, `I` should be diagonal) (kg\*m^2)
   
     * ##### Test: [test_euler_quat.py](https://github.com/spacecraft-design-lab-2019/GNC/blob/1b6db8e91bab2b6d2740ddca3fdec6da1965df82/euler/test/test_euler_quat.py#L125)
     * ##### References: [Zac's Notes](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/notes/Attitude%20Notes.pdf) and Wertz
@@ -444,7 +444,7 @@
     * Checks if a date/time is valid or not
   
     * ##### Inputs:
-      * <see date2MJD>
+      * (see date2MJD)
   
     * ##### Test: 
       * Not currently tested due to how asserts work in C++. It just ends the program so a different use will need to be implemented
