@@ -46,5 +46,6 @@ This section is designed to give each other tips for problems you have run into
 
 * If builds are failing, try clearing out build files. This is basically all cmake files except for the CMakeLists and CMakeCache files. 
 * Make sure you are in the correct folder (base level of GNC) when running the cmake commands
+* A lot of functionality you might be trying to write might already exist in the repo, especially for pybind issues. Look at cpp files that have been pybound to figure out possible fixes
 
 
