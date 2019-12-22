@@ -42,3 +42,51 @@ With the program written, we’re now going to compile it into a binary (that’
 
 
 ## Debugging with GDB
+Now that we’ve compiled our program, let’s debug it!
+1) Start debugging in the GBD environment by typing the following command into the terminal
+
+```$ gdb your_executable.exe```
+
+-A bunch of version information should show up, and you’re now in the debugger. I highly recommend having your text editor open in parallel with your terminal to be able to look at lines of particular interest for debugging. Check you are in the debugger by typing the following in the GDB environment
+
+```(gdb) list```
+
+2) This should show the first 10 lines of your program. Side note: All GDB commands can also be abbreviated to their first letter (i.e. the above command can also be executed by typing ```(gdb) l```)
+
+3) You can run the program using the following commands:
+```
+(gdb) run
+(gdb) r
+```
+4) You can set break points using the following commands:
+```
+(gdb) break <line number>
+(gdb) b <line number>
+```
+
+5) You can continue to the next break point using the following commands:
+```
+(gdb) continue
+(gdb) c
+```
+6) You can view set breakpoints and their status (enabled/disabled) using the following commands:
+```
+(gdb) info breakpoints
+(gdb) info b
+(gdb) i b
+```
+7) You can disable breakpoints using the following command:
+```
+(gdb) disable <breakpoint number>
+```
+
+8) This should be plenty to get you started debugging, but if you want more shortcuts, cheatsheets can be found at the following links:
+
+[http://www.yolinux.com/TUTORIALS/GDB-Commands.html](http://www.yolinux.com/TUTORIALS/GDB-Commands.html)
+[https://condor.depaul.edu/glancast/373class/docs/gdb.html](https://condor.depaul.edu/glancast/373class/docs/gdb.html)
+
+9) You can exit the GDB environment at any time by typing the following commands:
+```
+(gdb) quit
+(gdb) q
+```
