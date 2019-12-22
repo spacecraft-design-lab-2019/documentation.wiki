@@ -2,9 +2,9 @@ Hello and welcome to a crash course in debugging C++ code from the terminal for 
 
 ## Setting up GDB
 
--First, open the terminal (Ctrl+Alt+T on PC).
+1) First, open the terminal (Ctrl+Alt+T on PC).
 
--Check if you’ve got GDB (GNU debugger) installed on your machine by typing the following command:
+2) Check if you’ve got GDB (GNU debugger) installed on your machine by typing the following command:
 
 ``` gdb -help ```
 
@@ -17,4 +17,4 @@ $ sudo apt-get update
 $ sudo apt-get install gdb
 ```
 
--Congrats! At this point you either have GDB or have some serious googling to do, as your APT is weird (good luck). Typing ```gdb``` at the terminal should give info about the version, license, etc. Type ```quit``` to exit back to terminal after entering the gdb environment.
+3) Congrats! At this point you either have GDB or have some serious googling to do, as your APT is weird (good luck). Typing ```gdb``` at the terminal should give info about the version, license, etc. Type ```quit``` to exit back to terminal after entering the gdb environment.
