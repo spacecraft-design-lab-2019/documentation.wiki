@@ -26,7 +26,8 @@ With the program written, we’re now going to compile it into a binary (that’
 
 1) Navigate to the folder containing your program (If you don’t know how to navigate in the terminal, I highly recommend [Ubuntu’s “Command Line for Beginners” tutorial](https://tutorials.ubuntu.com/tutorial/command-line-for-beginners#0)).
 
-2)To compile the C++ program “your_program.cpp” to an executable named “your_executable.exe” type the following at the command prompt:
+2) To compile the C++ program “your_program.cpp” to an executable named “your_executable.exe” type the following at the command prompt:
+
 ```$ g++ your_program.cpp -o your_executable.exe -ggdb```
 
 -It should take a few seconds to a few minutes to compile your program, so in the meantime, what did we just do? Let’s look at the commands individually:
