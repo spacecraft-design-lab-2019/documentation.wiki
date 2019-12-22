@@ -12,7 +12,9 @@ Hello and welcome to a crash course in debugging C++ code from the terminal for 
 
 -If output options did not display, you should update your Advanced Package Tool and install GDB using the following commands
 
-```$ sudo apt-get update
-$ sudo apt-get install gdb```
+```
+$ sudo apt-get update
+$ sudo apt-get install gdb
+```
 
 -Congrats! At this point you either have GDB or have some serious googling to do, as your APT is weird (good luck). Typing ```gdb``` at the terminal should give info about the version, license, etc. Type ```quit``` to exit back to terminal after entering the gdb environment.
