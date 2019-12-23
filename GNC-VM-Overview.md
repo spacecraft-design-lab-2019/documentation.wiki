@@ -1,7 +1,14 @@
 # VM Overview for GNC/FSW algorithm development
-In order to have common build environments, the GNC team moved to a VM. This VM is currently located a flash drive owned by Paul DeTrempe, this will move one day but for now track him down and force him to let you download the VM file. 
+In order to have common build environments, the GNC team moved to a VM. To use this VM, you will need [VMWare software (available through the Stanford webstore).](https://stanford.onthehub.com/WebStore/ProductSearchOfferingList.aspx?srch=vmware). For Windows, this is VMWare Workstation (version 15.+). For Mac, I think it's VMFusion, but Google that to make sure.
 
-To use this VM file, download VMware from Stanford software. Windows users download VMWare Workstation 15 Pro, no clue about any other users. Open this VMware and open the VM file that you saved on your computer from the flashdrive. Once you power on the VM you should see a user to sign into. That user should be **Ethan LeBoeuf**. The password is "AAstanfordAA" without the quotes. This can be changed in the VM. This VM runs Ubuntu and contains a few development tools you can use including: Sublime Text, PyCharm, and CLion. However, do NOT use CLion to build the C++ files. 
+You will also need a copy of the GNC Development VM (which has all of the software and dependencies you will need preinstalled). You can get this VM two ways.
+
+1) Download all of the files from the [VM Google Drive folder](https://drive.google.com/drive/folders/1moZRdf9dFziT-l9fFwm065oLOJDnlNpK?usp=sharing).
+2) Bother Paul DeTrempe (detrempe@stanford.edu) for a hard copy of the VM via a flashdrive.
+
+The VM should have 3 files (1 .ovf, 1 .mf, and 1 .vmdk). Import the VM into your VM software using File>Open and then select the .ovf file when prompted. Importing will take a minute, have a coffee.
+
+Once you power on the VM you should see a user to sign into. That user should be **Ethan LeBoeuf**. The password is "AAstanfordAA" without the quotes. This can be changed in the VM via Right Arrow in upper right>Ethan LeBoeuf>Account Settings. This VM runs Ubuntu and contains a few development tools you can use including: Sublime Text, PyCharm, and CLion. However, do NOT use CLion to build the C++ files, use CMake as instructed later in the tutorial. 
 
 My recommended development strategy is to edit files in Sublime, and use Terminal to test changes and build the C++ files. 
 
@@ -40,6 +47,11 @@ PYBIND11_MODULE(<module_name>, m) {
 }
 ```
 You can repeat the m.def lines for as many functions as you want public in the pybind function. 
+
+## Changing your GitHub user
+You're going to want to change your GitHub account in the VM (otherwise every commit looks like Ethan, and we don't want to give him that). If you prefer a GUI for git, GitKraken comes preinstalled. You can open GitKraken and change your user in the upper right hand corner.
+
+If you'll be doing all of your commits from the command line, 
 
 ## Tips
 This section is designed to give each other tips for problems you have run into
