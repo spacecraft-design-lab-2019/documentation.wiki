@@ -4,7 +4,7 @@
 * [PyCubed-1 Kanban Board](https://github.com/orgs/spacecraft-design-lab-2019/projects/1)
 * [Requirements](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Requirements)
 * [Licensing](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Licensing-requirements)
-* [Team Interfaces](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Interfaces)
+* [Team Assignments and Interfaces](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Team-Assignments-and-Interfaces)
 * [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
 * [PCB Layout Resources](https://github.com/spacecraft-design-lab-2019/documentation/wiki/PCB-Layout-Resources)
 
