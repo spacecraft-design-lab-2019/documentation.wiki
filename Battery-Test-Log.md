@@ -1,3 +1,15 @@
+## 4x 1317 Battery Pack 1
+|Test Number|Date|Objective|Parameters|Notes|
+|-|-|-|-|-|
+|1|20/1/16|Vacuum Test|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li><li> Vacuum Pressure: ~ -100 kPa </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li><li> notes </li></ul>|
+* Battery cells passively balanced in parallel with 10kOhm resistor
+
+## 4x 1570 Battery Pack 1
+|Test Number|Date|Objective|Parameters|Notes|
+|-|-|-|-|-|
+|1|20/1/16|Vacuum Test|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li><li> Vacuum Pressure: ~ -100 kPa </li></ul>|<ul><li> Charge: min mAh </li><li> Discharge: min mAh </li><li> notes </li></ul>|
+* Battery cells passively balanced in parallel with 10kOhm resistor
+
 ## Battery 1317-1
 |Test Number|Date|Objective|Parameters|Notes|
 |-|-|-|-|-|
