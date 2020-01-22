@@ -1,5 +1,6 @@
 Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can call those C functions from CircuitPython. I'm sorry that you're here, let's begin:
 
+## Compiling the C++ shared object library
 1) Create a wrapper for C++ function using only C compatible input/output types (I think these will mostly be void functions with the container for the output value as an input, but only time will tell). See detumble_algorithms.cpp for an example.
 
 2) Create a header file for the C++ file, specifying which functions will be C-callable (see detumble_algorithms.h for an example).
