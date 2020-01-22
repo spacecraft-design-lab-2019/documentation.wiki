@@ -25,7 +25,7 @@ Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can 
 ```$ sudo apt install pkg-config```
 
 -Note: This outputs the library file to your current directory, it is currently on my TODO list to figure out how to write the library to a different (hopefully designated) folder.
-
+## Compiling the C code using the C++ library
 4) If by some small miracle, your code successfully compiled into a library, you're now ready to compile your C code that calls your C++ library:
 
 ```$ gcc C_detumble_main.c -L. -ldetumble -lpython3.6m -o main2```
@@ -40,6 +40,7 @@ Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can 
 
 -o tells the compiler the name of the file you want to write the executable to. In this case, we are writing the executable to a file named main2 (because I'm not creative)
 
+## Adding libraries to your path and running
 5)Congrats! You've now compiled some C code that calls a library written in C++! Next, you're going to want to run the executable, you can do this by typing the following at the command line
 
 ```$ ./main2   (or whatever your executable is named)```
