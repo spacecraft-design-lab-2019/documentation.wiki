@@ -27,6 +27,10 @@ Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can 
 ```$ sudo apt install pkg-config```
 
 -Note: This outputs the library file to your current directory, it is currently on my TODO list to figure out how to write the library to a different (hopefully designated) folder.
+
+4.5) If space is at a premium (which it is for us) strip all of the debug symbols from the binary via:
+```$ strip -g libsomething.so```
+
 ## Compiling the C code using the C++ library
 4) If by some small miracle, your code successfully compiled into a library, you're now ready to compile your C code that calls your C++ library:
 
