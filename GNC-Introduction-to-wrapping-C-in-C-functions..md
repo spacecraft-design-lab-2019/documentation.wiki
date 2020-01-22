@@ -61,6 +61,7 @@ Go to these pages for how to add the new library you created to your path:
 https://www.cs.swarthmore.edu/~newhall/unixhelp/howto_C_libraries.html
 https://stackoverflow.com/questions/480764/linux-error-while-loading-shared-libraries-cannot-open-shared-object-file-no-s
 
+
 Go to these pages for Python header problems:
 https://stackoverflow.com/questions/14260196/compile-error-gcc-with-python-h
 
