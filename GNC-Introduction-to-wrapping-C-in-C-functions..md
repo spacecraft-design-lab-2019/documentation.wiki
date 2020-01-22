@@ -44,7 +44,7 @@ Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can 
 
 ```$ ./main2   (or whatever your executable is named)```
 
-6.  This last step probably didn't work, but that's ok. More than likely, your system doesn't know where to find the shared library you wrote and compiled in steps 1-3. You'll need to add your current folder (or the folder in which your shared library lives) to your LD_LIBRARY_PATH environment variable
+6) This last step probably didn't work, but that's ok. More than likely, your system doesn't know where to find the shared library you wrote and compiled in steps 1-3. You'll need to add your current folder (or the folder in which your shared library lives) to your LD_LIBRARY_PATH environment variable
 
 
 "References":
@@ -59,6 +59,7 @@ https://www.cs.swarthmore.edu/~newhall/unixhelp/howto_C_libraries.html
 https://stackoverflow.com/questions/480764/linux-error-while-loading-shared-libraries-cannot-open-shared-object-file-no-s
 
 Go to these pages for Python header problems:
+https://stackoverflow.com/questions/14260196/compile-error-gcc-with-python-h
 
 
 
