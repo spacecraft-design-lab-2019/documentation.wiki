@@ -41,12 +41,14 @@ Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can 
 -o tells the compiler the name of the file you want to write the executable to. In this case, we are writing the executable to a file named main2 (because I'm not creative)
 
 ## Adding libraries to your path and running
-5)Congrats! You've now compiled some C code that calls a library written in C++! Next, you're going to want to run the executable, you can do this by typing the following at the command line
+5) Congrats! You've now compiled some C code that calls a library written in C++! Next, you're going to want to run the executable, you can do this by typing the following at the command line
 
 ```$ ./main2   (or whatever your executable is named)```
 
 6) This last step probably didn't work, but that's ok. More than likely, your system doesn't know where to find the shared library you wrote and compiled in steps 1-3. You'll need to add your current folder (or the folder in which your shared library lives) to your LD_LIBRARY_PATH environment variable
 
+```LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/path_to_your_library``` 
+(in my case, this path was ```~/Documents/GNC/detumble/cpp```)
 
 "References":
 
