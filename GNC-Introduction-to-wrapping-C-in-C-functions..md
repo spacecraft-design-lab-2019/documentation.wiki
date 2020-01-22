@@ -6,11 +6,13 @@ Hello and welcome to a tutorial on wrapping C++ functions in C, so that you can 
 2) Create a header file for the C++ file, specifying which functions will be C-callable (see detumble_algorithms.h for an example).
 3) Compile the C++ code into a library:
 
-```$ g++ detumble_algorithms.cpp -shared -fPIC -o libdetumble.so -I/usr/include/python3.6m```
+```$ g++ detumble_algorithms.cpp -shared -fPIC -Os -o libdetumble.so -I/usr/include/python3.6m```
 
 -shared tells the compiler you're making a shared library
 
 -fPIC tells the compiler to use "Position Independent Code"-all address references are global, and can be shared across multiple processes (like, say, C and C++)
+
+-Os makes the compiled shared object file way smaller, somehow, thanks to people on Stack Exchange.
 
 -o (short for -out) tells the compiler the output file you'd like to write the library to. Convention dictates you name your library libsometing.so (in this case libdetumble.so).
 
@@ -64,6 +66,8 @@ https://stackoverflow.com/questions/480764/linux-error-while-loading-shared-libr
 
 Go to these pages for Python header problems:
 https://stackoverflow.com/questions/14260196/compile-error-gcc-with-python-h
+
+Source for making *.so files smaller
 
 
 
