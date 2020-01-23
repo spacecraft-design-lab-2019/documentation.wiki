@@ -1,4 +1,4 @@
-Nomenclature:
+**Nomenclature:**
 * alpha, absorptivity
 * eps, emissivity
 * a, albedo constant (~ 0.37)
