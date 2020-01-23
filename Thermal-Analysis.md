@@ -19,7 +19,7 @@ Dimensions:
 * 50mm x 50mm per face, Area = 0.0025m<sup>2</sup> 
 
 Thermal properties:
-* Anodized aluminum: eps = 0.8, alpha = 0.5
+* Black Paint (Chemglaze Z306): eps = 0.89, alpha = 0.95
 
 **Back of the Envelope Calculations**
 
@@ -34,9 +34,9 @@ Q<sub>out</sub> = (eps)(sigma)(2A)(T<sup>4</sup>)
 Solve for T (results below)
 
 Conditions:
-* Max Solar Flux (J<sub>S</sub> = 1414 W/m<sup>2</sup>): T = 57.6 °C
-* Min Solar Flux (J<sub>S</sub> = 1322 W/m<sup>2</sup>): T = 52.7 °C
-* Eclipse (J<sub>S</sub> = 0 W/m<sup>2</sup>): T = -84.1 °C
+* Max Solar Flux (J<sub>S</sub> = 1414 W/m<sup>2</sup>): T = 104.97 °C
+* Min Solar Flux (J<sub>S</sub> = 1322 W/m<sup>2</sup>): T = 99.35 °C
+* Eclipse (J<sub>S</sub> = 0 W/m<sup>2</sup>): T = -57.06 °C
 
 **FEA Results (ANSYS)**
 
