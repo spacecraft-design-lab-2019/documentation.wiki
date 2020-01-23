@@ -27,7 +27,7 @@ Thermal properties:
 
 Thermal Equilibrium, Q<sub>in</sub> = Q<sub>out</sub>
 
-Q<sub>in</sub> = (alpha)(A)((1 + a)J<sub>S</sub> + J<sub>E</sub>)
+Q<sub>in</sub> = (alpha)(A)(J<sub>S</sub> + J<sub>A</sub> + J<sub>E</sub>)= (alpha)(A)((1 + a)J<sub>S</sub> + J<sub>E</sub>)
 
 Q<sub>out</sub> = (eps)(sigma)(2A)(T<sup>4</sup>)
 
