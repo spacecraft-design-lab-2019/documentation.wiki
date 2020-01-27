@@ -6,11 +6,7 @@ Testing Plan:
 
 
 Open Questions I Have:
-- Should we be simulating the motion of the satellite vis a vis the sun?
-- Should we be cooling the chamber? How does that work?
-- The chamber is currently not large enough to fit the antenna? Do we need to open the antenna? Or could we try to have it actuate itself? 
-- Does it matter to try and connect to it with radio? If we do tons and tons of attenuation would it be useful to simulate? 
-- What is the magnetic actuation going to look like? Can we measure it from outside the chamber? Without messing up the light environment? 
+
 
 
 
@@ -21,3 +17,13 @@ Things To Do:
 - Find an otherwise dark place. 
 - Figure out exactly what radiation spectrum best simulates the sun and Earth. Simulate it. 
 - (Mostly) finish the satellite.😉 
+
+Zac's Thoughts:
+- Release the kill switches, turn it on. Verify that satellite deploys and does the things after waiting. 
+- Verify deployment and beacon packets. 
+- Fake ground station that does the commands. 
+- Sun lamp to each panel independently. 
+- Leave running? 
+- Yes attenuation and ask for details. 
+- Compass app on the phone, moment in the right direction. There's an app for this. 
+- Get some lamps and IR filters from solar. They are coming at some point?!? IR mirror and lamps. 
