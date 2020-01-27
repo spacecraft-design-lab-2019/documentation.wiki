@@ -24,13 +24,13 @@ Alternative:
 * Build automatic system using microcontroller (see [link](https://www.researchgate.net/publication/321938294_Design_of_an_I-V_Characteristic_Tracer_For_Photovoltaic_Systems))  
 * IV_Swinger_2_ss_cell: open-source PCB design & python code for automatic IV-curve tracing (see [link](https://github.com/csatt/IV_Swinger))
 
-## Results of Initial Solar Cell Characterization:
+# Results of Initial Solar Cell Characterization:
 
 see results and data here: https://github.com/spacecraft-design-lab-2019/solar-characterization/blob/master/solariv.xlsx
 
 Testing was performed on X,+Y,Z boards and a single solar panel both under a heat lamp indoors and under direct sunlight outdoors. Testing was not performed on -Y board due to soldering issues.
 
-# Peak Power Conditions:
+## Peak Power Conditions:
 Indoor:
 * Single Solar Panel: 1.3 V, 16 mA
 * X Board: 2.7 V, 57 mA
