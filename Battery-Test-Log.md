@@ -15,7 +15,7 @@
 |Test Number|Date|Objective|Parameters|Notes|
 |-|-|-|-|-|
 |1|20/1/28|Wear-in|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Discharge: 9h37min 616mAh </li></ul>|
-|2|20/1/29|Charge|<ul><li> Charge: 4.2V, 400mA </li></ul>|<ul><li> Charge: min mAh </li><li>Charged at 400mA on second cycle to accelerate test progress. 400mA still within tested capability since individual cell tests were done at 100mA. Integrated into first full battery pack after this charge.</li></ul>|
+|2|20/1/29|Charge|<ul><li> Charge: 4.2V, 400mA </li></ul>|<ul><li> Charge: 1h04min 394mAh </li><li>Charged at 400mA on second cycle to accelerate test progress. 400mA still within tested capability since individual cell tests were done at 100mA. Integrated into first full battery pack after this charge.</li></ul>|
 * Battery cells passively balanced in parallel with 10kOhm resistor
 
 ## Battery 1317-1
