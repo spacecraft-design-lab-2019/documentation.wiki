@@ -2,7 +2,7 @@
 |Test Number|Date|Objective|Parameters|Notes|
 |-|-|-|-|-|
 |1|20/1/28|Wear-in|<ul><li> Charge: 4.2V, mA </li><li> Discharge: 3.3V, mA </li><li> Vacuum Pressure: ~ -100 kPa </li></ul>|<ul><li> Discharge: min mAh </li></ul>|
-* Constructed by wiring
+* Constructed by wiring together 4x1317-1 and 4x1570-1 packs after passive balancing with __Ohm resistor
 
 ## 4x 1317 Battery Pack 1
 |Test Number|Date|Objective|Parameters|Notes|
