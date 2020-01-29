@@ -1,7 +1,7 @@
 ## Full Battery Pack 1
 |Test Number|Date|Objective|Parameters|Notes|
 |-|-|-|-|-|
-|1|20/1/28|Wear-in|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li><li> Vacuum Pressure: ~ -100 kPa </li></ul>|<ul><li> Discharge: 7h33min 439mAh </li></ul>|
+|1|20/1/28|Wear-in|<ul><li> Charge: 4.2V, mA </li><li> Discharge: 3.3V, mA </li><li> Vacuum Pressure: ~ -100 kPa </li></ul>|<ul><li> Discharge: min mAh </li></ul>|
 * Constructed by wiring
 
 ## 4x 1317 Battery Pack 1
