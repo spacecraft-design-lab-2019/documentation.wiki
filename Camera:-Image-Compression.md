@@ -1,7 +1,9 @@
 Packet Max: 255 bytes 
-One photo after compression is about 11,000 bytes
 
 - [The ICER Progressive Wavelet Image Compressor](https://ipnpr.jpl.nasa.gov/progress_report/42-155/155J.pdf)
+- One photo after compression is about 11,000 bytes
+- One photo is 320 x 240 pixels
+- This paper shows progressive compression techniques, at 0.125 bits/pixel. With our image sizes and our max packet size we could load at most 0.0033 bits/pixel.
 
 Saving images using lossy and lossless compression:
 
