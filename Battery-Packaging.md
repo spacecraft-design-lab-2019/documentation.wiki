@@ -1,3 +1,9 @@
+## Battery Wiring
+* [McMaster](https://www.mcmaster.com/7304k22) or [DigiKey](https://www.digikey.com/short/ztvz17)
+  * ETFE insulation, 28AWG, 42/44 tinned copper strands, 0.74mm OD
+  * Replace battery leads with smaller-gauge offgassing-compatible wire
+* Group wires with mid-run solder joints, then pigtail connection adjacent to camera
+
 ## Battery Chemicals
 ### [SparkFun PRT-13854 (DataPower DTP603443)](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey#batteries-surveyed)
 | Chemical | Formula | Weight % | CAS No. | Notes |
