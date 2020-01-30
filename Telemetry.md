@@ -1,0 +1,1 @@
+Initial thoughts for required and optional telemetry: https://docs.google.com/spreadsheets/d/1qvsolaWlji2HdFYGHsgoApeFuNlKbxk8wWLc8IF_o14/edit#gid=0
