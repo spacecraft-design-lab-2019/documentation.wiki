@@ -46,7 +46,7 @@ Conditions:
 * Setup: Initial temperature of 10 °C, 90 minute orbit, 30 minutes in eclipse, 60 minutes in sun (J<sup>S</sup> averaged to 1368 W/m<sub>2</sub>)
 * Results: Over 10 orbits, temperature oscillates between 10 °C and - 25 °C, see plot below
 
-
+![](file:///Users/ayotundedemuren/Desktop/Screen%20Shot%202020-01-31%20at%2011.41.35%20AM.png)
 
 **FEA Results (ANSYS)**
 
