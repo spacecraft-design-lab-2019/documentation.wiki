@@ -16,7 +16,7 @@ Operating range:
 **Satellite Specs**
 
 Dimensions:
-* 50mm x 50mm per face, Area = 0.0025m<sup>2</sup> 
+* 50mm x 50mm per face, Area = 0.0025m<sup>2</sup>, m = 0.170 kg 
 
 Thermal properties:
 * Black Paint (Chemglaze Z306): eps = 0.89, alpha = 0.95
@@ -37,6 +37,16 @@ Conditions:
 * Max Solar Flux (J<sub>S</sub> = 1414 W/m<sup>2</sup>): T = 104.97 °C
 * Min Solar Flux (J<sub>S</sub> = 1322 W/m<sup>2</sup>): T = 99.35 °C
 * Eclipse (J<sub>S</sub> = 0 W/m<sup>2</sup>): T = -57.06 °C
+
+**MATLAB Numerical Solution**
+
+* Lumped Mass Thermal Model: dT/dt = (Q<sub>in</sub> - Q<sub>out</sub>)/mc = (Q<sub>in</sub> -(eps)(sigma)(T<sup>4</sup>)(6A))/mc
+* In sun: Q<sub>in</sub> = alpha(J<sub>S</sub> + J<sub>A</sub> + J<sub>E</sub>)A
+* In eclipse: Q<sub>in</sub> = alpha(J<sub>E</sub>)A
+* Setup: Initial temperature of 10 °C, 90 minute orbit, 30 minutes in eclipse, 60 minutes in sun (J<sup>S</sup> averaged to 1368 W/m<sub>2</sub>)
+* Results: Over 10 orbits, temperature oscillates between 10 °C and - 25 °C, see plot below
+
+
 
 **FEA Results (ANSYS)**
 
