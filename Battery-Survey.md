@@ -1,12 +1,10 @@
 ### Requirements:
 * Must have no dimension larger than 45mm
 
-#### Current Batteries Considered 
+#### Selected Batteries
 
 | Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
 |------|------------|------|---------|----------|--------------------|
-|[AdaFruit 3898](https://www.digikey.com/product-detail/en/adafruit-industries-llc/3898/1528-2731-ND/9685336)|37x17.5x8.2mm|8.2g|3.7V|400mAh|1.5C (600mA)|
-|[AdaFruit 2750](https://www.adafruit.com/product/2750)|36x20x5.6mm|7.9g|3.7V|350mAh|1C (350mA)|
 |[AdaFruit 1317](https://www.adafruit.com/product/1317)|26.02x19.75x3.8mm|4.65g|3.7V|150mAh|1C<sub>5</sub> (30mA)|
 |[AdaFruit 1570](https://www.adafruit.com/product/1570)|31x11.5x3.8mm|3g|3.7V|105mAh|1C<sub>5</sub> (21mA)|
 
