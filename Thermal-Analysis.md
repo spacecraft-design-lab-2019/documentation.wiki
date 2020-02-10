@@ -50,6 +50,20 @@ Conditions:
 
 **FEA Results (ANSYS)**
 
-Pending
+FEA Settings: 
+* ANSYS Transient Thermal Simulation
+* 90 minute orbit, 30 minute eclipse. 
+* During orbit, solar flux starts at 1322 W/m^2, peaks at 1414 W/m^2 then returns down. Ramps are linear.  
+* Earth albedo remains throughout. 
+* Boards modeled as FR-4. Windform model created independently from published test data. Lithium polymer modeled with a general polyesterine polymer, thermal conductivity of 0.481 W/mC. 
+* CAD model - 'Simplified ANSYS model.' Available in Fusion 360 repo. 
+
+See mechanical-thermal repository for a detailed description of the model as well as the model itself! 
+
+https://github.com/spacecraft-design-lab-2019/mechanical-thermal/
+
+
+
+
 
 
