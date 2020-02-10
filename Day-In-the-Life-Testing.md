@@ -1,24 +1,19 @@
-Testing Plan:
+# Testing Plan:
 
-- Leave the entire satellite in the vacuum condition, in a dark location, with a heat lamp that correctly simulates the sun. 
-- Ideally leave it there for a while. Even more ideally, try to step through the CONOPS - it would be really cool if we could practice the first part of the mission with antenna deployment and the experiment. 
+See below for most updated test plan:
 
-
-
-Open Questions I Have:
+https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/edit
 
 
+# Deliverables: 
+
+* Data on the status of the testing 'ground station'. Final numbers on attenuation. 
+* Possible useful contingencies to test. 
+* Updates/final results on sun lamp effectiveness. 
+* Exact app to use to measure magnetorquer. 
 
 
-Things To Do:
-- Confirm that the batteries work normally in low temperature. 
-- Confirm that the antenna deployment works normally.
-- Confirm telemetry normally. 
-- Find an otherwise dark place. 
-- Figure out exactly what radiation spectrum best simulates the sun and Earth. Simulate it. 
-- (Mostly) finish the satellite.😉 
-
-Zac's Thoughts:
+Zac's Thoughts 2/1/2020:
 - Release the kill switches, turn it on. Verify that satellite deploys and does the things after waiting. 
 - Verify deployment and beacon packets. 
 - Fake ground station that does the commands. 
