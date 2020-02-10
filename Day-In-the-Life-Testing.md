@@ -5,7 +5,7 @@ See below for most updated test plan:
 https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/edit
 
 
-# Deliverables: 
+### Deliverables: 
 
 * Data on the status of the testing 'ground station'. Final numbers on attenuation. 
 * Possible useful contingencies to test. 
@@ -13,7 +13,7 @@ https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/
 * Exact app to use to measure magnetorquer. 
 
 
-Zac's Thoughts 2/1/2020:
+### Zac's Thoughts 2/1/2020:
 - Release the kill switches, turn it on. Verify that satellite deploys and does the things after waiting. 
 - Verify deployment and beacon packets. 
 - Fake ground station that does the commands. 
