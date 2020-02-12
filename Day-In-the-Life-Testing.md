@@ -22,3 +22,8 @@ https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/
 - Yes attenuation and ask for details. 
 - Compass app on the phone, moment in the right direction. There's an app for this. 
 - Get some lamps and IR filters from solar. They are coming at some point?!? IR mirror and lamps. 
+
+
+### Links and Resources: 
+
+Magnetometer App: https://apps.apple.com/us/app/tesla-metal-detector-and-magnetic-field-recorder/id990674516
