@@ -39,6 +39,6 @@ We were able to add the maximum attenuation (-56dB), for a received signal stren
 
 ### Improvements / Future Tests
 * Figure out what is causing the Unicode error
-* Deal with 1-second delay to make tests faster
+* Deal with 1-second delay to make testing faster
 * Focus on higher end of added attenuation (-30dB and up) since we know that 0 to -20dB is always reliable
 * Experiment with more varieties of LoRa parameters
