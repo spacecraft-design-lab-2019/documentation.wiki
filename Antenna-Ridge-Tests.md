@@ -1,7 +1,7 @@
 ## Ridge Test 1: 2/17/20
 
 ### Goal
-First ridge test to test the far field of the antenna. We tested two sets of LoRa parameters: one which is fast but unreliable, and one which is slower but more reliable. We also tested multiple levels of attenuation to simulation various distances from the satellite. This is primarily a proof-of-concept for ridge tests, and to help us iron out details for more thorough and precise testing.
+First ridge test to test the far field of the antenna. We tested two sets of LoRa parameters: one which is fast but unreliable, and one which is slower but more reliable. We also tested multiple levels of attenuation to simulate various distances from the satellite. This is primarily a proof-of-concept for ridge tests, and to help us iron out details for more thorough and precise testing.
 
 ### Location
 **Tx:** Stanford dish trail, near W6YX ham shack
