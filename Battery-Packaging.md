@@ -5,6 +5,11 @@
 * Connect trunk wire with branches with mid-run solder joints
 * Pigtail JST-PH connector from board, adjacent to camera
 * [BATTERY HARNESS WIRE LENGTHS](https://docs.google.com/spreadsheets/d/1hoo0voSpZRiNPTOF8Hclt0kdHoHBRiZgnJomFTberHY/edit?usp=sharing)
+### Battery Harness Drawings:
+Positive:
+![Battery Harness Negative](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/Battery%20Harness%20Positive.png)
+Negative:
+![Battery Harness Negative](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/Battery%20Harness%20Negative.png)
 
 ## Battery Chemicals
 ### [SparkFun PRT-13854 (DataPower DTP603443)](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey#batteries-surveyed)
