@@ -1,8 +1,10 @@
 ## Battery Wiring
-* [McMaster](https://www.mcmaster.com/7304k22) or [DigiKey](https://www.digikey.com/short/ztvz17)
-  * ETFE insulation, 28AWG, 42/44 tinned copper strands, 0.74mm OD
-  * Replace battery leads with smaller-gauge offgassing-compatible wire
-* Group wires with mid-run solder joints, then pigtail connection adjacent to camera
+* [Positive](https://www.digikey.com/short/zq31c4) and [Negative](https://www.digikey.com/short/zq317h) wire stock
+  * PVDF insulation, 26AWG, 19/38 tinned copper strands, 0.86mm OD
+* Cut off most of battery factory wires, and solder harness ends to remaining pigtails
+* Connect trunk wire with branches with mid-run solder joints
+* Pigtail JST-PH connector from board, adjacent to camera
+* [BATTERY HARNESS WIRE LENGTHS](https://docs.google.com/spreadsheets/d/1hoo0voSpZRiNPTOF8Hclt0kdHoHBRiZgnJomFTberHY/edit?usp=sharing)
 
 ## Battery Chemicals
 ### [SparkFun PRT-13854 (DataPower DTP603443)](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Battery-Survey#batteries-surveyed)
