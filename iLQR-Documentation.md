@@ -1,0 +1,1 @@
+![](GNC/Images/GNC_block_diagram.png)
