@@ -37,6 +37,8 @@ We were able to add the maximum attenuation (-56dB), for a received signal stren
 
 **For more details:** see the [results spreadsheet](https://github.com/spacecraft-design-lab-2019/Comms/blob/master/2-17%20Ridge%20Test/RidgeTest%20Feb17%20Results.xlsx)
 
+**For the code:** see the [Rx script](https://github.com/spacecraft-design-lab-2019/Comms/blob/master/2-17%20Ridge%20Test/ridgeRx.py) and the [Tx script](https://github.com/spacecraft-design-lab-2019/Comms/blob/master/2-17%20Ridge%20Test/ridgeTx.py)
+
 ### Improvements / Future Tests
 * Figure out what is causing the Unicode error
 * Deal with 1-second delay to make testing faster
