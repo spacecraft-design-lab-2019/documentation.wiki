@@ -1,1 +1,1 @@
-![](GNC/Images/GNC_block_diagram.png)
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/GNC/Images/GNC_block_diagram.png)
