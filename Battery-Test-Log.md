@@ -9,6 +9,7 @@
 |-|-|-|-|-|
 |1|20/1/28|Wear-in|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Discharge: 7h33min 439mAh </li></ul>|
 |2|20/1/29|Charge|<ul><li> Charge: 4.2V, 400mA </li></ul>|<ul><li> Charge: 1h47min 646mAh </li><li>Charged at 400mA on second cycle to accelerate test progress. 400mA still within tested capability since individual cell tests were done at 100mA.</li></ul>|
+|3|20/2/24|ESR|<ul><li> 1 Ohm Resistor </li><li> Stored in freezer for 1 week prior </li><li> Measured voltage prior to load application: 4.1 V </li></ul>|<ul><li> Minimum voltage measured ~2.19 V </li><li> Measured load resistance prior to test: 1.7 Ohms </li><li> Measured load resistance after test: 3.5 Ohms </li><li> Calculated ESR: 1.5-3 Ohms </li></ul>|
 * Battery cells passively balanced in parallel with 10kOhm resistor
 
 ## 4x 1570 Battery Pack 1
@@ -16,6 +17,7 @@
 |-|-|-|-|-|
 |1|20/1/28|Wear-in|<ul><li> Charge: 4.2V, 100mA </li><li> Discharge: 3.3V, 100mA </li></ul>|<ul><li> Discharge: 9h37min 616mAh </li></ul>|
 |2|20/1/29|Charge|<ul><li> Charge: 4.2V, 400mA </li></ul>|<ul><li> Charge: 1h05min 394mAh </li><li>Charged at 400mA on second cycle to accelerate test progress. 400mA still within tested capability since individual cell tests were done at 100mA.</li></ul>|
+|3|20/2/24|ESR|<ul><li> 1 Ohm Resistor </li><li> Stored in freezer for 1 week prior </li><li> Measured voltage prior to load application: 4.14 V </li></ul>|<ul><li> Minimum voltage measured ~2.25 V </li><li> Measured load resistance prior to test: 1.5 Ohms </li><li> Measured load resistance after test: 2.5 Ohms </li><li> Calculated ESR: 1.25-2 Ohms </li></ul>|
 * Battery cells passively balanced in parallel with 10kOhm resistor
 
 ## Battery 1317-1
