@@ -1,13 +1,11 @@
-## Ridge Test 1: 2/17/20
+# Ridge Test 1: 2/17/20
 
 ### Goal
 First ridge test to test the far field of the antenna. We tested two sets of LoRa parameters: one which is fast but unreliable, and one which is slower but more reliable. We also tested multiple levels of attenuation to simulate various distances from the satellite. This is primarily a proof-of-concept for ridge tests, and to help us iron out details for more thorough and precise testing.
 
 ### Location
-**Tx:** Stanford dish trail, near W6YX ham shack
-
-**Rx:** Stanford dish trail, near Dish
-
+**Tx:** Stanford dish trail, near W6YX ham shack <br/>
+**Rx:** Stanford dish trail, near Dish <br/>
 **Distance:** 1.25 km
 
 ![Map and distance measurement of test locations](https://github.com/spacecraft-design-lab-2019/Comms/blob/master/2-17%20Ridge%20Test/Ridge%20Test%201%20Locations.PNG)
@@ -44,24 +42,24 @@ We were able to add the maximum attenuation (-56dB), for a received signal stren
 * Deal with 1-second delay to make testing faster
 * Focus on higher end of added attenuation (-30dB and up) since we know that 0 to -20dB is always reliable
 * Experiment with more varieties of LoRa parameters
+<br/>
 
 
 
 
-
-## Ridge Test 2: 2/24/20
+# Ridge Test 2: 2/24/20
 
 ### Goal
 For the second ridge test, we're focusing on testing how robust our signal is to doppler shifts in the received signal, and how this effect changes for different LoRa parameters (focusing on bandwidth and spreading factor).
 
 ### Location
-**Tx:** Stanford dish trail, near W6YX ham shack
-
-**Rx:** Stanford dish trail, near Dish gate
-
+**Tx:** Stanford dish trail, near W6YX ham shack <br/>
+**Rx:** Stanford dish trail, near Dish gate <br/>
 **Distance:** 1.06 km
 
 ![Google Maps image marking test locations and measuring distance](https://github.com/spacecraft-design-lab-2019/Comms/blob/master/2-24%20Ridge%20Test%20(doppler)/Ridge%20Test%202%20Locations.PNG)
 
 ### Set Up
-Same set up as the previous ridge test, except we're now using our new set of attenuators instead of those borrowed from SSI, and using code that is faster and more robust to errors (i.e. fixed time delays and Unicode errors from last time). We're still saving data by hand into a spreadsheet because we couldn't get the micro SD card to work yet. To test a doppler shift, we added the shift to the transmitted signal. This way we can see if we can still reliably pick up the shifted signal at the nominal frequency of 433MHz.
+All testing equipment is the same set up as the previous ridge test, except we're now using our new set of attenuators instead of those borrowed from SSI, and using code that is faster and more robust to errors (i.e. fixed time delays and Unicode errors from last time). We're still saving data by hand into a spreadsheet because we couldn't get the micro SD card to work yet. To test a doppler shift, we added the shift to the transmitted signal. This way we determine if we can still reliably pick up the shifted signal at the nominal frequency of 433MHz.
+
+### Results
