@@ -2,6 +2,8 @@ Antenna how-to-guide
 
 Jargon/Parts
 
+
+
 A-Boom
 The structural elements that hold the antenna, going from the stowed to the extended position. In baselined design, the boom and upper conductor are the same components. 
 Baseline part: 
