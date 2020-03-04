@@ -9,6 +9,9 @@ Below is information from gyroscope for determining sensor noise model
 * Cross axis sensitivity: 2% . This goes into the matrix for misalignment. We will sample values from Guassian with mean 0 and cov .01 (This would correspond to pm 1%, total of 2% (this might not be an entirely accurate interpretation of the datasheet, since pm on datasheet isn't specified, but it is best guess interpretation)
 * Zero Rate Offset: pm 3. We will initialize the value with 3 degrees and perform the random walk adjustments. 
 
+*Note: parts above may be outdated, experimental calibration will determine these coefficients more accurately.*
+IMU characterization is taking place at https://github.com/spacecraft-design-lab-2019/SensorCalibration
+
 # Sun Sensor
 We have created a sun model based on code found here:
 This calculates the geocentric position of the sun. We'll use this to spoof the sun sensors, using this position and the modeled spacecraft position and attitude to determine values from the sun sensors. 
