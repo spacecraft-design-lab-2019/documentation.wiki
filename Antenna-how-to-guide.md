@@ -3,7 +3,7 @@ Antenna how-to-guide
 Jargon/Parts
 
 
-
+![Underside of PlusY board ](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/PlusY%20Underside%20Labeled.png)
 A-Boom
 The structural elements that hold the antenna, going from the stowed to the extended position. In baselined design, the boom and upper conductor are the same components. 
 Baseline part: 
