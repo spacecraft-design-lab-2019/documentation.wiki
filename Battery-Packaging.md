@@ -1,6 +1,8 @@
 ## Battery Wiring
 * [Positive](https://www.digikey.com/short/zq31c4) and [Negative](https://www.digikey.com/short/zq317h) wire stock
   * PVDF insulation, 26AWG, 19/38 tinned copper strands, 0.86mm OD
+* Alternative wire stock: [Positive](https://www.digikey.com/short/z8p5bz) and [Negative](https://www.digikey.com/short/z8p5b9)
+  * ETFE insulation, 24AWG, 19/36 tinned copper strands, 0.94mm OD
 * Cut off most of battery factory wires, and solder harness ends to remaining pigtails
 * Connect trunk wire with branches with mid-run solder joints
 * Pigtail JST-PH connector from board, adjacent to camera
