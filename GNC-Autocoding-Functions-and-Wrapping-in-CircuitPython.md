@@ -29,34 +29,46 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 *Next, you must extract the pointer to the underlying ndarray object from the input object. Example [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L937)
 
 
-```ulab_ndarray_obj_t *your_variable_obj = MP_OBJ_TO_PTR(your_variable_input);```
+```C
+ulab_ndarray_obj_t *your_variable_obj = MP_OBJ_TO_PTR(your_variable_input);
+```
 
 * Next, you'll need to extract the pointer to the underlying C array from the ndarray object. Example [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L950)
 
-```mp_float_t *your_variable_data = (mp_float_t *)your_variable_obj->array->items;```
+```C
+mp_float_t *your_variable_data = (mp_float_t *)your_variable_obj->array->items;
+```
 
 * Finally, call your C code using your extracted C arrays. Example [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L962)
 
-```yourFunction(your_variable_data, your_output_variable_data);```
+```C
+yourFunction(your_variable_data, your_output_variable_data);
+```
 
 ### Exposing your MicroPython function to CircuitPython
 *Next, you'll need write some declarations for your MicroPython function in the corresponding \_\_init\_\_.c file. Example declarations can be found [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L53-L57).
 ### 1) Define a function object using Micropython's `MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN` function, [Example](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L57):
 
-```MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN(ulab_<your package>_<your function>_obj, <# of arguments>, <# of arguments>, ulab_<your package>_<your function>);```
+```C
+MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN(ulab_<your package>_<your function>_obj, <# of arguments>, <# of arguments>, ulab_<your package>_<your function>);
+```
 
 ### 2) Add the new function object to the package's dictionary of known functions. For ulab, this can be done either as a local function or a global function. i.e:
 
 * local:
 
-```import ulab as np
+```python
+import ulab as np
    A = np.array(<your data here>)
-   A.do()```
+   A.do()
+```
 
 * global:
 
-```import ulab as np
+```python
+   import ulab as np
    A = np.array(<your data here>)
-   np.do(A)```
+   np.do(A)
+```
 
 ## 4) Making your MicroPython code work with CircuitPython
