@@ -24,6 +24,6 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 * MATLAB may make a `bnorm` function for doing vector norms. Replace any `scale` parameter included with `scale = 3.3121686421112381E-30` to meet floating point specs.
 
 ### Writing your MicroPython function
-Next, you'll need to write a wrapper that takes in ulab arrays from the top level CircuitPython and accesses the underlying C arrays in order to pass those to the autocoded MATLAB. An example can be found in `ulab_controller_cholesky` [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L903).
+Next, you'll need to write a wrapper that takes in ulab arrays from the top level CircuitPython and accesses the underlying C arrays in order to pass those to the autocoded MATLAB. An example can be found in `ulab_controller_MEKFstepC` [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L929).
 
 ## 4) Making your MicroPython code work with CircuitPython
