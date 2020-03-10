@@ -48,11 +48,13 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 ### 2) Add the new function object to the package's dictionary of known functions. For ulab, this can be done either as a local function or a global function. i.e:
 
 * local:
+
 ```import ulab as np
    A = np.array(<your data here>)
    A.do()```
 
 * global:
+
 ```import ulab as np
    A = np.array(<your data here>)
    np.do(A)```
