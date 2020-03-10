@@ -27,7 +27,7 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 * Next, you'll need to write a wrapper that takes in ulab arrays from the top level CircuitPython and accesses the underlying C arrays in order to pass those to the autocoded MATLAB. An example can be found in `ulab_controller_MEKFstepC` [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L929). 
 *This function takes in a state and covariance to be updated, `x_k_input` and `P_k_input`, along with a bunch of measurements/parameters/etc. The state and covariance are to be updated in place (which is why all other inputs have the qualifier `const`); it is highly recommended that your function takes in arrays from top-level CircuitPython to be modified in place in order to avoid memory allocation issues.
 *Next, you must extract the pointer to the underlying ndarray object from the input object. Example [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L937)
-'''ulab_ndarray_obj_t *your_variable_obj = MP_OBJ_TO_PTR(your_variable_input);'''
+```ulab_ndarray_obj_t *your_variable_obj = MP_OBJ_TO_PTR(your_variable_input);```
 * Next, 
 
 ## 4) Making your MicroPython code work with CircuitPython
