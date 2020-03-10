@@ -59,16 +59,16 @@ MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN(ulab_<your package>_<your function>_obj, <# 
 
 ```python
 import ulab as np
-   A = np.array(<your data here>)
-   A.do()
+A = np.array(<your data here>)
+A.do()
 ```
 
 * global:
 
 ```python
-   import ulab as np
-   A = np.array(<your data here>)
-   np.do(A)
+import ulab as np
+A = np.array(<your data here>)
+np.do(A)
 ```
 
 ## 4) Making your MicroPython code work with CircuitPython
