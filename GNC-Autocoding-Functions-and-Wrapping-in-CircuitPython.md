@@ -12,7 +12,7 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 ## 3) Making your C code work with MicroPython
 This section will heavily reference several files which contains the first successful wrapping of MATLAB autocoded functions in CircuitPython. Namely:
 * [controller.c](https://github.com/spacecraft-design-lab-2019/circuitpython/blame/master/shared-bindings/ulab/controller.c)
-* [controller.h(https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/controller.h)
-* [__init__.c] (https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/__init__.c)
+* [controller.h](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/controller.h)
+* [\__init\__.c] (https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/__init__.c)
 
 ## 4) Making your MicroPython code work with CircuitPython
