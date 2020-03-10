@@ -10,6 +10,7 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 ## 2) Using MATLAB Autocoder to generate C code
 
 ## 3) Making your C code work with MicroPython
+### Changing data types/functions
 This section will heavily reference several files which contains the first successful wrapping of MATLAB autocoded functions in CircuitPython. Namely:
 * [controller.c](https://github.com/spacecraft-design-lab-2019/circuitpython/blame/master/shared-bindings/ulab/controller.c)
 * [controller.h](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/controller.h)
@@ -21,5 +22,7 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 * MATLAB likes to make its own boolean type. Find and replace `boolean_T` with `bool`
 * Look for any `sqrt`, `sin`, or `cos` functions in your code. Replace them with `MICROPY_FLOAT_C_FUN(sqrt)`, `MICROPY_FLOAT_C_FUN(sin)`, `MICROPY_FLOAT_C_FUN(cos)`, respectively
 * MATLAB may make a `bnorm` function for doing vector norms. Replace any `scale` parameter included with `scale = 3.3121686421112381E-30` to meet floating point specs.
+
+### Writing your MicroPython function
 
 ## 4) Making your MicroPython code work with CircuitPython
