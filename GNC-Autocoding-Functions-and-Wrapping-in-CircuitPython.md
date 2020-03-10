@@ -39,4 +39,22 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 
 ```yourFunction(your_variable_data, your_output_variable_data);```
 
+### Exposing your MicroPython function to CircuitPython
+*Next, you'll need write some declarations for your MicroPython function in the corresponding \_\_init\_\_.c file. Example declarations can be found [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L53-L57).
+### 1) Define a function object using Micropython's `MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN` function, [Example](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L57):
+
+```MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN(ulab_<your package>_<your function>_obj, <# of arguments>, <# of arguments>, ulab_<your package>_<your function>);```
+
+### 2) Add the new function object to the package's dictionary of known functions. For ulab, this can be done either as a local function or a global function. i.e:
+
+* local:
+```import ulab as np
+   A = np.array(<your data here>)
+   A.do()```
+
+* global:
+```import ulab as np
+   A = np.array(<your data here>)
+   np.do(A)```
+
 ## 4) Making your MicroPython code work with CircuitPython
