@@ -15,9 +15,11 @@ This section will heavily reference several files which contains the first succe
 * [controller.h](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/controller.h)
 * [\_\_init\_\_.c](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-bindings/ulab/__init__.c)
 
-Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of its own data types/functions that you'll have to change in your C code. Some common changes to start with:
-* Find and replace all instances of 'double' with 'mp_float_t'
-* MATLAB likes to make its own boolean type. Find and replace 'boolean_T' with 'bool'
-* Look for any 'sqrt', 'sin', or 'cos' functions in your code. Replace them with 'MICROPY_FLOAT_C_FUN(sqrt)', 'MICROPY_FLOAT_C_FUN(sin)', 'MICROPY_FLOAT_C_FUN(cos)', respectively
+Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of its own data types/functions that you'll have to change in your C code. Below is a list of changes that will have to made in order for the MATLAB code to work with Micro/CircuitPython. This list is not comprehensive, and these were all found by repeatedly compiling and reading the error messages, so you may also have to do that for your specific problem. Known necessary changes:
+
+* Find and replace all instances of `double` with `mp_float_t`
+* MATLAB likes to make its own boolean type. Find and replace `boolean_T` with `bool`
+* Look for any `sqrt`, `sin`, or `cos` functions in your code. Replace them with `MICROPY_FLOAT_C_FUN(sqrt)`, `MICROPY_FLOAT_C_FUN(sin)`, `MICROPY_FLOAT_C_FUN(cos)`, respectively
+* MATLAB may make a `bnorm` function for doing vector norms. Replace any `scale` parameter included with `scale = 3.3121686421112381E-30` to meet floating point specs.
 
 ## 4) Making your MicroPython code work with CircuitPython
