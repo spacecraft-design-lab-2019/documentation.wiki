@@ -24,21 +24,33 @@ Alternative:
 * Build automatic system using microcontroller (see [link](https://www.researchgate.net/publication/321938294_Design_of_an_I-V_Characteristic_Tracer_For_Photovoltaic_Systems))  
 * IV_Swinger_2_ss_cell: open-source PCB design & python code for automatic IV-curve tracing (see [link](https://github.com/csatt/IV_Swinger))
 
-# Results of Initial Solar Cell Characterization:
+## Final Testing Set-Up:
+![](https://github.com/spacecraft-design-lab-2019/solar-characterization/blob/master/solartestsetup.png)
+Tested under the following conditions:
+* Natural sunlight
+* 150 W incandescent light w/out heat filter
+* 150 W incandescent light with heat filter
+* 150 W halogen light w/out heat filter
+* 150 W halogen light with heat filter
+* 600 W halogen light w/out heat filter
+* 600 W halogen light with heat filter
+
+## Results of Initial Solar Cell Characterization:
 
 see results and data here: https://github.com/spacecraft-design-lab-2019/solar-characterization/blob/master/solariv.xlsx
 
-Testing was performed on X,+Y,Z boards and a single solar panel both under a heat lamp indoors and under direct sunlight outdoors. Testing was not performed on -Y board due to soldering issues.
+## Key Takeaways
 
-## Peak Power Conditions:
-Indoor:
-* Single Solar Panel: 1.3 V, 16 mA
-* X Board: 2.7 V, 57 mA
-* +Y Board: 2.9 V, 60 mA
-* Z Board: 2.7 V, 65 mA
+150 W incandescent lamp with no heat filter most accurately met solar cell specs.
+Solar cells did heat up during testing, the effects of which can be seen in results graphs.
 
-Outdoor:
-* Single Solar Panel: 1.6 V, 6 mA
-* X Board: 3 V, 25 mA
-* +Y Board: 3 V, 20 mA
-* Z Board: 3.1 V, 28 mA
+| Quantity | Expected | Actual |
+|----------|----------|--------|
+|Max Power | 30.7 mW | 26.1 mW |
+|Fill Factor | 0.7 | 0.64 |
+|V_mpp | 1.67 V | 1.435 V |
+|I_mpp | 18.4 mW | 18.2 mW |
+
+The recommendation is to use 150 W incandescent light for short-term testing (~few minutes). If longer testing is required, the recommendation is to use the 600 W halogen lamp with the heat filter at a suitable distance. While power output will be significantly reduced, overall trends should be consistent and scalable.
+
+Future work will require testing individual solar cells for batch consistency. 
