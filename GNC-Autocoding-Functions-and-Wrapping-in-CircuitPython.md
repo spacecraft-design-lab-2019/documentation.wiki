@@ -71,4 +71,8 @@ A = np.array(<your data here>)
 np.do(A)
 ```
 
+* For integration with ulab, local functions will go in the [`ulab_ndarray_locals_dict_table`](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/6ef11f9ce90ead59ae84104c84279c44a4b6f42d/shared-bindings/ulab/__init__.c#L61)
+* Global functions go in the [`ulab_globals_table`](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/6ef11f9ce90ead59ae84104c84279c44a4b6f42d/shared-bindings/ulab/__init__.c#L91)
+
+
 ## 4) Making your MicroPython code work with CircuitPython
