@@ -45,7 +45,8 @@ mp_float_t *your_variable_data = (mp_float_t *)your_variable_obj->array->items;
 yourFunction(your_variable_data, your_output_variable_data);
 ```
 
-### Exposing your MicroPython function to CircuitPython
+
+## 4) Making your MicroPython code work with CircuitPython
 *Next, you'll need write some declarations for your MicroPython function in the corresponding \_\_init\_\_.c file. Example declarations can be found [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L53-L57).
 ### 1) Define a function object using Micropython's `MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN` function, [Example](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L57):
 
@@ -73,6 +74,8 @@ np.do(A)
 
 * For integration with ulab, local functions will go in the [`ulab_ndarray_locals_dict_table`](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/6ef11f9ce90ead59ae84104c84279c44a4b6f42d/shared-bindings/ulab/__init__.c#L61)
 * Global functions go in the [`ulab_globals_table`](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/6ef11f9ce90ead59ae84104c84279c44a4b6f42d/shared-bindings/ulab/__init__.c#L91)
+* For both local and global functions, you'll then have to define a QSTR for your MicroPython function within one of the two tables (from what I've gathered, QSTRs are ways of defining constant strings in CircuitPython such that they're defined to be a constant string in the CircuitPython source code, thus linking the string to your function). An example QSTR definition can be found [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/6ef11f9ce90ead59ae84104c84279c44a4b6f42d/shared-bindings/ulab/__init__.c#L106).
 
-
-## 4) Making your MicroPython code work with CircuitPython
+```C
+{ MP_ROM_QSTR(MP_QSTR_<your_function>), MP_ROM_PTR(&ulab_<your_package>_<your_function>_obj) }, 
+```
