@@ -7,5 +7,5 @@ The algorithm process is:
 4. Use least-squares to fit a line to the horizon
 5. Determine spacecraft azimuth and elevation angles from orientation of line in camera frame
 
-*If insufficient edge pixels are detected, the program does not return an estimate
+*If insufficient edge pixels are detected, the program does not return an estimate \
 *Moving forward, azimuth and elevation angles should be fed into MEKF for attitude estimation
