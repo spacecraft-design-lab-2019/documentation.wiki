@@ -8,7 +8,7 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 ## 1) Preparing your MATLAB code
 * A helpful [link](https://www.mathworks.com/company/newsletters/articles/the-joy-of-generating-c-code-from-matlab.html) with general advice for getting started.
 * Matlab Coder can deal with a lot of MATLAB features but not everything is supported. Here is a [link](https://www.mathworks.com/help/coder/language-supported-for-code-generation.html) detailing the Matlab language features, functions and objects supported by Matlab coder.
-* Helpfully, if there is an issue with your MATLAB code which the auto-coder can't resolve, MATLAB will tell you (reasonably) clearly what that issue is when you try to perform the auto-coding operation.
+* Helpfully, if there is an issue with your MATLAB code which the auto-coder can't resolve, MATLAB will tell you (reasonably) clearly what that issue is when you try to perform the auto-coding operation. It is important to note that the requirements for your code will differ depending on which settings you choose in the auto-coder. Generally when you are coding for an embedded target (like we are) you are going to have the most restrictions on your code.
 
 
 ## 2) Using MATLAB Autocoder to generate C code
