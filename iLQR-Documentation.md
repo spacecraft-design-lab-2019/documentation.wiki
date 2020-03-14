@@ -6,4 +6,5 @@ Red dashed lines represent C-code, everything else is in circuit-python
 
 ## Design decisions / Lessons Learned
 
-* Initially, the iLQR trajectory optimizer/ optimal controller was going to be implemented in C++ (like all the GNC algorithms). There is working C++ code for a simple iLQR implementation which can be tested on a pendulum. 
+* **Code Language - Autocoded C** Initially, the iLQR trajectory optimizer/ optimal controller was going to be implemented in C++ (like all the GNC algorithms). There is working C++ code for a simple iLQR implementation which was tested on a pendulum. This was reasonably simple since the Eigen library supports matrix maths with MATLAB-style operator overloading. However, we discovered it was too difficult to run C++ code from circuit-python hence C++ was scrapped.
+The optimization is computationally intensive meaning running it in python is infeasible. Circuit python is written in C which makes calling custom C-code from it easier than C++. Hence, it was decided to code the algorithm in C. However, dealing with matrices in C is complex; hence the code was automatically generated using the MATLAB auto-coder.
