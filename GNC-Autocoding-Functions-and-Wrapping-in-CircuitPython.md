@@ -6,7 +6,8 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 4) Making your MicroPython code work with CircuitPython
 
 ## 1) Preparing your MATLAB code
-
+* A helpful [link](https://www.mathworks.com/company/newsletters/articles/the-joy-of-generating-c-code-from-matlab.html) for getting started.
+* Matlab Coder can deal with a lot of MATLAB features but not everything is supported. Here is a [link](https://www.mathworks.com/help/coder/language-supported-for-code-generation.html) detailing the Matlab language features, functions and objects supported by Matlab coder.
 ## 2) Using MATLAB Autocoder to generate C code
 
 ## 3) Making your C code work with MicroPython
