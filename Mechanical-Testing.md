@@ -4,9 +4,13 @@
 
 **Vibe:**
 
-# Targeted Results
+**Targeted Results**
 First natural frequency of satellite identified
 No disassembly
+
+**Testing Steps**
+For each axis (X, Y, Z independently)
+
 
 **Thermal Bake-Out:**
 
