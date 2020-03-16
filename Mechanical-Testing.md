@@ -14,16 +14,59 @@
 |Outgassing of the satellite causes a malfunction|Low|Thermal bake-out|
 |Exposure to temperature extremes on orbit renders the satellite non-operational|Medium|Battery thermal testing, Day in the Life testing|
 
-**Vibe Targeted Results:**
+### Vibration Testing
 
-* First natural frequency of satellite identified
-* No disassembly
+**Targeted Results**
+1. First natural frequency of satellite identified
+2. No disassembly
 
-**Thermal Bake-Out Targeted Results:**
+**Testing Steps**
 
-* Total mass loss (TML) is ≤1.0% 
+For each axis (X, Y, Z independently)
+1. Harmonic resonance survey sweep (A) @ 2 oct/min
 
-**Thermal Battery:** 
+| Frequency [Hz] | Amplitude [g] |
+|--------------|--------------|
+|5|0.15*|
+|2000**|0.15*|
+
+*This value may be modified to correctly identify the natural frequencies of the test item.
+**The resonance survey shall be extended to correctly identify the first natural frequency as a minimum.
+
+2. Sinusoidal vibration @ 1.25 x limit level @ 2 oct/min
+
+| Frequency [Hz] | Amplitude [g] |
+|--------------|--------------|
+|5-100|2.5|
+|100-125|1.25|
+
+3. Random Vibration
+
+| Frequency [Hz] | ASD Level [g^2/Hz]|
+|--------------|--------------|
+|20|0.026|
+|20-50|+ 6dB/oct|
+|50-800|0.16|
+|800-2000|- 6dB/oct|
+|2000|0.026|
+|Overall|14.1 g_rms|
+|Test time|120 s|
+
+4. Harmonic resonance survey sweep (B). The results of the resonance survey after a full level test should be within 5% of the previous measurement to be considered a success. Variations in excess of this range indicate a possible failure or loosening of a component.
+
+### Thermal Bake-out
+
+**Targeted Results**
+1. Total mass loss (TML) is ≤1.0% 
+
+**Testing Steps**
+
+1. Measure satellite mass
+2. Place satellite in oven at 50 degrees Celsius for 3 hours after temperature stabilization
+3. Remove satellite from oven
+4. Measure satellite mass
+
+### Thermal Battery
 
 Test results: [Burn wire test results](https://docs.google.com/spreadsheets/d/1-Z6R-WPuzBWUlsr9hlKzWkla3aip9_-i4oUWETs_SGM/edit?usp=sharing)
 
@@ -46,4 +89,4 @@ Future work:
 * If necessary: determine solution to maintain battery temperature above minimum operational temperature.
 
 
-**DITL:**
+### DITL
