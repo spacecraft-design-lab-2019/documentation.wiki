@@ -5,14 +5,21 @@
 **Vibe:**
 
 **Targeted Results**
-First natural frequency of satellite identified
-No disassembly
+
+* First natural frequency of satellite identified
+* No disassembly
 
 **Testing Steps**
-For each axis (X, Y, Z independently)
-
+[Here](https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/edit?usp=sharing)
 
 **Thermal Bake-Out:**
+
+**Targeted Results**
+
+* Total mass loss (TML) is ≤1.0% 
+
+**Testing Steps**
+[Here](https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/edit?usp=sharing)
 
 **Thermal Battery:** 
 
