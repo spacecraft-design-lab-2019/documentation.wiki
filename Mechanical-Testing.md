@@ -2,6 +2,18 @@
 
 [Here](https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/edit?usp=sharing)
 
+### Objectives
+1. Ensure the satellite reaches orbit in a fully functional state without causing damage to itself, other satellites on the rideshare mission or the rocket.
+2. Ensure the satellite remains operational for the duration of its mission.
+
+### Concerns
+| Failure Mode | Probability of Occurrence | Mitigation |
+|--------------|--------------|--------------|
+|Satellite’s natural frequency is excited during launch causing a catastrophic disassembly/failure|Low|Vibration Testing|
+|Components of the assembly are shaken loose during launch causing it to be inserted into orbit in a non-operational state|Low|Vibration Testing|
+|Outgassing of the satellite causes a malfunction|Low|Thermal bake-out|
+|Exposure to temperature extremes on orbit renders the satellite non-operational|Medium|Battery thermal testing, Day in the Life testing|
+
 **Vibe Targeted Results:**
 
 * First natural frequency of satellite identified
