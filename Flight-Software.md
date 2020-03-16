@@ -58,6 +58,8 @@ The simulator propagates an orbit on the computer, each time step of which is pa
 9. Otherwise
 
 # State Machine
+## Updated State Machine Diagram and TODO list
+![State Machine Diagram, Current As of 16 March 2020](https://github.com/spacecraft-design-lab-2019/flight-software/blob/state_machine/State_Machine_Diagram.PNG)
 
 ## Current Diagram
 
