@@ -2,20 +2,31 @@
 
 [Here](https://docs.google.com/document/d/11R6fdOSXOyNj1tuCXO6cz3kYzjBOOEA4g61e3QUaVng/edit?usp=sharing)
 
-**Test Results**
+**Vibe:**
 
-Vibe:
+**Thermal Bake-Out:**
 
-Thermal Bake-Out:
+**Thermal Battery:** 
 
-Thermal Battery: [Burn wire test results](https://docs.google.com/spreadsheets/d/1-Z6R-WPuzBWUlsr9hlKzWkla3aip9_-i4oUWETs_SGM/edit?usp=sharing)
+Test results: [Burn wire test results](https://docs.google.com/spreadsheets/d/1-Z6R-WPuzBWUlsr9hlKzWkla3aip9_-i4oUWETs_SGM/edit?usp=sharing)
 
-Test procedure: [Burn wire circuit/board setup](https://github.com/spacecraft-design-lab-2019/documentation/issues/196) 
+Test procedure: [Burn wire circuit/board setup](https://github.com/spacecraft-design-lab-2019/documentation/issues/196)
+* Connect board to computer and open Mu editor
+* Select serial, and import burn package to board
+* Connect battery/set of batteries (ensure fully charged) to JST-PH connector on board
+* Run "burn" function "burn.burn(FREQUENCY, DUTY_CYCLE, DURATION)", while hanging with black fireline through nichrome wire loop. Default settings can be found in link above 
 
-Observations:
+Observations/Test Summary:
 * In room temperature conditions, low duty cycle (~0.3%) at frequency of 1 kHz can 
 * Black fireline burns easiest/most consistently
 * Under cold conditions (leave battery in fridge for long period until it reaches ~-20 C) with single battery (both 1570 or 1317), battery cannot supply any current to burn wire (nichrome loop remains cold)
+* After an undetermined period of time when battery warms up, circuit functions normally again.
+
+Future work:
+* Determine minimum operation temperature for batteries. Freeze batteries for long duration (at least 1 hour or until reach -20 C), connect to board, try running "burn" function until wire starts receiving current/heat again. Monitor temperature while doing so to determine min. operational temperature.
+* Repeat testing with full battery set for satellite (four 1317 & four 1570 batteries wired together in parallel). This includes: minimum duty cycle requirements for room temperature conditions, minimum operational temperature batteries, and minimum duty cycle requirement for cold conditions.
+* Perform longer duration cycling of battery temperature between warm and cold to confirm durability of batteries under varying thermal conditions
+* If necessary: determine solution to maintain battery temperature above minimum operational temperature.
 
 
-DITL:
+**DITL:**
