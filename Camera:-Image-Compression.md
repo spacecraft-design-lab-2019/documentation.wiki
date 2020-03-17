@@ -1,4 +1,6 @@
+### Relevant Information
 Packet Max: 255 bytes 
+
 Image size: 480 x 640 pixels
 
 ### Background Research
@@ -8,7 +10,7 @@ Image size: 480 x 640 pixels
 - This paper shows progressive compression techniques, at 0.125 bits/pixel. With our image sizes and our max packet size we could load at most 0.0033 bits/pixel (precompression)
 - If we consider that each photo is about 11,000 bytes after compression, we could use progressive compression at around 0.143 bits/pixel
 
-_Useful tutorial: _
+_Useful tutorial:_
 - Saving images using lossy and lossless compression:
 https://subscription.packtpub.com/book/application_development/9781788474443/1/ch01lvl1sec14/saving-images-using-lossy-and-lossless-compression
 
@@ -16,7 +18,7 @@ https://subscription.packtpub.com/book/application_development/9781788474443/1/c
 https://www.pyimagesearch.com/2014/01/20/basic-image-manipulations-in-python-and-opencv-resizing-scaling-rotating-and-cropping/
 
 
-### Current Approach / Status (As of 3/17/20): 
+### Current Approach / Status (as of 3/17/20): 
 - repo for image compression lives here: [image_compression repository](https://github.com/spacecraft-design-lab-2019/image_compression)
 - There are 3 files in this repo:
 1) DCT.py
