@@ -13,6 +13,9 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 
 ## 2) Using MATLAB Autocoder to generate C code
 ### Packages to install
+* [Matlab Coder](https://www.mathworks.com/products/matlab-coder.html)
+* [Embedded Coder](https://www.mathworks.com/products/embedded-coder.html)
+* [Fixed-Point Designer](https://www.mathworks.com/products/fixed-point-designer.html)
 ### Generating Your Code
 This tutorial shows how to ensure your code is generated with single precision [Single-Precision Tutorial](https://www.mathworks.com/help///coder/ug/generate-single-precision-c-code-using-the-matlab-coder-app.html)
 
