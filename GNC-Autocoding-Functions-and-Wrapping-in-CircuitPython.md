@@ -18,7 +18,7 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 * [Fixed-Point Designer](https://www.mathworks.com/products/fixed-point-designer.html) - Adds an option in Coder to convert all double precision operations to single precision.
 ### Generating Your Code
 1. While in MATLAB, open the folder containing the project you want to convert to C. Click the Apps tab at the top, then click MATLAB Coder.
-
+2. Type the name of the function you want to autocode into the box then press enter.
 3. You should see a drop-down menu for "Numeric Conversion". Select "convert to single precision". This is important because the MCU is only 32-bit so can't handle doubles. Here is a more complete [tutorial](https://www.mathworks.com/help///coder/ug/generate-single-precision-c-code-using-the-matlab-coder-app.html) showing how to ensure your code is generated with single (float) precision.
 
 ## 3) Making your C code work with MicroPython
