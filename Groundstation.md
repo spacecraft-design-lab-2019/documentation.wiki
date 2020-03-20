@@ -23,7 +23,7 @@ To update the command format:
 
 
 
-### Current List of Basic Commands
+### Current Goal List of Basic Commands
 
 (Info from meeting with Hridu)
 
@@ -32,6 +32,8 @@ To update the command format:
 - Change the satellite state machine state. 
 - Change one of a list of configurable parameters (not yet sure how this works - if better as a single command "change parameter" or as a series of them. Depends on parameters and relative importance. 
 - Push code change. This one is important!
+
+(All require a little more info on formatting)
 
 ### Goals for Future Additions
 
