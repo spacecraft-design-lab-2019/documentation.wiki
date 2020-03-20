@@ -27,8 +27,8 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 ### C code generation settings
 Make sure you set the code generation parameters as follows:
 * **PATHS** - Leave as default. Starting from the directory containing the MATLAB function being auto-coded, you will find the C code in ```/codegen/lib/<your_function_name>```
-* **SPEED** - Unselect "support non-finite numbers", unless specifically needed (this will create extra headers)
-* **MEMORY** - Ensure "Enable variable sizing" is selected, change "Dynamic memory allocation" to "never". "Max Stack usage" should be set significantly lower than the total stack size of the MCU, while still allowing enough memory for your function to run. The default stack size allocated on the SAMD51 by cirucit-python is 44kB (0xC000). You can find this in the linker-script in ```circuitpython/ports/atmel-samd/asf4/samd51/gcc/gcc```
+* **SPEED** - De-select "support non-finite numbers" unless specifically needed (this will create extra C header files and dependencies)
+* **MEMORY** - Ensure *Enable variable sizing* is selected, change "Dynamic memory allocation" to "never". "Max Stack usage" should be set significantly lower than the total stack size of the MCU, while still allowing enough memory for your function to run. The default stack size allocated on the SAMD51 by cirucit-python is 44kB (0xC000). You can find this in the linker-script in ```circuitpython/ports/atmel-samd/asf4/samd51/gcc/gcc```
 
 ## 3) Making your C code work with MicroPython
 ### Changing data types/functions
