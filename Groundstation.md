@@ -38,7 +38,7 @@ To update the command format:
 ### Goals for Future Additions
 
 - The Major Tom GUI has the capability of assuming that the satellite is in one or more states, which can make possible different commands. It would be nice if there was a simple dashboard object that signaled what state the satellite is currently in. 
-- Command to upload the SPG4
+- Command to upload the SPG4. Could this be automated? Would be cool if it was automated. 
 - Internal code that automates some of the basic communications architecture with the satellite - for example, resending commands until the satellite sends an awk bit. 
 - Alignment of the state machine, commands and telemetry format with the actual values observed on the satellite. 
 - Demonstration on real satellite hardware. 
