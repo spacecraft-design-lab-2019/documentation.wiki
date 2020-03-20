@@ -25,8 +25,8 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 6. On the generate code screen, click "More Settings"
 ### C code generation settings
 Make sure you set the code generation parameters as follows:
-**PATHS**
-*
+* **PATHS**
+* t
 
 ## 3) Making your C code work with MicroPython
 ### Changing data types/functions
