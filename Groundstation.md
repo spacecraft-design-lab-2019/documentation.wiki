@@ -50,3 +50,17 @@ Once you have this set up, go back to Major Tom and make a new mission. Inside t
 
 ![dashboard](https://user-images.githubusercontent.com/8515996/77193352-5367ad00-6a9b-11ea-9ec3-295a8139611d.jpg)
 
+Your first step is to set up a gateway and connect it to Major Tom. You can do this by taking the test-gateway code available here, (or whatever code you write), and running it on your local machine with two input arguments. 
+
+`python3 run.py app.majortom.cloud [auth_token]`
+
+You can find the authentication token under the Gateway tab in the Major Tom interface, here:
+
+![gateway](https://user-images.githubusercontent.com/8515996/77193948-46978900-6a9c-11ea-9d26-b08fe972cc18.jpg)
+
+Once your gateway is up and running, you can now talk to your satellite! The primary mode of communication with the satellite is either through a set of per-generated commands, which display as UI elements (and can be found in the satellite part of the menu), or by directly uploading code. Both of these can be found in the satellite menu.
+
+![satellite](https://user-images.githubusercontent.com/8515996/77194083-7e063580-6a9c-11ea-9519-2528334c53ef.jpg)
+
+Modifying the types of commands the satellites can handle can be done with a JSON file - more details are available in the Major Tom interface under the blue button 'View Commands Definition Documentation'. 
+
