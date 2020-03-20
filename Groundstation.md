@@ -1,0 +1,21 @@
+# Overview
+
+The goal of the groundstation is to automate many aspects of communicating with the satellite, allowing GUI control of the commands sent to and fro via radio. In addition, the ground station should be responsive to the changing needs of the satellite - which includes both uploading new commands as required and handling changes in the satellite system configuration over time. 
+
+
+### Architecture 
+
+The ground station currently uses an off-the-shelf software called Major Tom as an API and GUI. There are therefore several components of the entire ground segment. First, the radio that actually communicates with the satellite. This inputs and outputs data via serial. Second, the 'Gateway', a constantly running Python code that interprets communications from the radio, translates them into a format acceptable to Major Tom, and relays them to the Major Tom client. The third is the Major Tom client itself, which is a web application capable of presenting a broadly accessible GUI with telemetry and other data. 
+
+### User Experience: 
+
+Major Tom is designed to make communicating with the satellite easy and accessible. Each satellite comes with a series of commands that one can send in GUI, using buttons. 
+
+
+
+
+### Goals for Future Additions
+
+- The Major Tom GUI has the capability of assuming that the satellite is in one or more states, which can make possible different commands. It would be nice if there was a simple dashboard object that signaled what state the satellite is currently in. 
+- Alignment of the state machine, commands and telemetry format with the actual values observed on the satellite. 
+- Demonstration on real satellite hardware. 
