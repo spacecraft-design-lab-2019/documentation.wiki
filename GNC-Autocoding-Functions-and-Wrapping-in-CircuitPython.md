@@ -41,6 +41,9 @@ NaN or Inf types in which case you will need to enable "*Initialize function req
 * Set "*Generate Makefile*" to "No"
 * Click "close"
 ### Generate your Code
+* Click "Generate"
+* If code generation fails, look at the errors and adjust your MATLAB code accordingly then continue the process.
+* If code generation succeeds, a little box should pop up, click "view report" then go through the tabs and read the messages to ensure there are no potential issues.
 
 
 ## 3) Making your C code work with MicroPython
