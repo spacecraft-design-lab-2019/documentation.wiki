@@ -40,3 +40,13 @@ To update the command format:
 - Internal code that automates some of the basic communications architecture with the satellite - for example, resending commands until the satellite sends an awk bit. 
 - Alignment of the state machine, commands and telemetry format with the actual values observed on the satellite. 
 - Demonstration on real satellite hardware. 
+
+
+# Getting Started Intro Guide
+
+To get started with Major Tom, head over to https://app.majortom.cloud/missions. You will need to make an account, and possibly email the folks at Major Tom in order to get them to give you access. Try tyler@kubos.co. 
+
+Once you have this set up, go back to Major Tom and make a new mission. Inside the mission, you'll get this interface: 
+
+
+
