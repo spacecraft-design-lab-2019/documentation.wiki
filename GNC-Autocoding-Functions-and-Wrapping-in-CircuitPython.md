@@ -23,11 +23,12 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 4. Define your functions input types/sizes manually to ensure they are correct. Make sure to use "single" for floating point data rather than "double". Click "Next".
 5. You're now going to check for run time issues by generating a MATLAB .mex file for your function. Enter the name of a simple script which calls your function (you might need to write this), then click "check for issues", this might take a while. This step could fail and MATLAB should tell you what you need to change in your code. You might also receive a warning, if you click "view Matlab line execution counts" you'll get more details on the potential issue. A common warning is due to using MATLAB built-in functions which use double precision. These might still be generated using doubles and you will have to change them to floats later. Click "Next"
 6. On the generate code screen, click "More Settings"
+
 ### C code generation settings
 Make sure you set the code generation parameters as follows:
-* **PATHS** - Leave as default. Starting from the directory containing the MATLAB function being auto-coded, you will find the C code in '''/codegen/lib/<your_function_name>'''
+* **PATHS** - Leave as default. Starting from the directory containing the MATLAB function being auto-coded, you will find the C code in ```/codegen/lib/<your_function_name>```
 * **SPEED** - Unselect "support non-finite numbers", unless specifically needed (this will create extra headers)
-* **MEMORY** - Ensure "Enable variable sizing" is selected, change "Dynamic memory allocation" to "never". "Max Stack usage" should be set significantly lower than the total stack size of the MCU, while still allowing enough memory for your function to run. The default stack size allocated on the SAMD51 by cirucit-python is 44kB (0xC000). You can find this in the linker-script in '''circuitpython/ports/atmel-samd/asf4/samd51/gcc/gcc'''
+* **MEMORY** - Ensure "Enable variable sizing" is selected, change "Dynamic memory allocation" to "never". "Max Stack usage" should be set significantly lower than the total stack size of the MCU, while still allowing enough memory for your function to run. The default stack size allocated on the SAMD51 by cirucit-python is 44kB (0xC000). You can find this in the linker-script in ```circuitpython/ports/atmel-samd/asf4/samd51/gcc/gcc```
 
 ## 3) Making your C code work with MicroPython
 ### Changing data types/functions
