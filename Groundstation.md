@@ -66,3 +66,5 @@ Once your gateway is up and running, you can now talk to your satellite! The pri
 
 Modifying the types of commands the satellites can handle can be done with a JSON file - more details are available in the Major Tom interface under the blue button 'View Commands Definition Documentation'. 
 
+You can find the original example gateway that the current one was forked from linked from the Major Tom documentation!
+
