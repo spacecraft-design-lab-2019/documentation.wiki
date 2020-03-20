@@ -9,7 +9,20 @@ The ground station currently uses an off-the-shelf software called Major Tom as 
 
 ### User Experience: 
 
-Major Tom is designed to make communicating with the satellite easy and accessible. Each satellite comes with a series of commands that one can send in GUI, using buttons. 
+Major Tom is designed to make communicating with the satellite easy and accessible. Each satellite comes with a series of commands that one can send in GUI, using buttons. There's also a simple and accessible GUI for interpreting telemetry streams, including the location of the satellite. More complex commands can be sent using a subsidiary interface. 
+
+### Extension and Evolution
+
+Currently the system is highly generalized because it does not have a real satellite to work with and both telemetry and command structures remain undefined. However, both of these are extensible. 
+
+To update the telemetry format:
+
+
+
+To update the command format: 
+
+
+
 
 
 
