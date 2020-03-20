@@ -48,5 +48,5 @@ To get started with Major Tom, head over to https://app.majortom.cloud/missions.
 
 Once you have this set up, go back to Major Tom and make a new mission. Inside the mission, you'll get this interface: 
 
-[[dashboard.jpg]]
+![dashboard](https://user-images.githubusercontent.com/8515996/77193352-5367ad00-6a9b-11ea-9ec3-295a8139611d.jpg)
 
