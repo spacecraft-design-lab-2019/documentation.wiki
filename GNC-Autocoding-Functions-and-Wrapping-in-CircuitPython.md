@@ -33,8 +33,14 @@ Make sure you set the code generation parameters as follows:
 * **DEBUGGING** - Tick "*Report differences from MATLAB*" and "*Highlight potential data type issues*"
 * **CUSTOM CODE** - Make sure "C99(ISO)" is selected for "*standard math library*"
 * **HARDWARE** - "*Hardware board*" should be "MATLAB Host computer". For "*toolchain*" select "GNU gcc/g++ | gmake" if this doesn't show up it means you likely don't have the GNU toolchain on your path. Select "Faster runs" for "*build configuration*".
-* **ALL SETTINGS**
-
+* **ALL SETTINGS** - Change the following settings, everything else should be left as the default:
+..* Set "*Enable run time recursion*" to "No"
+..* Set "*Initialize function required*" and "*Terminate function required*" to "No", unless you used 
+NaN or Inf types in which case you will need to enable "*Initialize function required*" to "Yes"
+..* Set "*preserve variable names*" to "user names" (useful for debug)
+..* Set "*Generate Makefile*" to "No"
+* Click "close"
+### Generate your Code
 
 
 ## 3) Making your C code work with MicroPython
