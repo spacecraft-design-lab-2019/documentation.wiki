@@ -23,12 +23,20 @@ To update the command format:
 
 
 
+### Current List of Basic Commands
 
+(Info from meeting with Hridu)
 
-
+- Take a picture (maybe settings for image processing?)
+- Actuate torquers (input: a dipole) 
+- Change the satellite state machine state. 
+- Change one of a list of configurable parameters (not yet sure how this works - if better as a single command "change parameter" or as a series of them. Depends on parameters and relative importance. 
+- Push code change. This one is important!
 
 ### Goals for Future Additions
 
 - The Major Tom GUI has the capability of assuming that the satellite is in one or more states, which can make possible different commands. It would be nice if there was a simple dashboard object that signaled what state the satellite is currently in. 
+- Command to upload the SPG4
+- Internal code that automates some of the basic communications architecture with the satellite - for example, resending commands until the satellite sends an awk bit. 
 - Alignment of the state machine, commands and telemetry format with the actual values observed on the satellite. 
 - Demonstration on real satellite hardware. 
