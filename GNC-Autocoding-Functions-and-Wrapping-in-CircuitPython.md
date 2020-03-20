@@ -28,8 +28,14 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 Make sure you set the code generation parameters as follows:
 * **PATHS** - Leave as default. Starting from the directory containing the MATLAB function being auto-coded, you will find the C code in ```/codegen/lib/<your_function_name>```
 * **SPEED** - De-select "*support non-finite numbers*" unless specifically needed eg. if you code uses inf, or NaN. (this will create extra C header files and dependencies)
-* **MEMORY** - Ensure "*Enable variable sizing*" is selected, change "*Dynamic memory allocation*" to "never". "*Max Stack usage*" should be set significantly lower than the total stack size of the MCU, while still allowing enough memory for your function to run. The default stack size allocated on the SAMD51 by cirucit-python is 44KB (0xC000). You can find this in the linker-script ```circuitpython/ports/atmel-samd/asf4/samd51/gcc/gcc/samd51g19a_sram.ld```. For functions using many arrays and/or calling many other sub-functions you will want to allocate a reasonable amount of stack space. It's difficult to know how much is needed/how much the MCU can afford to give at any one time. More testing is needed with the hardware so for now aim for less than 35% (>15KB) as a ballpark guess. Leave the other settings ias their defaults (column-major etc.).
-* **Code appearance**
+* **MEMORY** - Ensure "*Enable variable sizing*" is selected, change "*Dynamic memory allocation*" to "never". "*Max Stack usage*" should be set significantly lower than the total stack size of the MCU, while still allowing enough memory for your function to run. The default stack size allocated on the SAMD51 by cirucit-python is 44KB (0xC000). You can find this in the linker-script ```circuitpython/ports/atmel-samd/asf4/samd51/gcc/gcc/samd51g19a_sram.ld```. For functions using many arrays and/or calling many other sub-functions you will want to allocate a reasonable amount of stack space. It's difficult to know how much is needed/how much the MCU can afford to give at any one time. More testing is needed with the hardware so for now aim for less than 35% (>15KB) as a ballpark guess. Leave the other settings as their defaults (column-major etc.).
+* **CODE APPEARANCE** - Change "*Generated file partitioning method*" to "Generate all functions into a single file", un-tick "*MATLAB function help text*", un-tick "*Preserve extern keyword*".
+* **DEBUGGING** - Tick "*Report differences from MATLAB*" and "*Highlight potential data type issues*"
+* **CUSTOM CODE** - Make sure "C99(ISO)" is selected for "*standard math library*"
+* **HARDWARE** - "*Hardware board*" should be "MATLAB Host computer". For "*toolchain*" select "GNU gcc/g++ | gmake" if this doesn't show up it means you likely don't have the GNU toolchain on your path. Select "Faster runs" for "*build configuration*".
+* **ALL SETTINGS**
+
+
 
 ## 3) Making your C code work with MicroPython
 ### Changing data types/functions
