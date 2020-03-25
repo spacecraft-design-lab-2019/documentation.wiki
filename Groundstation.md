@@ -45,6 +45,7 @@ Each gateway contains a run.py file that can be run on any computer with Python.
 ### Goals for Future Additions
 
 - Demonstration on real satellite hardware. There are no doubt a number of errors left that require HITL testing. 
+- To make the code nicer, extend the "read and wait for awk bit" process into a single function that can get called. This will be easier once I have a sense of exactly how this works. 
 - The Major Tom GUI has the capability of assuming that the satellite is in one or more states, which can make possible different commands. It would be nice if there was a simple dashboard object that signaled what state the satellite is currently in. 
 - Command to upload the SPG4. Could this be automated? Would be cool if it was automated. 
 - Internal code that automates some of the basic communications architecture with the satellite - for example, resending commands until the satellite sends an awk bit. 
