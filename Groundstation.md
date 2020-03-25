@@ -4,7 +4,7 @@ The goal of the groundstation is to automate many aspects of communicating with 
 
 ### Current Status
 
-There exist two code segments - a HOOTL test for the Major Tom API (code called 'test-gateway') and the production code, 'gateway1'. Gateway1 is currently integrated with the latest information that I have about the required commands, states and telemetry. However, it has not been tested because I don't yet have access to hardware to test it with. 
+There exist two code segments - a HOOTL test for the Major Tom API (code called 'test-gateway') and the production code, 'gateway1'. Gateway1 is currently integrated with the latest information that I have about the required commands, states and telemetry. However, it has not been tested because I don't yet have access to hardware to test it with, and many parts of it are not in a functional state yet because of a lack of information on the exact input/output format coming off of the radio. 
 
 ### Architecture 
 
@@ -38,7 +38,7 @@ Each gateway contains a run.py file that can be run on any computer with Python.
 - Actuate torquers (input: a dipole) 
 - Change the satellite state machine state. 
 - Change one of a list of configurable parameters (not yet sure how this works - if better as a single command "change parameter" or as a series of them.) Depends on parameters and relative importance. 
-- Push code change. This one is important!
+- Push code change. This one is important! Is a straight file upload enough?
 
 (All require a little more info on formatting)
 
