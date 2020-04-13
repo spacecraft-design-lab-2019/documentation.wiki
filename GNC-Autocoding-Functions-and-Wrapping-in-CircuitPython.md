@@ -38,6 +38,7 @@ Make sure you set the code generation parameters as follows:
 * Set "*Initialize function required*" and "*Terminate function required*" to "No", unless you used 
 NaN or Inf types in which case you will need to enable "*Initialize function required*" to "Yes"
 * Set "*preserve variable names*" to "user names" (useful for debug)
+* Set "*maintain array shapes*" to Yes (Uses multi dimensional C array instead of flattening)
 * Set "*Generate Makefile*" to "No"
 * Click "close"
 ### Generate your Code
