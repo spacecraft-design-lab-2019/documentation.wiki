@@ -25,7 +25,7 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 ![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_2.png)
 4. Define your functions input types/sizes manually to ensure they are correct. If you want singles, make sure to use "single" for floating point data rather than "double". Click "Next".
 5. You're now going to check for run time issues by generating a MATLAB .mex file for your function. Enter the name of a simple script which calls your function (you might need to write this), then click "check for issues", this might take a while. This step could fail and MATLAB should tell you what you need to change in your code. You might also receive a warning, if you click "view Matlab line execution counts" you'll get more details on the potential issue. A common warning is due to using MATLAB built-in functions which use double precision. These might still be generated using doubles and you will have to change them to floats later. Click "Next"
-![](![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_3.png))
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_3.png)
 6. On the generate code screen, click "More Settings"
 
 ### C code generation settings
