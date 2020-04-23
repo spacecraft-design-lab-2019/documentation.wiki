@@ -15,9 +15,11 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 ### Packages to install
 * [Matlab Coder](https://www.mathworks.com/products/matlab-coder.html) - The main auto-coding application
 * [Embedded Coder](https://www.mathworks.com/products/embedded-coder.html) - Adds additional settings to Coder for memory management etc. Also allows you to generate code for specific hardware (Arm Cortex-M etc.)
-* [Fixed-Point Designer](https://www.mathworks.com/products/fixed-point-designer.html) - Adds an option in Coder to convert all double precision operations to single precision.
+* [Fixed-Point Designer](https://www.mathworks.com/products/fixed-point-designer.html) - Adds an option in Coder to convert all double precision operations to single precision. This is not required for Arm Cortex-M4, but it drastically reduces the computation time. Some functions have been found to be inappropriate for conversion to single precision, most likely due to variables hitting the datatype max in some context. 
+ 
 ### Using the MATLAB coder graphical interface
 1. While in MATLAB, open the folder containing the project you want to convert to C. Click the Apps tab at the top, then click MATLAB Coder.
+
 2. Type the name of the function you want to autocode into the box then press enter.
 3. You should see a drop-down menu for "Numeric Conversion". Select "convert to single precision", then click "Next". This is important because the MCU is only 32-bit so can't handle doubles. Here is a more complete [tutorial](https://www.mathworks.com/help///coder/ug/generate-single-precision-c-code-using-the-matlab-coder-app.html) showing how to ensure your code is generated with single (float) precision.
 4. Define your functions input types/sizes manually to ensure they are correct. Make sure to use "single" for floating point data rather than "double". Click "Next".
