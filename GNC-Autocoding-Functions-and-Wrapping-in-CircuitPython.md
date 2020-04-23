@@ -51,6 +51,14 @@ NaN or Inf types in which case you will need to enable "*Initialize function req
 
 
 ## 3) Making your C code work with MicroPython
+In order to fully load your newly minted C-function onto a CircuitPython board, it will have to be converted to a Micropython format, and then integrated into CircuitPython. These formats have added difficulties, so it will likely cause errors for you somewhere along the way when you're tying it all together. You should be proficient at building CircuitPython (tutorial here: https://learn.adafruit.com/building-circuitpython), and you should have pulled a circuitpython fork (for example, ours: https://github.com/spacecraft-design-lab-2019/circuitpython). There are many idiosyncrasies to building custom functions in CircuitPython, especially with modifying the makefiles and the C-Python base. 
+
+### Moving your C-function into circuitpython
+There are many ways to create a custom function in CircuitPython, but this is the way that we have chosen to do it for our purposes. This is by no means the most elegant way, and it ignores a good bit of CircuitPython etiquette, so don't tell Adafruit. 
+* First, you'll need to move your autocoded .c and .h file from their folders into the shared-bindings (as an example for our `ulab` module: /CircuitPython/circuitpython/shared-bindings/ulab). 
+* Add a bunch of include statements (shown in the picture below). If you're working with ndarrays or the linear algebra package, you'll need to add that as well.
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_4.png)
+
 ### Changing data types/functions
 This section will heavily reference several files which contains the first successful wrapping of MATLAB autocoded functions in CircuitPython. Namely:
 * [controller.c](https://github.com/spacecraft-design-lab-2019/circuitpython/blame/master/shared-bindings/ulab/controller.c)
@@ -61,7 +69,7 @@ Basically, CircuitPython is a fork of MicroPython, which uses a whole bunch of i
 
 * Find and replace all instances of `double` with `mp_float_t`
 * MATLAB likes to make its own boolean type. Find and replace `boolean_T` with `bool`
-* Look for any `sqrt`, `sin`, or `cos` functions in your code. Replace them with `MICROPY_FLOAT_C_FUN(sqrt)`, `MICROPY_FLOAT_C_FUN(sin)`, `MICROPY_FLOAT_C_FUN(cos)`, respectively
+* If basic trig functions are throwing an error upon compiling, look for any `sqrt`, `sin`, or `cos` functions in your code. Replace them with `MICROPY_FLOAT_C_FUN(sqrt)`, `MICROPY_FLOAT_C_FUN(sin)`, `MICROPY_FLOAT_C_FUN(cos)`, respectively
 * MATLAB may make a `bnorm` function for doing vector norms. Replace any `scale` parameter included with `scale = 3.3121686421112381E-30` to meet floating point specs.
 
 ### Writing your MicroPython function
@@ -80,12 +88,13 @@ ulab_ndarray_obj_t *your_variable_obj = MP_OBJ_TO_PTR(your_variable_input);
 mp_float_t *your_variable_data = (mp_float_t *)your_variable_obj->array->items;
 ```
 
-* Finally, call your C code using your extracted C arrays. Example [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L962)
+* Call your C code using your extracted C arrays. Example [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/controller.c#L962)
 
 ```C
 yourFunction(your_variable_data, your_output_variable_data);
 ```
-
+At the end of the day, it should look something like this. 
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_5.png)
 
 ## 4) Making your MicroPython code work with CircuitPython
 *Next, you'll need write some declarations for your MicroPython function in the corresponding \_\_init\_\_.c file. Example declarations can be found [here](https://github.com/spacecraft-design-lab-2019/circuitpython/blob/b693ebde07f28ef6ee0a3fef6bd62cb48fb66c6c/shared-bindings/ulab/__init__.c#L53-L57).
