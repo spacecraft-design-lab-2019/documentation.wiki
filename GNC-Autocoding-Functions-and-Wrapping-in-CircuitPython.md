@@ -104,6 +104,8 @@ At the end of the day, it should look something like this.
 MP_DEFINE_CONST_FUN_OBJ_VAR_BETWEEN(ulab_<your package>_<your function>_obj, <# of arguments>, <# of arguments>, ulab_<your package>_<your function>);
 ```
 
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_7.png)
+
 ### 2) Add the new function object to the package's dictionary of known functions. For ulab, this can be done either as a local function or a global function. i.e:
 
 * local:
@@ -129,3 +131,16 @@ np.do(A)
 ```C
 { MP_ROM_QSTR(MP_QSTR_<your_function>), MP_ROM_PTR(&ulab_<your_package>_<your_function>_obj) }, 
 ```
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_6.png)
+
+### Adding new files to C-Python and shared-module
+One important thing to remember is that a file in the shared-bindings folder always needs a comparable file in the shared-module folder. These are pretty much blank, but contain important links to tie everything together. They can pretty much be copied from existing files where the names are just replaced. For the file referenced previously (controller.c), the shared-module file is at https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-module/ulab/controller.c and https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/shared-module/ulab/controller.h. 
+
+One last thing: if you're attempting to add a new .c file (rather than modify an existing one) in the shared-bindings, you'll also need to modify a line in the makefile for the module (in this case, ulab) to make sure that it builds correctly. Currently, this exists right here: https://github.com/spacecraft-design-lab-2019/circuitpython/blob/master/py/circuitpy_defns.mk#L378, so you should be able to add your line in right after
+```C
+	ulab/__init__.c \
+	ulab/ndarray.c \
+	ulab/linalg.c \
+	ulab/controller.c \
+```
+in the `SRC_SHARED_MODULE_ALL` variable. 
