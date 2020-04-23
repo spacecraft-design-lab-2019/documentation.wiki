@@ -21,11 +21,11 @@ This page gives an introduction to converting algorithms in MATLAB into CircuitP
 1. While in MATLAB, open the folder containing the project you want to convert to C. Click the Apps tab at the top, then click MATLAB Coder.
 ![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_1.png)
 2. Type the name of the function you want to autocode into the box then press enter.
-https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_2.png
 3. You should see a drop-down menu for "Numeric Conversion". If you want to convert to single precision, select "convert to single precision", then click "Next". While the MCU can accept both 32 and 64 bit, it is much faster to use single precision when speed is at a premium. Here is a more complete [tutorial](https://www.mathworks.com/help///coder/ug/generate-single-precision-c-code-using-the-matlab-coder-app.html) showing how to ensure your code is generated with single (float) precision.
-![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_3.png)
+![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_2.png)
 4. Define your functions input types/sizes manually to ensure they are correct. If you want singles, make sure to use "single" for floating point data rather than "double". Click "Next".
 5. You're now going to check for run time issues by generating a MATLAB .mex file for your function. Enter the name of a simple script which calls your function (you might need to write this), then click "check for issues", this might take a while. This step could fail and MATLAB should tell you what you need to change in your code. You might also receive a warning, if you click "view Matlab line execution counts" you'll get more details on the potential issue. A common warning is due to using MATLAB built-in functions which use double precision. These might still be generated using doubles and you will have to change them to floats later. Click "Next"
+![](![](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/images/autocode_3.png))
 6. On the generate code screen, click "More Settings"
 
 ### C code generation settings
