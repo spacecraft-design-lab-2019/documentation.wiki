@@ -2,6 +2,7 @@
 * Must have no dimension larger than 45mm
 
 #### Selected Batteries
+4 each of 
 
 | Link | Dimensions | Mass | Voltage | Capacity | Max Discharge Rate |
 |------|------------|------|---------|----------|--------------------|
