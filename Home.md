@@ -7,6 +7,7 @@
 * [Team Assignments and Interfaces](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Team-Assignments-and-Interfaces)
 * [Vacuum Exposed Materials List](https://github.com/spacecraft-design-lab-2019/documentation/wiki/Vacuum-Exposed-Materials-List)
 * [PCB Layout Resources](https://github.com/spacecraft-design-lab-2019/documentation/wiki/PCB-Layout-Resources)
+* [3D Printing Log](https://github.com/spacecraft-design-lab-2019/documentation/wiki/3D-Printing-Log)
 
 <details>
 <summary> Interactive Bill-of-Materials ⚙: </summary>
