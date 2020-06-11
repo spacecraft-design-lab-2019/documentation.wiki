@@ -57,3 +57,6 @@ Berkley fireline microfused with dyneema
 F- +Y board
 
 H- Slot
+
+
+![Top drawing of antenna](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/Antenna%20Coil%20Top%20Drawing.jpg)
