@@ -64,7 +64,9 @@ H- Slot
 While securing the antenna, first glue the booms into the windform bracket. There are several lulzbot-printed brackets measured to hold the booms at the right angle during drying, or new ones could be fabricated. Dipole angle did not significantly affect performance as long it's generally 90-100 degrees. Recommend at least three drying periods, two to ensure the holes are filled, and then one more for a cone sealant. 
 
 
-Wrap the conducting wire around the base of the booms and run it underneath the bracket. Screw the bracket to the board and install the tall corner screw with a heatset insert at a spacer. 
+Wrap the conducting wire around the base of the booms and run it underneath the bracket. Screw the bracket to the +Y board. This board can be attached to the satellite at this time, or the antennas can be coiled while the board. For ease of running the fishing line through the slot, it might be easiest to use a guide string with a loop running through the slot before any assembly occurs. 
+
+Ensure that the bottom right corner of the +Y board is using a long M3 screw with a heatset insert as a spacer. 
 
 Secure the antenna as in the above diagram, using forceps to lock it into place. The antenna coil must be placing tension on the corner post to make sure everything stays in place. The orange boom must form a corkscrew loop or it'll get caught on deployment. The position of this loop isn't important, but it might be easier to manage if you place it to allow it to be secured with a forceps and fishing line as well. Then end of the orange boom should slot into the antenna bracket. The end of the green boom can be adjusted by adjusting the coil. 3mm overhang over the circuit board should be fine. 
 
