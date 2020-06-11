@@ -60,3 +60,20 @@ H- Slot
 
 
 ![Top drawing of antenna](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/Antenna%20Coil%20Top%20Drawing.jpg)
+
+While securing the antenna, first glue the booms into the windform bracket. There are several lulzbot-printed brackets measured to hold the booms at the right angle during drying, or new ones could be fabricated. Dipole angle did not significantly affect performance as long it's generally 90-100 degrees. Recommend at least three drying periods, two to ensure the holes are filled, and then one more for a cone sealant. 
+
+
+Wrap the conducting wire around the base of the booms and run it underneath the bracket. Screw the bracket to the board and install the tall corner screw with a heatset insert at a spacer. 
+
+Secure the antenna as in the above diagram, using forceps to lock it into place. The antenna coil must be placing tension on the corner post to make sure everything stays in place. The orange boom must form a corkscrew loop or it'll get caught on deployment. The position of this loop isn't important, but it might be easier to manage if you place it to allow it to be secured with a forceps and fishing line as well. Then end of the orange boom should slot into the antenna bracket. The end of the green boom can be adjusted by adjusting the coil. 3mm overhang over the circuit board should be fine. 
+
+![Side drawing of antenna coil](https://github.com/spacecraft-design-lab-2019/documentation/blob/master/Structure_Mechanisms/Antenna%20Coil%20Side%20Drawing.jpg)
+
+This process will probably need to be practiced a few times, tweezer might be helpful. Use the black "flight-heritage" fishing line. The two loops in the diagrams can be formed by doubling the line and tying an overhand knot in the line. At that point, carefully pull the ends until the loop is small enough to be appropriate. 
+
+Tension is achieved by feeding the free purple end of the line through both loops and using them as single pulleys. Then tie off the line with a square knot near the purple loop (red area on diagram). The booms should be putting additional tension on the fishing line to hold everything tight. 
+
+I left a fully secured loop in the Skilling Lab before leaving with a date on it. It can be maintained as an example or released to make sure that the system is stable after being coiled longer than I was able to test. 
+
+The POC for this information is Matthew Kaseman. Preferred contact is via email. 
